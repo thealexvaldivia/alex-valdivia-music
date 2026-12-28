@@ -13,6 +13,7 @@
   --serif: 'Newsreader Variable', Georgia, serif;
   --sans: 'DM Sans Variable', system-ui, sans-serif;
 
+  --text-menu: min(3.2vw, 15px);
   --text-small: 14px;
   --text-note: 15px;
   --text: 17px;
@@ -35,3 +36,6 @@
   --control: 48px;
   --page: 1560px;
 }
+
+/* The Spanish menu has longer words, so its type is a little smaller on phones */
+:root:lang(es) { --text-menu: min(2.85vw, 15px); }

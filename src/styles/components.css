@@ -144,10 +144,9 @@ a.row:hover :is(small, .side) { color: inherit; }
   /* Buttons fill the column, so their edges always meet */
   .actions { display: grid; width: 100%; }
   .listen .button { gap: 9px; padding-inline: 12px; letter-spacing: 0.04em; }
-  /* The menu takes two rows of three */
-  .site-header nav { display: grid; grid-template-columns: repeat(3, 1fr); }
-  .site-header nav a { padding-block: 9px; font-size: var(--text-small); letter-spacing: 0.06em; }
-  .home nav { justify-items: center; }
-  .photo.opening { height: max(calc(100svh - 290px), 380px); }
+  /* The menu stays on one line: its type follows the width of the screen */
+  .site-header nav { gap: 0 4px; }
+  .site-header nav a { padding-block: 14px; font-size: var(--text-menu); letter-spacing: 0.02em; }
+  .photo.opening { height: max(calc(100svh - 246px), 380px); }
   .photo.full { aspect-ratio: 5 / 4; }
 }
