@@ -71,7 +71,7 @@ const image = await shareImage(rock, 'Alex Valdivia');
   </section>
 
   <section class="section" id="duo" aria-labelledby="duo-title">
-    <Photo src={duo} alt={t.altDuo} air="portrait" shape="full" widths={[720, 1080, 1600, 2200]} sizes="100vw" />
+    <Photo src={duo} alt={t.altDuo} air="portrait" shape="full" focus="40%" widths={[720, 1080, 1600, 2200]} sizes="(max-aspect-ratio: 5/4) 134vh, 100vw" />
     <div class="wrap stack">
       <h2 id="duo-title" class="title-large">Alex + Maya</h2>
       <p class="lede">{t.duoText}</p>
@@ -112,7 +112,7 @@ const image = await shareImage(rock, 'Alex Valdivia');
   </section>
 
   <section class="section" id="live" aria-labelledby="live-title">
-    <Photo src={duoLive} alt={t.altDuoLive} air="live" shape="full" widths={[720, 1080, 1600, 2200]} sizes="100vw" />
+    <Photo src={duoLive} alt={t.altDuoLive} air="live" shape="full" focus="56%" widths={[720, 1080, 1600, 2200]} sizes="(max-aspect-ratio: 5/4) 134vh, 100vw" />
     <div class="wrap stack">
       <h2 id="live-title">{t.live}</h2>
       <Shows lang={lang} />

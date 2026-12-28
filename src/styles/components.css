@@ -100,11 +100,14 @@ a.row:hover :is(small, .side) { color: inherit; }
 .photo canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
 .photo.tall { aspect-ratio: 4 / 5; }
 /* From edge to edge of the window, and never taller than it */
-.photo.full { width: 100%; aspect-ratio: 3 / 2; max-height: 100svh; }
+/* Fills the part of the screen that the browser's bars leave free, so nobody is cropped out on phones */
+.photo.full { height: max(100svh, 380px); }
 .section > .photo.full { margin-bottom: var(--space-4); }
+/* A menu link lands with the photo at the very top of the screen */
+.section:has(> .photo.full) { scroll-margin-top: calc(-1 * 96px); }
 /* 100vh is the screen without the phone browser's bars, so the photo also reaches behind them */
 .photo.opening { height: max(100vh, 380px); }
-.photo:is(.tall, .opening, .full) img { height: 100%; object-fit: cover; object-position: 50% 22%; }
+.photo:is(.tall, .opening, .full) img { height: 100%; object-fit: cover; object-position: var(--focus, 50%) 22%; }
 .photo.tall img { object-position: 50% 0; }
 /* On a phone held sideways, more sky keeps the two figures clear of the menu */
 @media (max-height: 480px) { .photo.opening img { object-position: 50% 0; } }
@@ -132,6 +135,7 @@ a.row:hover :is(small, .side) { color: inherit; }
 @media (max-width: 899px) {
   /* The menu bar scrolls away here, so links to a section need no room for it */
   html { scroll-padding-top: var(--space-3); }
+  .section:has(> .photo.full) { scroll-margin-top: calc(-1 * var(--space-3)); }
   .site-header { position: static; flex-wrap: wrap; }
   .site-header:not(.home) .wordmark { font-size: var(--wordmark-small); }
   .site-header:not(.home) .langs { margin-left: auto; }
@@ -150,5 +154,4 @@ a.row:hover :is(small, .side) { color: inherit; }
   /* The menu stays on one line: its type follows the width of the screen */
   .site-header nav { gap: 0 4px; }
   .site-header nav a { padding-block: 14px; font-size: var(--text-menu); letter-spacing: 0.02em; }
-  .photo.full { aspect-ratio: 5 / 4; }
 }

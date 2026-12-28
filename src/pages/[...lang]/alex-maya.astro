@@ -15,7 +15,7 @@ const t = copy[lang];
 const widths = [720, 1080, 1600, 2200];
 ---
 <Base lang={lang} path="/alex-maya" title="Alex + Maya" description={t.duoText} image={await shareImage(duo, 'Alex + Maya')}>
-  <Photo src={duo} alt={t.altDuo} air="portrait" shape="full" widths={widths} sizes="100vw" eager />
+  <Photo src={duo} alt={t.altDuo} air="portrait" shape="full" focus="40%" widths={widths} sizes="(max-aspect-ratio: 5/4) 134vh, 100vw" eager />
   <section class="section wrap stack">
     <h1>Alex + Maya</h1>
     <p class="fine">{t.photoCourtesy}</p>
