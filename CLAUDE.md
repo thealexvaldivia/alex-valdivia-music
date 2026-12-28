@@ -1,0 +1,22 @@
+# Alex Valdivia Music website
+
+Read `README.md` first: it covers the content files, the video feed, the design system and going live.
+
+## How changes go out
+
+- Every push to `main` goes live at https://alex-valdivia-music.vercel.app in about a minute. There is no separate test site, so check before pushing.
+- Check with `npx astro check` and `npm run build`, then look at the page at 390 px and 1360 px wide, in English and Spanish.
+- This repository is public. Never commit private details, contact information, unannounced shows or notes about people.
+- Ask before changing the domain (alexvaldiviamusic.com) or anything in the Vercel account.
+
+## Rules for the site
+
+- Everything exists in English and Spanish. A change to one language goes into the other too.
+- Use the colors and type sizes in `src/styles/tokens.css` and the parts in `src/styles/components.css`. Don't add one-off values. `/design-system` shows them all.
+- Album, single and song pages share one layout: words or tracklist on the right; cover, credits, then videos on the left. Albums also have a grid of all their songs' videos.
+- The menu has six links (Alex + Maya, Records, Singles, Lyrics, Live, About) and stays on one line on phones. On the homepage it scrolls to the section; elsewhere it opens the page.
+- Text and buttons line up on phones and desktop. Photos keep their own colors, without filters or zoom. The opening photo has moving clouds; the Alex + Maya and Live photos have a slow ray of sun.
+- Buttons for a song open that song on each streaming service; buttons for an album open the album. Don't link the Deezer or Tidal artist pages, because another artist with the same name is mixed into them.
+- Lyrics start every line with a capital. Don't guess an unclear word: ask Alex.
+- Credits come from Alex. Don't invent roles or names.
+- A video in the YouTube playlist "Live shows" appears under Live by itself. A song's own videos are listed by hand in that song's file, with official videos first.
