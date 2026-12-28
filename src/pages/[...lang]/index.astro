@@ -12,6 +12,7 @@ import duo from '../../assets/photos/duo-portrait.jpg';
 import duoLive from '../../assets/photos/duo-live.jpg';
 import solo from '../../assets/photos/solo.jpg';
 import { copy, href, langPaths, links, type Lang } from '../../lib/i18n';
+import { homeData, shareImage } from '../../lib/seo';
 import { isSingle, time } from '../../lib/recordings';
 
 export const getStaticPaths = langPaths;
@@ -28,8 +29,9 @@ const records = releases.filter((r) => !isSingle(r));
 const singles = releases.filter(isSingle);
 const albumPage = href(lang, `/music/${album.id}`);
 const half = '(min-width: 720px) 46vw, 92vw';
+const image = await shareImage(rock, 'Alex Valdivia');
 ---
-<Base lang={lang} path="/">
+<Base lang={lang} path="/" image={image} data={await homeData(lang, image.src)}>
   <Photo src={rock} alt="" air="cover" shape="opening" widths={[720, 1080, 1400]} sizes="(max-aspect-ratio: 1) 100vh, 100vw" eager />
 
   <section class="section wrap split" aria-labelledby="album-title">

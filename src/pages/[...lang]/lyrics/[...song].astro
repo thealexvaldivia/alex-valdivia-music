@@ -8,6 +8,7 @@ import Lyric from '../../../components/Lyric.astro';
 import Videos from '../../../components/Videos.astro';
 import Listen from '../../../components/Listen.astro';
 import { copy, href, langPaths, type Lang } from '../../../lib/i18n';
+import { shareImage, songData, songText } from '../../../lib/seo';
 import { getRecordings, isSingle, songLinks, songPath, type Recording } from '../../../lib/recordings';
 
 export async function getStaticPaths() {
@@ -35,8 +36,10 @@ const others = list.filter((r) => r !== current);
 /** A single carries the song's own name, so it is called a single instead of repeating it. */
 const label = (r: Recording) => (isSingle(r.release) ? t.single : r.release.data.title);
 const feat = track.feat && !release.data.credit.includes('feat.') && track.feat;
+const text = songText(lang, current, data);
+const image = await shareImage(release.data.cover!, release.data.title);
 ---
-<Base lang={lang} path={songPath(list, release)} canonical={`/lyrics/${song.id}`} back={`/music/${release.id}`} title={data.title}>
+<Base lang={lang} path={songPath(list, release)} canonical={`/lyrics/${song.id}`} back={`/music/${release.id}`} title={data.title} searchTitle={text.title} description={text.description} image={image} data={songData(lang, current, song, songLinks(list, current), image.src)}>
   <article class="section wrap split sided">
     <header class="stack">
       <h1 lang={data.language}>{data.title}</h1>

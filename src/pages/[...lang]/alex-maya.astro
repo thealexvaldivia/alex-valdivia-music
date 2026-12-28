@@ -1,4 +1,5 @@
 ---
+import { shareImage } from '../../lib/seo';
 import Base from '../../layouts/Base.astro';
 import Button from '../../components/Button.astro';
 import DuoReleases from '../../components/DuoReleases.astro';
@@ -13,7 +14,7 @@ const { lang } = Astro.props as { lang: Lang };
 const t = copy[lang];
 const widths = [720, 1080, 1600, 2200];
 ---
-<Base lang={lang} path="/alex-maya" title="Alex + Maya" description={t.duoText}>
+<Base lang={lang} path="/alex-maya" title="Alex + Maya" description={t.duoText} image={await shareImage(duo, 'Alex + Maya')}>
   <Photo src={duo} alt={t.altDuo} air="portrait" shape="full" widths={widths} sizes="100vw" eager />
   <section class="section wrap stack">
     <h1>Alex + Maya</h1>

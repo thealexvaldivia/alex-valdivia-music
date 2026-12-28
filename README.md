@@ -29,6 +29,12 @@ Vercel builds and deploys every push to `main` at https://www.alexvaldiviamusic.
 The domain is registered at GoDaddy, with an A record for `@` and a CNAME for `www` that point to Vercel. If the domain is
 ever removed from the Vercel project, pages ask search engines to stay away again from the next deploy.
 
+## Search and sharing
+
+`src/lib/seo.ts` writes what search engines and link previews read: each song page's title and description, the facts about
+Alex, records, songs and shows, and the picture shown with a shared link. `/sitemap.xml` lists every page by itself, and
+`public/robots.txt` points to it. New songs, records and shows need nothing extra.
+
 ## Design system
 
 See every part at `/design-system` (not linked or indexed).

@@ -9,6 +9,7 @@ import Lyric from '../../../components/Lyric.astro';
 import Video from '../../../components/Video.astro';
 import Videos from '../../../components/Videos.astro';
 import Listen from '../../../components/Listen.astro';
+import { releaseData, shareImage } from '../../../lib/seo';
 import { getRecordings, songPath, time } from '../../../lib/recordings';
 import { copy, formatDate, href, langPaths, type Lang } from '../../../lib/i18n';
 
@@ -43,8 +44,9 @@ const nearest = others
   .filter((r) => !related.includes(r))
   .sort((a, b) => Math.abs(time(a) - time(release)) - Math.abs(time(b) - time(release)));
 const more = [...related, ...nearest].slice(0, 4);
+const image = await shareImage(data.cover!, data.title);
 ---
-<Base lang={lang} path={`/music/${release.id}`} back="/music" single={Boolean(song)} title={data.title} description={data.note?.[lang]}>
+<Base lang={lang} path={`/music/${release.id}`} back="/music" single={Boolean(song)} title={data.title} description={data.note?.[lang]} image={image} data={releaseData(lang, release, image.src)}>
   <section class="section wrap split">
     <Cover release={release} lang={lang} sizes="(min-width: 720px) 46vw, 92vw" eager />
     <div class="stack">

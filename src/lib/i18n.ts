@@ -26,6 +26,7 @@ const en = {
   skip: 'Skip to content',
   menu: 'Main',
   nav: { duo: 'Alex + Maya', records: 'Records', singles: 'Singles', lyrics: 'Lyrics', live: 'Live', about: 'About' },
+  siteTitle: 'Alex Valdivia | Songwriter, San Francisco Bay Area',
   description:
     'Alex Valdivia is a Cuban-born songwriter in the San Francisco Bay Area, writing in English and Spanish.',
   listen: 'Listen',
@@ -104,6 +105,7 @@ const es: typeof en = {
   skip: 'Saltar al contenido',
   menu: 'Principal',
   nav: { duo: 'Alex + Maya', records: 'Discos', singles: 'Sencillos', lyrics: 'Letras', live: 'En vivo', about: 'Sobre mí' },
+  siteTitle: 'Alex Valdivia | Cantautor cubano, Área de la Bahía',
   description:
     'Alex Valdivia es un cantautor cubano del Área de la Bahía de San Francisco que escribe en inglés y en español.',
   listen: 'Escuchar',

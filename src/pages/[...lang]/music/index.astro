@@ -15,7 +15,7 @@ const groups = (['album', 'single', 'project', 'guest'] as const).map((type) => 
   items: releases.filter((r) => r.data.type === type),
 }));
 ---
-<Base lang={lang} path="/music" title={t.discography}>
+<Base lang={lang} path="/music" title={t.discography} description={t.discographyText}>
   <section class="section wrap stack">
     <h1>{t.discography}</h1>
     <p>{t.discographyText}</p>
