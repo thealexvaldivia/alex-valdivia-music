@@ -4,7 +4,7 @@ Read `README.md` first: it covers the content files, the video feed, the design 
 
 ## How changes go out
 
-- Every push to `main` goes live at https://alex-valdivia-music.vercel.app in about a minute. There is no separate test site, so check before pushing.
+- Every push to `main` goes live at https://www.alexvaldiviamusic.com in about a minute. There is no separate test site, so check before pushing.
 - Check with `npx astro check` and `npm run build`, then look at the page at 390 px and 1360 px wide, in English and Spanish.
 - This repository is public. Never commit private details, contact information, unannounced shows or notes about people.
 - Ask before changing the domain (alexvaldiviamusic.com) or anything in the Vercel account.

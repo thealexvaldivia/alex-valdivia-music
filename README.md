@@ -25,8 +25,9 @@ npm run build    # writes dist/
 
 ## Going live
 
-Vercel builds and deploys every push to `main`. Pages ask search engines to stay away until `alexvaldiviamusic.com` is the
-project's production domain; after adding the domain, redeploy once.
+Vercel builds and deploys every push to `main` at https://www.alexvaldiviamusic.com (the address without `www` forwards there).
+The domain is registered at GoDaddy, with an A record for `@` and a CNAME for `www` that point to Vercel. If the domain is
+ever removed from the Vercel project, pages ask search engines to stay away again from the next deploy.
 
 ## Design system
 
