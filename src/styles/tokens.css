@@ -21,6 +21,8 @@
   --text-lyric: clamp(22px, 2vw, 28px);
   --text-quote: clamp(25px, 3.9vw, 68px);
   --wordmark: 26px;
+  /* Alex's name across the opening photo, and the title across the Live photo */
+  --wordmark-large: calc((min(100vw, var(--page)) - 2 * var(--gutter)) / 7.22);
   --wordmark-small: 22px;
   --title-small: clamp(26px, 2.6vw, 36px);
   --title: clamp(30px, 4.2vw, 56px);

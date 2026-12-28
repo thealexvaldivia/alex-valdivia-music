@@ -103,6 +103,10 @@ a.row:hover :is(small, .side) { color: inherit; }
 /* Fills the part of the screen that the browser's bars leave free, so nobody is cropped out on phones */
 .photo.full { height: max(100svh, 380px); }
 .section > .photo.full { margin-bottom: var(--space-4); }
+/* A section title set across the top of its photo, like the name on the opening one */
+:has(> .over) { position: relative; }
+.over { position: absolute; z-index: 1; inset: 52px 0 auto; max-width: var(--page); margin-inline: auto; padding-inline: var(--gutter); font-size: min(var(--wordmark-large), 13vh); line-height: 1; letter-spacing: 0.06em; text-indent: -0.03em; white-space: nowrap; color: var(--black); }
+@media (max-height: 480px) { .over { top: 20px; } }
 /* A menu link lands with the photo at the very top of the screen */
 .section:has(> .photo.full) { scroll-margin-top: calc(-1 * 96px); }
 /* 100vh is the screen without the phone browser's bars, so the photo also reaches behind them */
@@ -124,7 +128,7 @@ a.row:hover :is(small, .side) { color: inherit; }
 .langs a { display: grid; place-items: center; min-width: 40px; min-height: 44px; font-size: var(--text-small); letter-spacing: 0.1em; text-decoration: none; }
 /* The homepage opens on the name, across the full column */
 .site-header.home { position: absolute; inset: 0 0 auto; display: block; max-width: var(--page); margin-inline: auto; padding-top: 52px; color: var(--black); background: none; border: 0; }
-.home .wordmark { font-size: calc((min(100vw, var(--page)) - 2 * var(--gutter)) / 7.22); line-height: 1; letter-spacing: 0.06em; margin-left: -0.03em; white-space: nowrap; padding: 0; }
+.home .wordmark { font-size: var(--wordmark-large); line-height: 1; letter-spacing: 0.06em; margin-left: -0.03em; white-space: nowrap; padding: 0; }
 .home nav { justify-content: center; margin: clamp(6px, 1vh, 14px) 0 0; }
 .home .langs { position: absolute; top: 8px; right: var(--gutter); }
 .site-footer { background: var(--footer); border-top: 1px solid var(--line); }
