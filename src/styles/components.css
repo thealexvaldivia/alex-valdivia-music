@@ -102,9 +102,12 @@ a.row:hover :is(small, .side) { color: inherit; }
 /* From edge to edge of the window, and never taller than it */
 .photo.full { width: 100%; aspect-ratio: 3 / 2; max-height: 100svh; }
 .section > .photo.full { margin-bottom: var(--space-4); }
-.photo.opening { height: max(calc(100svh - 190px), 420px); }
+/* 100vh is the screen without the phone browser's bars, so the photo also reaches behind them */
+.photo.opening { height: max(100vh, 380px); }
 .photo:is(.tall, .opening, .full) img { height: 100%; object-fit: cover; object-position: 50% 22%; }
 .photo.tall img { object-position: 50% 0; }
+/* On a phone held sideways, more sky keeps the two figures clear of the menu */
+@media (max-height: 480px) { .photo.opening img { object-position: 50% 0; } }
 
 /* Header and footer */
 .skip { position: absolute; left: -999px; }
@@ -147,6 +150,5 @@ a.row:hover :is(small, .side) { color: inherit; }
   /* The menu stays on one line: its type follows the width of the screen */
   .site-header nav { gap: 0 4px; }
   .site-header nav a { padding-block: 14px; font-size: var(--text-menu); letter-spacing: 0.02em; }
-  .photo.opening { height: max(calc(100svh - 246px), 380px); }
   .photo.full { aspect-ratio: 5 / 4; }
 }

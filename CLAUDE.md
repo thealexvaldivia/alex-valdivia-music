@@ -15,7 +15,7 @@ Read `README.md` first: it covers the content files, the video feed, the design 
 - Use the colors and type sizes in `src/styles/tokens.css` and the parts in `src/styles/components.css`. Don't add one-off values. `/design-system` shows them all.
 - Album, single and song pages share one layout: words or tracklist on the right; cover, credits, then videos on the left. Albums also have a grid of all their songs' videos.
 - The menu has six links (Alex + Maya, Records, Singles, Lyrics, Live, About) and stays on one line on phones. On the homepage it scrolls to the section; elsewhere it opens the page.
-- Text and buttons line up on phones and desktop. Photos keep their own colors, without filters or zoom. The opening photo has moving clouds; the Alex + Maya and Live photos have a slow ray of sun.
+- Text and buttons line up on phones and desktop. Photos keep their own colors, without filters or zoom. The opening photo fills the whole screen on every size and has moving clouds; the Alex + Maya and Live photos have a slow ray of sun.
 - Buttons for a song open that song on each streaming service; buttons for an album open the album. Don't link the Deezer or Tidal artist pages, because another artist with the same name is mixed into them.
 - Lyrics start every line with a capital. Don't guess an unclear word: ask Alex.
 - Credits come from Alex. Don't invent roles or names.
