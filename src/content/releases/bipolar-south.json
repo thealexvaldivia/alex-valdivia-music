@@ -1,0 +1,128 @@
+{
+  "title": "Bipolar: South",
+  "year": 2013,
+  "type": "project",
+  "credit": "Triptico",
+  "bandcamp": "https://triptico.bandcamp.com/album/bipolar-part-2-south",
+  "cover": "../../assets/covers/bipolar-south.jpg",
+  "note": {
+    "en": "The Spanish half of Bipolar, by the San Francisco band Triptico.",
+    "es": "La mitad en español de Bipolar, de Triptico, banda de San Francisco."
+  },
+  "related": [
+    "bipolar-north"
+  ],
+  "tracks": [
+    {
+      "title": "Andanza",
+      "length": "4:28",
+      "song": "andanza",
+      "links": {
+        "bandcamp": "https://triptico.bandcamp.com/track/andanza"
+      }
+    },
+    {
+      "title": "Será, será",
+      "length": "5:44",
+      "song": "sera-sera",
+      "links": {
+        "bandcamp": "https://triptico.bandcamp.com/track/ser-ser"
+      }
+    },
+    {
+      "title": "Blancos rincones",
+      "length": "3:44",
+      "song": "blancos-rincones",
+      "links": {
+        "bandcamp": "https://triptico.bandcamp.com/track/blancos-rincones"
+      }
+    },
+    {
+      "title": "El cielo semiabierto de la edad",
+      "length": "3:31",
+      "song": "el-cielo-semiabierto-de-la-edad",
+      "links": {
+        "bandcamp": "https://triptico.bandcamp.com/track/el-cielo-semiabierto-de-la-edad"
+      }
+    },
+    {
+      "title": "Crónica de motivos",
+      "length": "3:11",
+      "song": "cronica-de-motivos",
+      "links": {
+        "bandcamp": "https://triptico.bandcamp.com/track/cr-nica-de-motivos"
+      }
+    },
+    {
+      "title": "En la esquina",
+      "length": "3:16",
+      "song": "en-la-esquina",
+      "links": {
+        "bandcamp": "https://triptico.bandcamp.com/track/en-la-esquina"
+      }
+    },
+    {
+      "title": "El planeta inmolado",
+      "length": "4:20",
+      "song": "el-planeta-inmolado",
+      "links": {
+        "bandcamp": "https://triptico.bandcamp.com/track/el-planeta-inmolado"
+      }
+    },
+    {
+      "title": "Flores de oficina",
+      "length": "4:22",
+      "song": "flores-de-oficina",
+      "links": {
+        "bandcamp": "https://triptico.bandcamp.com/track/flores-de-oficina"
+      }
+    },
+    {
+      "title": "Un paso al frente",
+      "length": "4:52",
+      "song": "un-paso-al-frente",
+      "links": {
+        "bandcamp": "https://triptico.bandcamp.com/track/un-paso-al-frente"
+      }
+    },
+    {
+      "title": "Esqueletos al sol",
+      "length": "4:28",
+      "song": "esqueletos-al-sol",
+      "links": {
+        "bandcamp": "https://triptico.bandcamp.com/track/esqueletos-al-sol"
+      }
+    },
+    {
+      "title": "Testamento",
+      "length": "3:20",
+      "song": "testamento",
+      "links": {
+        "bandcamp": "https://triptico.bandcamp.com/track/testamento"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Songwriting, vocals, guitars, arrangements, production",
+        "es": "Composición, voz, guitarras, arreglos, producción"
+      }
+    },
+    {
+      "name": "Gabriel Valdivia",
+      "role": {
+        "en": "Bass",
+        "es": "Bajo"
+      }
+    },
+    {
+      "name": "James Ferrel",
+      "role": {
+        "en": "Drums",
+        "es": "Batería"
+      }
+    }
+  ]
+}

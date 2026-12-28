@@ -1,0 +1,17 @@
+---
+import { getCollection } from 'astro:content';
+import CoverLink from './CoverLink.astro';
+import { copy, type Lang } from '../lib/i18n';
+
+const { lang } = Astro.props as { lang: Lang };
+const t = copy[lang];
+const order = ['measure-the-silence', 'minnesota', 'airports', 'from-the-land-of-milk-and-honey'];
+const all = await getCollection('releases', (r) => order.includes(r.id));
+const list = order.map((id) => all.find((r) => r.id === id)!);
+---
+<h3 class="label">{t.together}</h3>
+<ul class="grid">
+  {list.map((r) => (
+    <CoverLink release={r} lang={lang}>{r.data.year}{r.id === 'from-the-land-of-milk-and-honey' && ', feat. Lupe Sanchez'}</CoverLink>
+  ))}
+</ul>

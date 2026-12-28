@@ -1,0 +1,15 @@
+{
+  "title": "Flores de oficina",
+  "language": "es",
+  "lyrics": [],
+  "videos": [
+    {
+      "id": "RVJ88MN9q2o",
+      "image": "../../assets/videos/RVJ88MN9q2o.jpg",
+      "caption": {
+        "en": "Triptico, live",
+        "es": "Triptico, en vivo"
+      }
+    }
+  ]
+}

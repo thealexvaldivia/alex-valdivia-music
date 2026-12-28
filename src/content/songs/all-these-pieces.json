@@ -1,0 +1,15 @@
+{
+  "title": "All These Pieces",
+  "language": "en",
+  "lyrics": [],
+  "videos": [
+    {
+      "id": "LagGjZeNR7w",
+      "image": "../../assets/videos/LagGjZeNR7w.jpg",
+      "caption": {
+        "en": "Live",
+        "es": "En vivo"
+      }
+    }
+  ]
+}

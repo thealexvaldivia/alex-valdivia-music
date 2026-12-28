@@ -1,0 +1,66 @@
+{
+  "title": "Soledades",
+  "year": 2021,
+  "type": "single",
+  "apple": "https://music.apple.com/us/album/soledades-feat-amaury-muro-single/1553632339",
+  "credit": "Alex Valdivia, feat. Amaury Muro",
+  "cover": "../../assets/covers/soledades-single.jpg",
+  "spotify": "https://open.spotify.com/album/1PA5Ma1nN16p5YzJ6ey8Pp",
+  "amazonMusic": "https://music.amazon.com/albums/B08WJPGY21",
+  "tidal": "https://listen.tidal.com/album/173444737",
+  "deezer": "https://www.deezer.com/album/207675992",
+  "pandora": "https://www.pandora.com/AL:8222877",
+  "date": "2021-02-20",
+  "note": {
+    "en": "The title song of Soledades, released a year before the album.",
+    "es": "La canción que da nombre a Soledades, publicada un año antes que el álbum."
+  },
+  "related": [
+    "soledades"
+  ],
+  "tracks": [
+    {
+      "title": "Soledades",
+      "feat": "Los Rabanales",
+      "length": "4:34",
+      "song": "soledades",
+      "links": {
+        "spotify": "https://open.spotify.com/track/7H7ci9rNMv6pVbjcQq8134",
+        "apple": "https://music.apple.com/us/album/soledades-feat-amaury-muro/1553632339?i=1553632340",
+        "amazonMusic": "https://music.amazon.com/albums/B08WJPGY21?trackAsin=B08WJQH775",
+        "tidal": "https://listen.tidal.com/track/173444738",
+        "deezer": "https://www.deezer.com/track/1244262352"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Songwriting, vocals, guitars, arrangements, production",
+        "es": "Composición, voz, guitarras, arreglos, producción"
+      }
+    },
+    {
+      "name": "Amaury Muro",
+      "role": {
+        "en": "Vocals",
+        "es": "Voz"
+      }
+    },
+    {
+      "name": "David Carrasco",
+      "role": {
+        "en": "Drums, Los Rabanales",
+        "es": "Batería, Los Rabanales"
+      }
+    },
+    {
+      "name": "Douglas Lezameta",
+      "role": {
+        "en": "Bass, Los Rabanales",
+        "es": "Bajo, Los Rabanales"
+      }
+    }
+  ]
+}

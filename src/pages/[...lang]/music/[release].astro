@@ -1,0 +1,108 @@
+---
+import { getCollection, getEntry, type CollectionEntry } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import Button from '../../../components/Button.astro';
+import CoverLink from '../../../components/CoverLink.astro';
+import Cover from '../../../components/Cover.astro';
+import Credits from '../../../components/Credits.astro';
+import Lyric from '../../../components/Lyric.astro';
+import Video from '../../../components/Video.astro';
+import Videos from '../../../components/Videos.astro';
+import Listen from '../../../components/Listen.astro';
+import { getRecordings, songPath, time } from '../../../lib/recordings';
+import { copy, formatDate, href, langPaths, type Lang } from '../../../lib/i18n';
+
+export async function getStaticPaths() {
+  const releases = await getCollection('releases');
+  return releases.flatMap((release) =>
+    langPaths().map(({ params, props }) => ({
+      params: { ...params, release: release.id },
+      props: { ...props, release },
+    })),
+  );
+}
+const { lang, release } = Astro.props as { lang: Lang; release: CollectionEntry<'releases'> };
+const t = copy[lang];
+const { data } = release;
+const recordings = await getRecordings();
+/** A single shows its words right here, in place of a list with one song. */
+const song = data.tracks.length === 1 ? await getEntry(data.tracks[0].song) : undefined;
+const words = song?.data.lyrics ?? [];
+
+/** On an album, the videos of all its songs, in track order. One that covers several songs is shown once, without a song title. */
+const songs = song ? [] : await Promise.all(data.tracks.map((track) => getEntry(track.song)));
+const all = songs.flatMap(({ data: { title, videos } }) => videos.map((video) => ({ ...video, title })));
+const videos = all
+  .filter((video, i) => all.findIndex(({ id }) => id === video.id) === i)
+  .map((video) => (all.some(({ id, title }) => id === video.id && title !== video.title) ? { ...video, title: undefined } : video));
+
+/** Four other releases: the related ones first, then the nearest in time. */
+const others = (await getCollection('releases')).filter((r) => r.id !== release.id);
+const related = data.related.map(({ id }) => others.find((r) => r.id === id)!);
+const nearest = others
+  .filter((r) => !related.includes(r))
+  .sort((a, b) => Math.abs(time(a) - time(release)) - Math.abs(time(b) - time(release)));
+const more = [...related, ...nearest].slice(0, 4);
+---
+<Base lang={lang} path={`/music/${release.id}`} back="/music" single={Boolean(song)} title={data.title} description={data.note?.[lang]}>
+  <section class="section wrap split">
+    <Cover release={release} lang={lang} sizes="(min-width: 720px) 46vw, 92vw" eager />
+    <div class="stack">
+      <div>
+        <h1>{data.title}</h1>
+        <p class="credit">{data.credit}</p>
+      </div>
+      {data.note && <p class="lede">{data.note[lang]}</p>}
+      <p class="fine">{data.date ? `${t.released} ${formatDate(data.date, lang)}` : data.year}</p>
+      <h2 class="label" id="listen">{t.listen}</h2>
+      <Listen links={data} />
+    </div>
+  </section>
+  <section class="section wrap split sided">
+    {words.length > 0 ? (
+      <div class="main stack" id="lyrics">
+        <h2 class="title-small">{t.lyrics}</h2>
+        <Lyric stanzas={words} lang={song!.data.language} />
+      </div>
+    ) : (
+      <div class="main stack" id="tracklist">
+        <h2 class="title-small">{song ? t.song : t.tracklist}</h2>
+        {!song && <p class="fine">{t.tracksHint}</p>}
+        <ol class="rows">
+          {data.tracks.map((track, i) => (
+            <li>
+              <a class="row numbered" href={href(lang, songPath(recordings.get(track.song.id)!, release))}>
+                <span class="side">{i + 1}</span>
+                <span><span class="label">{track.title}</span>{track.feat && <small>feat. {track.feat}</small>}</span>
+                <span class="side">{track.length}</span>
+              </a>
+            </li>
+          ))}
+        </ol>
+      </div>
+    )}
+    <div class="stack">
+      <h2 class="title-small">{t.credits}</h2>
+      <Credits release={release} lang={lang} />
+      {data.recordedAt && <p class="fine">{t.recordedAt} {data.recordedAt}.</p>}
+      {song && song.data.videos.length > 0 && <Videos videos={song.data.videos} lang={lang} />}
+    </div>
+  </section>
+  {videos.length > 0 && (
+    <section class="section wrap stack" id="videos">
+      <h2 class="title-small">{t.videos}</h2>
+      <ul class="grid">
+        {videos.map(({ id, image, title, caption }) => (
+          <li><Video id={id} image={image} title={title} text={caption[lang]} sizes="(min-width: 720px) 23vw, 46vw" lang={lang} /></li>
+        ))}
+      </ul>
+    </section>
+  )}
+  <section class="section wrap stack">
+    <h2 class="title-small">{t.moreMusic}</h2>
+    <ul class="grid">
+      {more.map((r) => <CoverLink release={r} lang={lang}>{r.data.year}</CoverLink>)}
+    </ul>
+    <p class="actions"><Button href={href(lang, '/music')} quiet>{t.backMusic}</Button></p>
+  </section>
+</Base>

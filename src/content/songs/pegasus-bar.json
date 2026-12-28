@@ -1,0 +1,64 @@
+{
+  "title": "Pegasus Bar",
+  "language": "es",
+  "lyrics": [
+    [
+      "En el bar Pegaso hay una maravilla",
+      "Que se escarba un nicho con una canción",
+      "Y pisa el tablado con música tibia",
+      "Para que le gane al ruido del salón"
+    ],
+    [
+      "En el escenario se dejan ofrendas",
+      "Con cuerdas de araña al ritmo del tambor",
+      "La banda sonora de toda bebienda",
+      "Regresa a estudiarse el acorde mayor"
+    ],
+    [
+      "Solamente así se encuentra el movimiento",
+      "De los dedos de unos chicos como yo",
+      "Manoseando el mundo con los pensamientos,",
+      "Vienen a entregarlos como un rocanrol."
+    ],
+    [
+      "Y la gente de este bar no encuentra orillas",
+      "Donde ensimismarse degustándolos",
+      "A esos mercenarios de la geografía",
+      "Que entonan la serenata del alcohol"
+    ],
+    [
+      "Gente busca sombras por cualquier esquina",
+      "Encontrando gente sola y sin quehacer",
+      "Que ha venido a emborracharse con la envidia",
+      "De los que se cambian un rato la piel"
+    ],
+    [
+      "Cantan en la barra para sus adentros",
+      "Y mueven el hielo de su corazón",
+      "Dejan la propina dentro del momento",
+      "Y se ofenden si no sabes la canción"
+    ],
+    [
+      "Y suena la banda después de la noche",
+      "Después del enfado, después del perdón",
+      "Y llega la cama a deshacer los broches",
+      "Aun en ese instante se oye la canción"
+    ],
+    [
+      "Dicen que entregaron de su mundo al mundo",
+      "En el escenario del “Pegasus Bar”",
+      "La resaca ha sido un éxito rotundo",
+      "Una de estas noches, la irás a probar."
+    ]
+  ],
+  "videos": [
+    {
+      "id": "18CiCbhMNpM",
+      "image": "../../assets/videos/18CiCbhMNpM.jpg",
+      "caption": {
+        "en": "Celeste Sessions",
+        "es": "Celeste Sessions"
+      }
+    }
+  ]
+}

@@ -1,0 +1,620 @@
+{
+  "title": "Measure the Silence",
+  "year": 2026,
+  "type": "album",
+  "apple": "https://music.apple.com/us/album/measure-the-silence/1872562409",
+  "date": "2026-03-13",
+  "credit": "Alex Valdivia & Maya Valdivia",
+  "cover": "../../assets/covers/measure-the-silence.jpg",
+  "bandcamp": "https://alexvaldivia.bandcamp.com/album/measure-the-silence",
+  "note": {
+    "en": "Fourteen songs about the weight of what goes unsaid. Acoustic guitar and piano lead; the band comes in where the words run out.",
+    "es": "Catorce canciones sobre el peso de lo que no decimos. La guitarra acústica y el piano pasan al frente; el resto de la banda entra cuando a las palabras ya no les alcanza."
+  },
+  "tags": [
+    "duo"
+  ],
+  "tracks": [
+    {
+      "title": "The Weight",
+      "length": "4:32",
+      "feat": "Melissa Modifer",
+      "song": "the-weight",
+      "links": {
+        "spotify": "https://open.spotify.com/track/6zwnSaSSdZut3VVTDeq1cG",
+        "apple": "https://music.apple.com/us/album/the-weight-feat-melissa-modifer/1872562409?i=1872562410",
+        "amazonMusic": "https://music.amazon.com/albums/B0GK5VP8YN?trackAsin=B0GK5VWXYP",
+        "tidal": "https://listen.tidal.com/track/493738922",
+        "deezer": "https://www.deezer.com/track/3810130122",
+        "pandora": "https://www.pandora.com/TR:190873884",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/the-weight-ft-melissa-modifer"
+      },
+      "credits": [
+        {
+          "name": "Alex Valdivia",
+          "role": {
+            "en": "Guitars, bass, vocals, production",
+            "es": "Guitarras, bajo, voz, producción"
+          }
+        },
+        {
+          "name": "Maya Valdivia",
+          "role": {
+            "en": "Keyboards, vocals",
+            "es": "Teclados, voz"
+          }
+        },
+        {
+          "name": "David Carrasco",
+          "role": {
+            "en": "Drums",
+            "es": "Batería"
+          }
+        },
+        {
+          "name": "Melissa Modifer",
+          "role": {
+            "en": "Vocals",
+            "es": "Voz"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Clusters",
+      "length": "3:42",
+      "song": "clusters",
+      "links": {
+        "spotify": "https://open.spotify.com/track/79lDcwe8MPuaJBLkNCuuSh",
+        "apple": "https://music.apple.com/us/album/clusters/1872562409?i=1872562411",
+        "amazonMusic": "https://music.amazon.com/albums/B0GK5VP8YN?trackAsin=B0GK6KWRKM",
+        "tidal": "https://listen.tidal.com/track/493738923",
+        "deezer": "https://www.deezer.com/track/3810130132",
+        "pandora": "https://www.pandora.com/TR:190873885",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/clusters"
+      },
+      "credits": [
+        {
+          "name": "Alex Valdivia",
+          "role": {
+            "en": "Guitars, bass, vocals, production",
+            "es": "Guitarras, bajo, voz, producción"
+          }
+        },
+        {
+          "name": "Maya Valdivia",
+          "role": {
+            "en": "Keyboards, vocals",
+            "es": "Teclados, voz"
+          }
+        },
+        {
+          "name": "David Carrasco",
+          "role": {
+            "en": "Cajon, drums",
+            "es": "Cajón, batería"
+          }
+        },
+        {
+          "name": "Lupe Sanchez",
+          "role": {
+            "en": "Violins",
+            "es": "Violines"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Closure",
+      "length": "2:50",
+      "feat": "Melissa Modifer",
+      "song": "closure",
+      "links": {
+        "spotify": "https://open.spotify.com/track/3OZ9Hx9VTIT4bMue9MwYLN",
+        "apple": "https://music.apple.com/us/album/closure-feat-melissa-modifer/1872562409?i=1872562412",
+        "amazonMusic": "https://music.amazon.com/albums/B0GK5VP8YN?trackAsin=B0GK5R9CTF",
+        "tidal": "https://listen.tidal.com/track/493738924",
+        "deezer": "https://www.deezer.com/track/3810130142",
+        "pandora": "https://www.pandora.com/TR:190873886",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/closure-ft-melissa-modifer"
+      },
+      "credits": [
+        {
+          "name": "Alex Valdivia",
+          "role": {
+            "en": "Guitars, banjo, bass, vocals, production",
+            "es": "Guitarras, banjo, bajo, voz, producción"
+          }
+        },
+        {
+          "name": "Maya Valdivia",
+          "role": {
+            "en": "Keyboards, vocals",
+            "es": "Teclados, voz"
+          }
+        },
+        {
+          "name": "Melissa Modifer",
+          "role": {
+            "en": "Vocals",
+            "es": "Voz"
+          }
+        },
+        {
+          "name": "David Carrasco",
+          "role": {
+            "en": "Drums",
+            "es": "Batería"
+          }
+        }
+      ]
+    },
+    {
+      "title": "The Place We Never Built",
+      "length": "3:11",
+      "song": "the-place-we-never-built",
+      "links": {
+        "spotify": "https://open.spotify.com/track/7qlT9YP4AzD1FIY1esQ1ts",
+        "apple": "https://music.apple.com/us/album/the-place-we-never-built/1872562409?i=1872562413",
+        "amazonMusic": "https://music.amazon.com/albums/B0GK5VP8YN?trackAsin=B0GK6PLZ16",
+        "tidal": "https://listen.tidal.com/track/493738925",
+        "deezer": "https://www.deezer.com/track/3810130152",
+        "pandora": "https://www.pandora.com/TR:190873887",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/the-place-we-never-built"
+      },
+      "credits": [
+        {
+          "name": "Alex Valdivia",
+          "role": {
+            "en": "Guitars, bass, vocals, production",
+            "es": "Guitarras, bajo, voz, producción"
+          }
+        },
+        {
+          "name": "Maya Valdivia",
+          "role": {
+            "en": "Keyboards, vocals",
+            "es": "Teclados, voz"
+          }
+        },
+        {
+          "name": "David Carrasco",
+          "role": {
+            "en": "Drums",
+            "es": "Batería"
+          }
+        }
+      ]
+    },
+    {
+      "title": "The River Is Frozen",
+      "length": "3:50",
+      "song": "the-river-is-frozen",
+      "links": {
+        "spotify": "https://open.spotify.com/track/1hj5LBsl9L9Kxk0gprXeFM",
+        "apple": "https://music.apple.com/us/album/the-river-is-frozen/1872562409?i=1872562414",
+        "amazonMusic": "https://music.amazon.com/albums/B0GK5VP8YN?trackAsin=B0GK6LZCV5",
+        "tidal": "https://listen.tidal.com/track/493738926",
+        "deezer": "https://www.deezer.com/track/3810130162",
+        "pandora": "https://www.pandora.com/TR:190873888",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/the-river-is-frozen"
+      },
+      "credits": [
+        {
+          "name": "Alex Valdivia",
+          "role": {
+            "en": "Guitars, bass, vocals, production",
+            "es": "Guitarras, bajo, voz, producción"
+          }
+        },
+        {
+          "name": "Maya Valdivia",
+          "role": {
+            "en": "Keyboards, vocals",
+            "es": "Teclados, voz"
+          }
+        },
+        {
+          "name": "David Carrasco",
+          "role": {
+            "en": "Drums",
+            "es": "Batería"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Northern City Lights",
+      "length": "3:45",
+      "song": "northern-city-lights",
+      "links": {
+        "spotify": "https://open.spotify.com/track/6NMiit87Hf7O3JCSHfmiLW",
+        "apple": "https://music.apple.com/us/album/northern-city-lights/1872562409?i=1872562415",
+        "amazonMusic": "https://music.amazon.com/albums/B0GK5VP8YN?trackAsin=B0GK6DS28G",
+        "tidal": "https://listen.tidal.com/track/493738927",
+        "deezer": "https://www.deezer.com/track/3810130172",
+        "pandora": "https://www.pandora.com/TR:190873889",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/northern-city-lights"
+      },
+      "credits": [
+        {
+          "name": "Alex Valdivia",
+          "role": {
+            "en": "Guitars, bass, vocals, production",
+            "es": "Guitarras, bajo, voz, producción"
+          }
+        },
+        {
+          "name": "Maya Valdivia",
+          "role": {
+            "en": "Keyboards, vocals",
+            "es": "Teclados, voz"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Keyboard Social Justice Warrior",
+      "length": "3:49",
+      "feat": "Melissa Modifer",
+      "song": "keyboard-social-justice-warrior",
+      "links": {
+        "spotify": "https://open.spotify.com/track/1SwEoJmovlQSM6j6BD9OF5",
+        "apple": "https://music.apple.com/us/album/keyboard-social-justice-warrior-feat-melissa-modifer/1872562409?i=1872562417",
+        "amazonMusic": "https://music.amazon.com/albums/B0GK5VP8YN?trackAsin=B0GK79XD1F",
+        "tidal": "https://listen.tidal.com/track/493738928",
+        "deezer": "https://www.deezer.com/track/3810130182",
+        "pandora": "https://www.pandora.com/TR:190873890",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/keyboard-social-justice-warrior-ft-melissa-modifer"
+      },
+      "credits": [
+        {
+          "name": "Alex Valdivia",
+          "role": {
+            "en": "Guitars, banjo, bass, drums, vocals, production",
+            "es": "Guitarras, banjo, bajo, batería, voz, producción"
+          }
+        },
+        {
+          "name": "Maya Valdivia",
+          "role": {
+            "en": "Keyboards, vocals",
+            "es": "Teclados, voz"
+          }
+        },
+        {
+          "name": "Melissa Modifer",
+          "role": {
+            "en": "Vocals",
+            "es": "Voz"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Easier",
+      "length": "3:36",
+      "feat": "Laura Bravo",
+      "song": "easier",
+      "links": {
+        "spotify": "https://open.spotify.com/track/56YqtK1knDXrsE3BAP7K9c",
+        "apple": "https://music.apple.com/us/album/easier-feat-laura-bravo/1872562409?i=1872562418",
+        "amazonMusic": "https://music.amazon.com/albums/B0GK5VP8YN?trackAsin=B0GK6F1YYR",
+        "tidal": "https://listen.tidal.com/track/493738929",
+        "deezer": "https://www.deezer.com/track/3810130192",
+        "pandora": "https://www.pandora.com/TR:190873892",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/easier-ft-laura-bravo"
+      },
+      "credits": [
+        {
+          "name": "Alex Valdivia",
+          "role": {
+            "en": "Guitars, bass, vocals, production",
+            "es": "Guitarras, bajo, voz, producción"
+          }
+        },
+        {
+          "name": "Maya Valdivia",
+          "role": {
+            "en": "Keyboards, vocals",
+            "es": "Teclados, voz"
+          }
+        },
+        {
+          "name": "Laura Bravo",
+          "role": {
+            "en": "Vocals",
+            "es": "Voz"
+          }
+        },
+        {
+          "name": "David Carrasco",
+          "role": {
+            "en": "Drums",
+            "es": "Batería"
+          }
+        }
+      ]
+    },
+    {
+      "title": "A Thing That Thinks Its A Thing",
+      "length": "4:13",
+      "feat": "Laura Bravo",
+      "song": "a-thing-that-thinks-its-a-thing",
+      "links": {
+        "spotify": "https://open.spotify.com/track/6zjVcG0M1DCk7U5gSWA2fb",
+        "apple": "https://music.apple.com/us/album/a-thing-that-thinks-its-a-thing-feat-laura-bravo/1872562409?i=1872562419",
+        "amazonMusic": "https://music.amazon.com/albums/B0GK5VP8YN?trackAsin=B0GK693FZ4",
+        "tidal": "https://listen.tidal.com/track/493738930",
+        "deezer": "https://www.deezer.com/track/3810130202",
+        "pandora": "https://www.pandora.com/TR:190873893",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/a-thing-that-thinks-its-a-thing-ft-laura-bravo"
+      },
+      "credits": [
+        {
+          "name": "Alex Valdivia",
+          "role": {
+            "en": "Guitars, bass, drums, vocals, production",
+            "es": "Guitarras, bajo, batería, voz, producción"
+          }
+        },
+        {
+          "name": "Maya Valdivia",
+          "role": {
+            "en": "Keyboards, vocals",
+            "es": "Teclados, voz"
+          }
+        },
+        {
+          "name": "Laura Bravo",
+          "role": {
+            "en": "Vocals",
+            "es": "Voz"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Rubicon",
+      "length": "2:45",
+      "feat": "Melissa Modifer",
+      "song": "rubicon",
+      "links": {
+        "spotify": "https://open.spotify.com/track/5otaSt8RI4N9noGWNF6TpU",
+        "apple": "https://music.apple.com/us/album/rubicon-feat-melissa-modifer/1872562409?i=1872562420",
+        "amazonMusic": "https://music.amazon.com/albums/B0GK5VP8YN?trackAsin=B0GK6L3ND5",
+        "tidal": "https://listen.tidal.com/track/493738931",
+        "deezer": "https://www.deezer.com/track/3810130212",
+        "pandora": "https://www.pandora.com/TR:190873895",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/rubicon-ft-melissa-modifer"
+      },
+      "credits": [
+        {
+          "name": "Alex Valdivia",
+          "role": {
+            "en": "Guitars, bass, vocals, production",
+            "es": "Guitarras, bajo, voz, producción"
+          }
+        },
+        {
+          "name": "Maya Valdivia",
+          "role": {
+            "en": "Keyboards, vocals",
+            "es": "Teclados, voz"
+          }
+        },
+        {
+          "name": "Melissa Modifer",
+          "role": {
+            "en": "Vocals",
+            "es": "Voz"
+          }
+        }
+      ]
+    },
+    {
+      "title": "All That Is Inside",
+      "length": "4:31",
+      "feat": "Sandi Shorago",
+      "song": "all-that-is-inside",
+      "links": {
+        "spotify": "https://open.spotify.com/track/3ugHUzT1uPoBTiJdvT6IxA",
+        "apple": "https://music.apple.com/us/album/all-that-is-inside-feat-sandi-shorago/1872562409?i=1872562602",
+        "amazonMusic": "https://music.amazon.com/albums/B0GK5VP8YN?trackAsin=B0GK69T5QV",
+        "tidal": "https://listen.tidal.com/track/493738932",
+        "deezer": "https://www.deezer.com/track/3810130222",
+        "pandora": "https://www.pandora.com/TR:190873897",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/all-that-is-inside-ft-sandi-shorago"
+      },
+      "credits": [
+        {
+          "name": "Alex Valdivia",
+          "role": {
+            "en": "Guitars, bass, drums, vocals, production",
+            "es": "Guitarras, bajo, batería, voz, producción"
+          }
+        },
+        {
+          "name": "Maya Valdivia",
+          "role": {
+            "en": "Keyboards, vocals",
+            "es": "Teclados, voz"
+          }
+        },
+        {
+          "name": "Sandi Shorago",
+          "role": {
+            "en": "Vocals",
+            "es": "Voz"
+          }
+        }
+      ]
+    },
+    {
+      "title": "The Sound Less Traveled",
+      "length": "2:30",
+      "song": "the-sound-less-traveled",
+      "links": {
+        "spotify": "https://open.spotify.com/track/1Qzv4pWpFgj7fX20mlSrG6",
+        "apple": "https://music.apple.com/us/album/the-sound-less-traveled/1872562409?i=1872562603",
+        "amazonMusic": "https://music.amazon.com/albums/B0GK5VP8YN?trackAsin=B0GK6BDBH7",
+        "tidal": "https://listen.tidal.com/track/493738933",
+        "deezer": "https://www.deezer.com/track/3810130232",
+        "pandora": "https://www.pandora.com/TR:190873899",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/the-sound-less-traveled"
+      },
+      "credits": [
+        {
+          "name": "Alex Valdivia",
+          "role": {
+            "en": "Guitars, bass, vocals, production",
+            "es": "Guitarras, bajo, voz, producción"
+          }
+        },
+        {
+          "name": "Maya Valdivia",
+          "role": {
+            "en": "Keyboards, vocals",
+            "es": "Teclados, voz"
+          }
+        },
+        {
+          "name": "David Carrasco",
+          "role": {
+            "en": "Drums",
+            "es": "Batería"
+          }
+        }
+      ]
+    },
+    {
+      "title": "A Cloak",
+      "length": "4:20",
+      "song": "a-cloak",
+      "links": {
+        "spotify": "https://open.spotify.com/track/0AmFhD36PFjYI7uszwhtO0",
+        "apple": "https://music.apple.com/us/album/a-cloak/1872562409?i=1872562605",
+        "amazonMusic": "https://music.amazon.com/albums/B0GK5VP8YN?trackAsin=B0GK6P8C4W",
+        "tidal": "https://listen.tidal.com/track/493738934",
+        "deezer": "https://www.deezer.com/track/3810130242",
+        "pandora": "https://www.pandora.com/TR:190873901",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/a-cloak"
+      },
+      "credits": [
+        {
+          "name": "Alex Valdivia",
+          "role": {
+            "en": "Guitars, bass, vocals, production",
+            "es": "Guitarras, bajo, voz, producción"
+          }
+        },
+        {
+          "name": "Maya Valdivia",
+          "role": {
+            "en": "Keyboards, vocals",
+            "es": "Teclados, voz"
+          }
+        },
+        {
+          "name": "David Carrasco",
+          "role": {
+            "en": "Drums",
+            "es": "Batería"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Tether",
+      "length": "5:03",
+      "song": "tether",
+      "links": {
+        "spotify": "https://open.spotify.com/track/4qe7SEpynWl0hzpWD4YYKP",
+        "apple": "https://music.apple.com/us/album/tether/1872562409?i=1872562606",
+        "amazonMusic": "https://music.amazon.com/albums/B0GK5VP8YN?trackAsin=B0GK6GDLB4",
+        "tidal": "https://listen.tidal.com/track/493738935",
+        "deezer": "https://www.deezer.com/track/3810130252",
+        "pandora": "https://www.pandora.com/TR:190873903",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/tether"
+      },
+      "credits": [
+        {
+          "name": "Alex Valdivia",
+          "role": {
+            "en": "Guitars, banjo, bass, vocals, production",
+            "es": "Guitarras, banjo, bajo, voz, producción"
+          }
+        },
+        {
+          "name": "Maya Valdivia",
+          "role": {
+            "en": "Keyboards, vocals",
+            "es": "Teclados, voz"
+          }
+        }
+      ]
+    }
+  ],
+  "recordedAt": "Celeste",
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Guitars, bass, banjo, drums, vocals, production",
+        "es": "Guitarras, bajo, banjo, batería, voz, producción"
+      }
+    },
+    {
+      "name": "Maya Valdivia",
+      "role": {
+        "en": "Keyboards, vocals",
+        "es": "Teclados, voz"
+      }
+    },
+    {
+      "name": "David Carrasco",
+      "role": {
+        "en": "Drums",
+        "es": "Batería"
+      }
+    },
+    {
+      "name": "Lupe Sanchez",
+      "role": {
+        "en": "Violin",
+        "es": "Violín"
+      }
+    },
+    {
+      "name": "Melissa Modifer",
+      "role": {
+        "en": "Vocals",
+        "es": "Voz"
+      }
+    },
+    {
+      "name": "Laura Bravo",
+      "role": {
+        "en": "Vocals",
+        "es": "Voz"
+      }
+    },
+    {
+      "name": "Sandi Shorago",
+      "role": {
+        "en": "Vocals",
+        "es": "Voz"
+      }
+    }
+  ],
+  "spotify": "https://open.spotify.com/album/4whCZjm0hR8mFEpSkkl369",
+  "amazonMusic": "https://music.amazon.com/albums/B0GK5VP8YN",
+  "tidal": "https://listen.tidal.com/album/493738921",
+  "deezer": "https://www.deezer.com/album/907365562",
+  "pandora": "https://www.pandora.com/AL:60459875",
+  "related": [
+    "minnesota",
+    "airports",
+    "from-the-land-of-milk-and-honey"
+  ]
+}

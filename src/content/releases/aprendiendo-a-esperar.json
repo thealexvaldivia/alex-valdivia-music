@@ -1,0 +1,65 @@
+{
+  "title": "Aprendiendo a Esperar",
+  "year": 2021,
+  "type": "single",
+  "apple": "https://music.apple.com/us/album/aprendiendo-a-esperar-feat-elmer-ferrer-single/1596020948",
+  "credit": "Alex Valdivia, feat. Elmer Ferrer",
+  "cover": "../../assets/covers/aprendiendo-a-esperar.jpg",
+  "spotify": "https://open.spotify.com/album/0bE6yQJgpkejNd4vIV6yVv",
+  "amazonMusic": "https://music.amazon.com/albums/B09M2ZZK3D",
+  "deezer": "https://www.deezer.com/album/273519842",
+  "pandora": "https://www.pandora.com/TR:54267073",
+  "date": "2021-11-28",
+  "note": {
+    "en": "A song from Soledades, released two months before the album.",
+    "es": "Una canción de Soledades, publicada dos meses antes que el álbum."
+  },
+  "related": [
+    "soledades"
+  ],
+  "tracks": [
+    {
+      "title": "Aprendiendo a Esperar",
+      "feat": "Los Rabanales",
+      "length": "4:41",
+      "song": "aprendiendo-a-esperar",
+      "links": {
+        "spotify": "https://open.spotify.com/track/7MAZd33HWPwbxQTjqobCCR",
+        "apple": "https://music.apple.com/us/album/aprendiendo-a-esperar-feat-elmer-ferrer/1596020948?i=1596020950",
+        "amazonMusic": "https://music.amazon.com/albums/B09M2ZZK3D?trackAsin=B09M2MDR51",
+        "deezer": "https://www.deezer.com/track/1557680012",
+        "pandora": "https://www.pandora.com/TR:54267073"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Songwriting, vocals, guitars, arrangements, production",
+        "es": "Composición, voz, guitarras, arreglos, producción"
+      }
+    },
+    {
+      "name": "Elmer Ferrer",
+      "role": {
+        "en": "Lead guitar",
+        "es": "Guitarra solista"
+      }
+    },
+    {
+      "name": "David Carrasco",
+      "role": {
+        "en": "Drums, Los Rabanales",
+        "es": "Batería, Los Rabanales"
+      }
+    },
+    {
+      "name": "Douglas Lezameta",
+      "role": {
+        "en": "Bass, Los Rabanales",
+        "es": "Bajo, Los Rabanales"
+      }
+    }
+  ]
+}

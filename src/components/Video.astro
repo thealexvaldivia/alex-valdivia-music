@@ -1,0 +1,24 @@
+---
+/** A video's thumbnail and a line of text. Opens on YouTube. */
+import { Image } from 'astro:assets';
+import { copy, type Lang } from '../lib/i18n';
+
+interface Props {
+  id: string;
+  image: ImageMetadata;
+  /** The song, where the page doesn't already say it. */
+  title?: string;
+  text: string;
+  sizes: string;
+  lang: Lang;
+}
+const { id, image, title, text, sizes, lang } = Astro.props;
+---
+<a class="video" data-video={id} href={`https://www.youtube.com/watch?v=${id}`} aria-label={`${copy[lang].watchVideo}: ${title ? `${title}, ` : ''}${text}`}>
+  <span class="frame">
+    <Image src={image} alt="" widths={[360, 640, 960]} sizes={sizes} />
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" /></svg>
+  </span>
+  {title && <span class="label">{title}</span>}
+  <small>{text}</small>
+</a>

@@ -1,0 +1,29 @@
+---
+import { getCollection } from 'astro:content';
+import Button from './Button.astro';
+import { copy, formatDate, type Lang } from '../lib/i18n';
+
+const { lang } = Astro.props as { lang: Lang };
+const t = copy[lang];
+/* Past shows drop off at the next build. */
+const yesterday = Date.now() - 24 * 60 * 60 * 1000;
+const shows = (await getCollection('shows', (s) => s.data.date.getTime() > yesterday)).sort(
+  (a, b) => a.data.date.getTime() - b.data.date.getTime(),
+);
+---
+{shows.length > 0 && (
+  <ul class="rows">
+    {shows.map(({ data }) => (
+      <li>
+        <div class="row">
+          <div>
+            <strong><time datetime={data.date.toISOString().slice(0, 10)}>{formatDate(data.date, lang)}</time></strong>
+            <div>{data.title}</div>
+            <small>{data.who}. {data.venue ? `${data.venue}, ${data.place}` : `${data.place}. ${t.venueSoon}`}</small>
+          </div>
+          {data.tickets && <Button href={data.tickets} quiet>{t.tickets}</Button>}
+        </div>
+      </li>
+    ))}
+  </ul>
+)}

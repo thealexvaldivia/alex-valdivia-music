@@ -1,0 +1,15 @@
+{
+  "title": "Azules Guitarras",
+  "language": "es",
+  "lyrics": [],
+  "videos": [
+    {
+      "id": "U0242buvBm0",
+      "image": "../../assets/videos/U0242buvBm0.jpg",
+      "caption": {
+        "en": "Celeste Sessions",
+        "es": "Celeste Sessions"
+      }
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "title": "Tierra Querida",
+  "year": 2021,
+  "type": "guest",
+  "credit": "Tony Suárez",
+  "apple": "https://music.apple.com/us/album/tierra-querida-feat-amed-soto-amaury-muro-alex-valdivia/1559535843",
+  "cover": "../../assets/covers/tierra-querida.jpg",
+  "spotify": "https://open.spotify.com/album/1ND2MXD1zfAxZhHzOzyEyk",
+  "amazonMusic": "https://music.amazon.com/albums/B08Z795SDJ",
+  "tidal": "https://listen.tidal.com/track/177359113",
+  "deezer": "https://www.deezer.com/album/215652622",
+  "pandora": "https://www.pandora.com/TR:42749521",
+  "date": "2021-03-23",
+  "note": {
+    "en": "A song by Tony Suárez, with Alex as one of the guests.",
+    "es": "Una canción de Tony Suárez, con Alex entre los invitados."
+  },
+  "tracks": [
+    {
+      "title": "Tierra Querida",
+      "feat": "Amaury Muro, Amed Soto, Will Plus & Yasiel Ledesma",
+      "length": "4:08",
+      "song": "tierra-querida",
+      "links": {
+        "spotify": "https://open.spotify.com/track/5gCjNjkptnxVrtHSkih3Wu",
+        "apple": "https://music.apple.com/us/album/tierra-querida-feat-amed-soto-amaury-muro-alex-valdivia/1559535843?i=1559535844",
+        "amazonMusic": "https://music.amazon.com/albums/B08Z795SDJ?trackAsin=B08Z7GZLW8",
+        "tidal": "https://listen.tidal.com/track/177359113",
+        "deezer": "https://www.deezer.com/track/1279088612",
+        "pandora": "https://www.pandora.com/TR:42749521"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Tony Suárez",
+      "role": {
+        "en": "Songwriting",
+        "es": "Composición"
+      }
+    },
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Vocals",
+        "es": "Voz"
+      }
+    },
+    {
+      "name": "Amaury Muro",
+      "role": {
+        "en": "Vocals",
+        "es": "Voz"
+      }
+    },
+    {
+      "name": "Amed Soto",
+      "role": {
+        "en": "Vocals",
+        "es": "Voz"
+      }
+    },
+    {
+      "name": "Will Plus",
+      "role": {
+        "en": "Vocals, guitar",
+        "es": "Voz, guitarra"
+      }
+    },
+    {
+      "name": "Yasiel Ledesma",
+      "role": {
+        "en": "Vocals",
+        "es": "Voz"
+      }
+    }
+  ]
+}

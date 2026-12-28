@@ -1,0 +1,62 @@
+{
+  "title": "From the Land of Milk and Honey",
+  "year": 2025,
+  "type": "single",
+  "apple": "https://music.apple.com/us/album/from-the-land-of-milk-and-honey-feat-lupe-sanchez-single/1855004992",
+  "date": "2025-11-09",
+  "credit": "Alex Valdivia & Maya Valdivia, feat. Lupe Sanchez",
+  "cover": "../../assets/covers/milk-and-honey.jpg",
+  "tags": [
+    "duo"
+  ],
+  "spotify": "https://open.spotify.com/album/7r5Fq9WiE085BzfZnM41te",
+  "amazonMusic": "https://music.amazon.com/albums/B0G3F5KFXH",
+  "tidal": "https://listen.tidal.com/track/475617292",
+  "deezer": "https://www.deezer.com/album/861602842",
+  "note": {
+    "en": "A song in English by Alex and Maya, with Lupe Sanchez.",
+    "es": "Una canción en inglés de Alex y Maya, con Lupe Sanchez."
+  },
+  "related": [
+    "measure-the-silence",
+    "minnesota",
+    "airports"
+  ],
+  "tracks": [
+    {
+      "title": "From the Land of Milk and Honey",
+      "length": "3:57",
+      "song": "from-the-land-of-milk-and-honey",
+      "links": {
+        "spotify": "https://open.spotify.com/track/4sqXhhfx3iuTPmjVWkgKXb",
+        "apple": "https://music.apple.com/us/album/from-the-land-of-milk-and-honey-feat-lupe-sanchez/1855004992?i=1855004993",
+        "amazonMusic": "https://music.amazon.com/albums/B0G3F5KFXH?trackAsin=B0G3F4XVV4",
+        "tidal": "https://listen.tidal.com/track/475617292",
+        "deezer": "https://www.deezer.com/track/3671355002"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Songwriting, vocals, guitars, arrangements, production",
+        "es": "Composición, voz, guitarras, arreglos, producción"
+      }
+    },
+    {
+      "name": "Maya Valdivia",
+      "role": {
+        "en": "Vocals, keyboards",
+        "es": "Voz, teclados"
+      }
+    },
+    {
+      "name": "Lupe Sanchez",
+      "role": {
+        "en": "Violin",
+        "es": "Violín"
+      }
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+---
+/** The site's design system, shown with the real components. Not linked or indexed. */
+import { getEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Button from '../../components/Button.astro';
+import CoverLink from '../../components/CoverLink.astro';
+import Listen from '../../components/Listen.astro';
+import Photo from '../../components/Photo.astro';
+import LiveVideos from '../../components/LiveVideos.astro';
+import Shows from '../../components/Shows.astro';
+import solo from '../../assets/photos/solo.jpg';
+import { copy, href, langPaths, type Lang } from '../../lib/i18n';
+
+export const getStaticPaths = langPaths;
+const { lang } = Astro.props as { lang: Lang };
+const t = copy[lang];
+const album = (await getEntry('releases', 'measure-the-silence'))!;
+const say = {
+  en: { title: 'Design system', intro: 'Every page is built from these parts. Change one here and it changes everywhere.', rule: 'One rule for alignment: headings, text and buttons start at the left edge of their column. On a phone, buttons fill the column.', color: 'Color', type: 'Type', buttons: 'Buttons', main: 'Main action', quiet: 'Other action', listen: 'Listening links', rows: 'Rows', covers: 'Covers', videos: 'Videos', photos: 'Photographs', photoRule: 'Photographs are shown as they are. Only the cloud, mist or sunlight over them moves.', names: ['Page', 'Text', 'Quiet text', 'Lines'], large: 'Large title', title2: 'Title', small: 'Small title', lede: 'Opening text, set in Newsreader.', body: 'Body text, set in DM Sans.', label: 'Label' },
+  es: { title: 'Sistema de diseño', intro: 'Todas las páginas se arman con estas piezas. Si cambia una aquí, cambia en todo el sitio.', rule: 'Una sola regla de alineación: títulos, texto y botones empiezan en el borde izquierdo de su columna. En el teléfono, los botones ocupan toda la columna.', color: 'Color', type: 'Tipografía', buttons: 'Botones', main: 'Acción principal', quiet: 'Otra acción', listen: 'Enlaces para escuchar', rows: 'Filas', covers: 'Portadas', videos: 'Videos', photos: 'Fotografías', photoRule: 'Las fotos se muestran tal como son. Solo se mueven las nubes, la niebla o la luz del sol.', names: ['Página', 'Texto', 'Texto secundario', 'Líneas'], large: 'Título grande', title2: 'Título', small: 'Título pequeño', lede: 'Texto de entrada, en Newsreader.', body: 'Texto general, en DM Sans.', label: 'Etiqueta' },
+}[lang];
+const colors = ['--black', '--bone', '--dim', '--line'];
+---
+<Base lang={lang} path="/design-system" title={say.title} hidden>
+  <section class="section wrap stack">
+    <h1>{say.title}</h1>
+    <p class="lede">{say.intro}</p>
+    <p>{say.rule}</p>
+  </section>
+  <section class="section wrap stack">
+    <h2 class="title-small">{say.color}</h2>
+    <ul class="grid">
+      {colors.map((c, i) => <li><div style={`height: 96px; border: 1px solid var(--line); background: var(${c})`} /><p class="fine">{say.names[i]}</p></li>)}
+    </ul>
+  </section>
+  <section class="section wrap stack">
+    <h2 class="title-small">{say.type}</h2>
+    <p class="quote">Alex Valdivia</p>
+    <h3 class="title-large">{say.large}</h3>
+    <h2>{say.title2}</h2>
+    <h2 class="title-small">{say.small}</h2>
+    <p class="lede">{say.lede}</p>
+    <p>{say.body}</p>
+    <p class="label">{say.label}</p>
+  </section>
+  <section class="section wrap stack">
+    <h2 class="title-small">{say.buttons}</h2>
+    <p class="actions"><Button href="#main">{say.main}</Button><Button href="#main" quiet>{say.quiet}</Button></p>
+    <h3 class="label">{say.listen}</h3>
+    <Listen links={album.data} />
+  </section>
+  <section class="section wrap stack">
+    <h2 class="title-small">{say.rows}</h2>
+    <ol class="rows">
+      {album.data.tracks.slice(0, 3).map((track, i) => (
+        <li><a class="row numbered" href={href(lang, `/lyrics/${track.song.id}`)}><span class="side">{i + 1}</span><span class="label">{track.title}</span><span class="side">{track.length}</span></a></li>
+      ))}
+    </ol>
+    <Shows lang={lang} />
+  </section>
+  <section class="section wrap stack">
+    <h2 class="title-small">{say.covers}</h2>
+    <ul class="grid"><CoverLink release={album} lang={lang}>{album.data.year}</CoverLink></ul>
+  </section>
+  <section class="section wrap stack">
+    <h2 class="title-small">{say.videos}</h2>
+    <LiveVideos lang={lang} />
+  </section>
+  <section class="section wrap split">
+    <Photo src={solo} alt={t.altSolo} air="solo" shape="tall" widths={[480, 720, 1080]} sizes="(min-width: 720px) 46vw, 92vw" />
+    <div class="stack"><h2 class="title-small">{say.photos}</h2><p>{say.photoRule}</p></div>
+  </section>
+</Base>

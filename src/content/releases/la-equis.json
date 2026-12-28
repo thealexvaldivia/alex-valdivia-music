@@ -1,0 +1,144 @@
+{
+  "title": "La Equis",
+  "year": 2018,
+  "type": "album",
+  "apple": "https://music.apple.com/us/album/la-equis/1351483737",
+  "cover": "../../assets/covers/la-equis.jpg",
+  "amazonMusic": "https://music.amazon.com/albums/B079YXL2VD",
+  "tidal": "https://listen.tidal.com/album/85001408",
+  "deezer": "https://www.deezer.com/album/57676452",
+  "pandora": "https://www.pandora.com/AL:16900247",
+  "bandcamp": "https://alexvaldivia.bandcamp.com/album/la-equis",
+  "date": "2018-02-18",
+  "note": {
+    "en": "X marks the spot. Nine songs in Spanish laid out like a treasure hunt, with rules for the crew, a mutiny, and a map at the end.",
+    "es": "La equis marca el lugar. Nueve canciones en español contadas como la búsqueda de un tesoro, con reglas de a bordo, un motín y un mapa al final."
+  },
+  "tracks": [
+    {
+      "title": "A tientas",
+      "length": "3:12",
+      "song": "a-tientas",
+      "links": {
+        "apple": "https://music.apple.com/us/album/a-tientas/1351483737?i=1351483743",
+        "amazonMusic": "https://music.amazon.com/albums/B079YXL2VD?trackAsin=B079YYK33T",
+        "tidal": "https://listen.tidal.com/track/85001409",
+        "deezer": "https://www.deezer.com/track/465623392",
+        "pandora": "https://www.pandora.com/TR:74708826",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/a-tientas"
+      }
+    },
+    {
+      "title": "La búsqueda",
+      "length": "3:44",
+      "song": "la-busqueda",
+      "links": {
+        "apple": "https://music.apple.com/us/album/la-b%C3%BAsqueda/1351483737?i=1351483744",
+        "amazonMusic": "https://music.amazon.com/albums/B079YXL2VD?trackAsin=B079Z143HF",
+        "deezer": "https://www.deezer.com/track/465623402",
+        "pandora": "https://www.pandora.com/TR:74708827",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/la-b-squeda"
+      }
+    },
+    {
+      "title": "Manual de la entropía",
+      "length": "4:40",
+      "song": "manual-de-la-entropia",
+      "links": {
+        "apple": "https://music.apple.com/us/album/manual-de-la-entrop%C3%ADa/1351483737?i=1351483745",
+        "amazonMusic": "https://music.amazon.com/albums/B079YXL2VD?trackAsin=B079YYFJ18",
+        "tidal": "https://listen.tidal.com/track/85001411",
+        "deezer": "https://www.deezer.com/track/465623412",
+        "pandora": "https://www.pandora.com/TR:74708828",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/manual-de-la-entrop-a"
+      }
+    },
+    {
+      "title": "Preceptos básicos del tesoro",
+      "length": "5:47",
+      "song": "preceptos-basicos-del-tesoro",
+      "links": {
+        "apple": "https://music.apple.com/us/album/preceptos-b%C3%A1sicos-del-tesoro/1351483737?i=1351483746",
+        "amazonMusic": "https://music.amazon.com/albums/B079YXL2VD?trackAsin=B079YZJ32B",
+        "tidal": "https://listen.tidal.com/track/85001412",
+        "deezer": "https://www.deezer.com/track/465623422",
+        "pandora": "https://www.pandora.com/TR:74708829",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/preceptos-b-sicos-del-tesoro"
+      }
+    },
+    {
+      "title": "Instrucciones para hacerse el vivo",
+      "length": "2:48",
+      "song": "instrucciones-para-hacerse-el-vivo",
+      "links": {
+        "apple": "https://music.apple.com/us/album/instrucciones-para-hacerse-el-vivo/1351483737?i=1351483747",
+        "amazonMusic": "https://music.amazon.com/albums/B079YXL2VD?trackAsin=B079Z16122",
+        "tidal": "https://listen.tidal.com/track/85001413",
+        "deezer": "https://www.deezer.com/track/465623432",
+        "pandora": "https://www.pandora.com/TR:74708830",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/instrucciones-para-hacerse-el-vivo"
+      }
+    },
+    {
+      "title": "Directrices de todo motín",
+      "length": "2:55",
+      "song": "directrices-de-todo-motin",
+      "links": {
+        "apple": "https://music.apple.com/us/album/directrices-de-todo-mot%C3%ADn/1351483737?i=1351483748",
+        "amazonMusic": "https://music.amazon.com/albums/B079YXL2VD?trackAsin=B079YZR4GC",
+        "tidal": "https://listen.tidal.com/track/85001414",
+        "deezer": "https://www.deezer.com/track/465623442",
+        "pandora": "https://www.pandora.com/TR:74708831",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/directrices-de-todo-mot-n"
+      }
+    },
+    {
+      "title": "Guía para exabruptos",
+      "length": "7:20",
+      "song": "guia-para-exabruptos",
+      "links": {
+        "apple": "https://music.apple.com/us/album/gu%C3%ADa-para-exabruptos/1351483737?i=1351483749",
+        "amazonMusic": "https://music.amazon.com/albums/B079YXL2VD?trackAsin=B079YYS9MB",
+        "tidal": "https://listen.tidal.com/track/85001415",
+        "deezer": "https://www.deezer.com/track/465623452",
+        "pandora": "https://www.pandora.com/TR:74708832",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/gu-a-para-exabruptos"
+      }
+    },
+    {
+      "title": "Reglas de abordo",
+      "length": "4:46",
+      "song": "reglas-de-abordo",
+      "links": {
+        "apple": "https://music.apple.com/us/album/reglas-de-abordo/1351483737?i=1351483750",
+        "amazonMusic": "https://music.amazon.com/albums/B079YXL2VD?trackAsin=B079YZ6VH2",
+        "tidal": "https://listen.tidal.com/track/85001416",
+        "deezer": "https://www.deezer.com/track/465623462",
+        "pandora": "https://www.pandora.com/TR:74708833",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/reglas-de-abordo"
+      }
+    },
+    {
+      "title": "El mapa",
+      "length": "5:31",
+      "song": "el-mapa",
+      "links": {
+        "apple": "https://music.apple.com/us/album/el-mapa/1351483737?i=1351484201",
+        "amazonMusic": "https://music.amazon.com/albums/B079YXL2VD?trackAsin=B079YYVRYN",
+        "tidal": "https://listen.tidal.com/track/85001417",
+        "deezer": "https://www.deezer.com/track/465623472",
+        "pandora": "https://www.pandora.com/TR:74708834",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/el-mapa"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Songwriting, vocals, all instruments, arrangements, production",
+        "es": "Composición, voz, todos los instrumentos, arreglos, producción"
+      }
+    }
+  ]
+}

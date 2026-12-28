@@ -1,0 +1,58 @@
+{
+  "title": "El Mapa",
+  "language": "es",
+  "lyrics": [
+    [
+      "Que hablen las paredes que arman las siluetas viejas de tu barrio",
+      "Que la plaza nazca sobre las iglesias y se cante el gol",
+      "Y la tierra gire sobre las cabezas y los amuletos",
+      "Que se deje seducir la ciencia por tu corazón",
+      "Que los sortilegios te salven del cielo",
+      "Que los pararrayos guarden tus regalos",
+      "Y te salga el sol por donde estoy",
+      "Escribiendo esta canción"
+    ],
+    [
+      "Que los días que prometen los baúles de tu recompensa",
+      "No roben el banco, no den en el blanco, no te vean pasar",
+      "Que amanezcas sin resaca y bien al lado del significado",
+      "Que te trajo anoche sin darte su nombre ni dejarte hablar",
+      "Que te sobre el aire cuando el cuerpo baile",
+      "Que vuelvas a casa con trofeos",
+      "Y se pegue el sol al refrigerador",
+      "Al oír esta canción",
+      "Que ha sido triste cuando ha hecho daño",
+      "Pero ahora ríe de ti si estás pensándolo",
+      "Si estás ahogando tus aguinaldos",
+      "En el mar de otra canción"
+    ],
+    [
+      "Que dejen abierta la barra más cierta en la que estás tomando",
+      "Que te cante el coro la banda sonora de tu soledad",
+      "Que te dé un impulso mágico exagerado tu zapato",
+      "Y llegues al tope de donde has pensado que debes llegar",
+      "Que estas calles buenas rompan tus cadenas",
+      "Que cuentes los pasos a la equis",
+      "Y te haga desenterrar la gran lección",
+      "El mapa de esta canción"
+    ]
+  ],
+  "videos": [
+    {
+      "id": "GyuCINJSGBw",
+      "image": "../../assets/videos/GyuCINJSGBw.jpg",
+      "caption": {
+        "en": "Studio session",
+        "es": "Sesión en el estudio"
+      }
+    },
+    {
+      "id": "sUNaakEDB9M",
+      "image": "../../assets/videos/sUNaakEDB9M.jpg",
+      "caption": {
+        "en": "Songs of Social Distancing",
+        "es": "Songs of Social Distancing"
+      }
+    }
+  ]
+}

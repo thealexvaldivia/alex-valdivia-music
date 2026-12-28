@@ -1,0 +1,92 @@
+{
+  "title": "Para No Morirme",
+  "year": 2020,
+  "type": "guest",
+  "credit": "Rialengo",
+  "apple": "https://music.apple.com/us/album/para-no-morirme-feat-alex-valdivia-perrozompopo-mari/1545509868",
+  "cover": "../../assets/covers/para-no-morirme.jpg",
+  "spotify": "https://open.spotify.com/album/0aLNFserX4fFwymCiejxW0",
+  "amazonMusic": "https://music.amazon.com/albums/B08QYJ4ZDL",
+  "tidal": "https://listen.tidal.com/track/166673471",
+  "deezer": "https://www.deezer.com/album/194507052",
+  "pandora": "https://www.pandora.com/TR:39272519",
+  "date": "2020-12-21",
+  "note": {
+    "en": "A song by Rialengo, arranged and produced by Alex, who also sings and plays guitar.",
+    "es": "Una canción de Rialengo, con arreglos y producción de Alex, que también canta y toca la guitarra."
+  },
+  "tracks": [
+    {
+      "title": "Para No Morirme",
+      "feat": "Belen Ilé, Mari Moreno & Perrozompopo",
+      "length": "4:15",
+      "song": "para-no-morirme",
+      "links": {
+        "spotify": "https://open.spotify.com/track/2jymkrQERIjTMSTvk64W4p",
+        "apple": "https://music.apple.com/us/album/para-no-morirme-feat-alex-valdivia-perrozompopo-mari/1545509868?i=1545509869",
+        "amazonMusic": "https://music.amazon.com/albums/B08QYJ4ZDL?trackAsin=B08QYZBRB9",
+        "tidal": "https://listen.tidal.com/track/166673471",
+        "deezer": "https://www.deezer.com/track/1183765512",
+        "pandora": "https://www.pandora.com/TR:39272519"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Rialengo",
+      "role": {
+        "en": "Songwriting, vocals",
+        "es": "Composición, voz"
+      }
+    },
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Vocals, guitars, arrangements, production",
+        "es": "Voz, guitarras, arreglos, producción"
+      }
+    },
+    {
+      "name": "Belen Ilé",
+      "role": {
+        "en": "Vocals",
+        "es": "Voz"
+      }
+    },
+    {
+      "name": "Mari Moreno",
+      "role": {
+        "en": "Vocals",
+        "es": "Voz"
+      }
+    },
+    {
+      "name": "Perrozompopo",
+      "role": {
+        "en": "Vocals",
+        "es": "Voz"
+      }
+    },
+    {
+      "name": "Benny Maldonado",
+      "role": {
+        "en": "Percussion",
+        "es": "Percusión"
+      }
+    },
+    {
+      "name": "Pedro Viquez",
+      "role": {
+        "en": "Bass",
+        "es": "Bajo"
+      }
+    },
+    {
+      "name": "Carlos Loría",
+      "role": {
+        "en": "Drums",
+        "es": "Batería"
+      }
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "title": "Despedida",
+  "language": "es",
+  "lyrics": [
+    [
+      "De la cocina a la oficina me paseaba por la vida",
+      "Como un pollo en un mercado",
+      "Y el calorcito que escondía la promesa de la huida",
+      "Lo llevaba bien guardado",
+      "Las calles no me conocían y tu boca no mentía",
+      "Y la cama era un tejado",
+      "Y las vecinas se volvían a asomar por celosías",
+      "Descubriendo el pan guardado"
+    ],
+    [
+      "La calle me adivinó",
+      "Y me aprendí su señal",
+      "Y no hubo esquina sin mí",
+      "Ni acera sin caminar"
+    ],
+    [
+      "Y me aprendí la travesía del poeta que volvía",
+      "Con el traje malgastado",
+      "Y con la barba consumida por sirenas y mordidas",
+      "De tiburones ganados",
+      "Y me advertí en la pobre vía del actor que no saldría",
+      "En el elenco avisado",
+      "Y quise dar la vuelta un día al calor que prometía",
+      "Estar lejos y añorado"
+    ],
+    [
+      "Cuando apretó el porvenir",
+      "Por el pescuezo animal",
+      "Me sentí vivo sin ti",
+      "Y no paré en tu portal"
+    ],
+    [
+      "Tu boca supo mentir",
+      "La cama quiso estorbar",
+      "Y adiviné mi país",
+      "Sin un museo en mi hogar"
+    ],
+    [
+      "Sin una estatua feliz",
+      "Que recordara mi faz",
+      "Y lo triste frente a mí",
+      "Dejando triste detrás"
+    ],
+    [
+      "Y me voy, que me voy, te digo así que me voy",
+      "Me voy silbando un trino sin techo y sin paredes y sin despecho"
+    ],
+    [
+      "Y me voy, que me voy, te digo así que me voy",
+      "Un día verás que regreso estrecho de polvareda, me lo sospecho"
+    ],
+    [
+      "Y me voy, que me voy, te digo así que me voy",
+      "A echarle huellas a las heridas que no son mías, no todavía"
+    ],
+    [
+      "Y me voy, que me voy, te digo así que me voy",
+      "Allá a lo lejos se le vislumbra, otro teatro de las penumbras."
+    ]
+  ],
+  "videos": [
+    {
+      "id": "D5zME5jXKBg",
+      "image": "../../assets/videos/D5zME5jXKBg.jpg",
+      "caption": {
+        "en": "Songs of Social Distancing",
+        "es": "Songs of Social Distancing"
+      }
+    }
+  ]
+}

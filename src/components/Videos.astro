@@ -1,0 +1,17 @@
+---
+/** A song's videos. */
+import type { CollectionEntry } from 'astro:content';
+import type { Lang } from '../lib/i18n';
+import Video from './Video.astro';
+
+interface Props {
+  videos: CollectionEntry<'songs'>['data']['videos'];
+  lang: Lang;
+}
+const { videos, lang } = Astro.props;
+---
+<ul class="videos">
+  {videos.map(({ id, image, caption }) => (
+    <li><Video id={id} image={image} text={caption[lang]} sizes="(min-width: 720px) 46vw, 92vw" lang={lang} /></li>
+  ))}
+</ul>

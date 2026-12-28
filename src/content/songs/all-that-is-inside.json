@@ -1,0 +1,34 @@
+{
+  "title": "All That Is Inside",
+  "language": "en",
+  "lyrics": [
+    [
+      "Should I go on as if nothing is gone?",
+      "And should I put on a face?",
+      "And in the absence of answer, a song",
+      "And when in trouble, some grace",
+      "I’ll go along for as long as I can",
+      "All is fire, everything is great",
+      "You know I always do land on my feet",
+      "But thanks for showing you care"
+    ],
+    [
+      "Inside, all that is inside",
+      "I keep it on lockdown",
+      "You know how it goes",
+      "Steady, outside is steady,",
+      "I’m at the ready",
+      "Eyes on the road"
+    ]
+  ],
+  "videos": [
+    {
+      "id": "VEuBUqGeCUQ",
+      "image": "../../assets/videos/VEuBUqGeCUQ.jpg",
+      "caption": {
+        "en": "Live at Little Green",
+        "es": "En vivo en Little Green"
+      }
+    }
+  ]
+}

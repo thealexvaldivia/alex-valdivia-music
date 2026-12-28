@@ -1,0 +1,23 @@
+{
+  "title": "Esqueletos al sol",
+  "language": "es",
+  "lyrics": [],
+  "videos": [
+    {
+      "id": "QET9mxeiTcY",
+      "image": "../../assets/videos/QET9mxeiTcY.jpg",
+      "caption": {
+        "en": "Triptico, live",
+        "es": "Triptico, en vivo"
+      }
+    },
+    {
+      "id": "mJCC4OwIuh8",
+      "image": "../../assets/videos/mJCC4OwIuh8.jpg",
+      "caption": {
+        "en": "Live",
+        "es": "En vivo"
+      }
+    }
+  ]
+}

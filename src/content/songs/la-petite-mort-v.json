@@ -1,0 +1,48 @@
+{
+  "title": "La Petite Mort V",
+  "language": "es",
+  "lyrics": [
+    [
+      "Nada,",
+      "Nada queda, nada espera por mi.",
+      "Ecos y pisadas",
+      "De un gigante que se acuesta a dormir."
+    ],
+    [
+      "Descubriendo el agujero",
+      "Somos dioses y pioneros.",
+      "No sabemos desaparecer",
+      "Porque, al parecer,",
+      "La ciencia nos acompleja",
+      "Con culto a la moraleja.",
+      "Comenzamos a desvanecer",
+      "En la nada."
+    ],
+    [
+      "Nada,",
+      "Nada llega. Nada que hay que temer.",
+      "Ruidos en la noche",
+      "Y estas luces son mentira también."
+    ],
+    [
+      "Universos paralelos",
+      "De electrones que surgieron",
+      "Al mirarnos y quisieron ser,",
+      "(Solamente ser)",
+      "Y por ser seremos todos:",
+      "Unos tristes, otros solos",
+      "En el viaje, sin querer caer",
+      "En la nada."
+    ]
+  ],
+  "videos": [
+    {
+      "id": "vHDkrbKgWnQ",
+      "image": "../../assets/videos/vHDkrbKgWnQ.jpg",
+      "caption": {
+        "en": "La Petite Mort, parts 1 to 6. Celeste Sessions",
+        "es": "La Petite Mort, partes 1 a 6. Celeste Sessions"
+      }
+    }
+  ]
+}

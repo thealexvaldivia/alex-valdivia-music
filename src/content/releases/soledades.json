@@ -1,0 +1,260 @@
+{
+  "title": "Soledades",
+  "year": 2022,
+  "type": "album",
+  "apple": "https://music.apple.com/us/album/soledades/1606058345",
+  "credit": "Alex Valdivia & Los Rabanales",
+  "cover": "../../assets/covers/soledades.jpg",
+  "coverCredit": "Gabriel Valdivia",
+  "note": {
+    "en": "With Los Rabanales: a band record in Spanish.",
+    "es": "Con Los Rabanales: un disco de banda en español."
+  },
+  "spotify": "https://open.spotify.com/album/2quNDqIawssGZv8fHsGdFa",
+  "amazonMusic": "https://music.amazon.com/albums/B09QRH16VZ",
+  "tidal": "https://listen.tidal.com/album/213225496",
+  "pandora": "https://www.pandora.com/AL:12271907",
+  "date": "2022-01-31",
+  "related": [
+    "soledades-single",
+    "aprendiendo-a-esperar",
+    "culto-a-las-muletillas"
+  ],
+  "tracks": [
+    {
+      "title": "Del Cuento",
+      "feat": "Benny Maldonado & Laura Bravo",
+      "length": "3:46",
+      "song": "del-cuento",
+      "links": {
+        "spotify": "https://open.spotify.com/track/6jS6KkhSU0eQ9L2KDK0YmA",
+        "apple": "https://music.apple.com/us/album/del-cuento-feat-laura-bravo-benny-maldonado/1606058345?i=1606058797",
+        "amazonMusic": "https://music.amazon.com/albums/B09QRH16VZ?trackAsin=B09QRM1ZBH",
+        "tidal": "https://listen.tidal.com/track/213225497",
+        "pandora": "https://www.pandora.com/TR:54267064"
+      }
+    },
+    {
+      "title": "Pegasus Bar",
+      "feat": "Laura Bravo",
+      "length": "5:00",
+      "song": "pegasus-bar",
+      "links": {
+        "spotify": "https://open.spotify.com/track/0EKDY5qJ6JZl1WvAb4GtWd",
+        "apple": "https://music.apple.com/us/album/pegasus-bar-feat-laura-bravo/1606058345?i=1606058798",
+        "amazonMusic": "https://music.amazon.com/albums/B09QRH16VZ?trackAsin=B09QS1GGF3",
+        "tidal": "https://listen.tidal.com/track/213225498",
+        "pandora": "https://www.pandora.com/TR:54267065"
+      }
+    },
+    {
+      "title": "Revelación",
+      "length": "5:52",
+      "song": "revelacion",
+      "links": {
+        "spotify": "https://open.spotify.com/track/2kzKXqujvhQH6lPAHJX6jb",
+        "apple": "https://music.apple.com/us/album/revelaci%C3%B3n/1606058345?i=1606058799",
+        "amazonMusic": "https://music.amazon.com/albums/B09QRH16VZ?trackAsin=B09QRW558P",
+        "tidal": "https://listen.tidal.com/track/213225499",
+        "pandora": "https://www.pandora.com/TR:54267066"
+      }
+    },
+    {
+      "title": "Generación Conexión",
+      "feat": "Christina Diaz",
+      "length": "5:30",
+      "song": "generacion-conexion",
+      "links": {
+        "spotify": "https://open.spotify.com/track/2cK3NAR5lU77F5p6T6Jxpw",
+        "apple": "https://music.apple.com/us/album/generaci%C3%B3n-conexi%C3%B3n-feat-christina-diaz/1606058345?i=1606058800",
+        "amazonMusic": "https://music.amazon.com/albums/B09QRH16VZ?trackAsin=B09QS2DVVN",
+        "tidal": "https://listen.tidal.com/track/213225500",
+        "pandora": "https://www.pandora.com/TR:54267067"
+      }
+    },
+    {
+      "title": "Culto a las Muletillas",
+      "feat": "Laura Bravo",
+      "length": "5:11",
+      "song": "culto-a-las-muletillas",
+      "links": {
+        "spotify": "https://open.spotify.com/track/1n4MxAbg2TypFzqXTuMGce",
+        "apple": "https://music.apple.com/us/album/culto-a-las-muletillas-feat-laura-bravo/1606058345?i=1606058801",
+        "amazonMusic": "https://music.amazon.com/albums/B09QRH16VZ?trackAsin=B09QS29F37",
+        "tidal": "https://listen.tidal.com/track/213225501",
+        "pandora": "https://www.pandora.com/TR:54267068"
+      }
+    },
+    {
+      "title": "Detrás del Cristal",
+      "feat": "Christina Diaz",
+      "length": "5:14",
+      "song": "detras-del-cristal",
+      "links": {
+        "spotify": "https://open.spotify.com/track/0tk1pd72zx7ZELBCPD0XVO",
+        "apple": "https://music.apple.com/us/album/detr%C3%A1s-del-cristal-feat-christina-diaz/1606058345?i=1606058802",
+        "amazonMusic": "https://music.amazon.com/albums/B09QRH16VZ?trackAsin=B09QRYH5WS",
+        "tidal": "https://listen.tidal.com/track/213225502",
+        "pandora": "https://www.pandora.com/TR:54267069"
+      }
+    },
+    {
+      "title": "El Desagrado Puesto",
+      "length": "4:32",
+      "song": "el-desagrado-puesto",
+      "links": {
+        "spotify": "https://open.spotify.com/track/5Q7SffA1BNzKhACJqyFgIw",
+        "apple": "https://music.apple.com/us/album/el-desagrado-puesto/1606058345?i=1606058803",
+        "amazonMusic": "https://music.amazon.com/albums/B09QRH16VZ?trackAsin=B09QRRCQSW",
+        "tidal": "https://listen.tidal.com/track/213225503",
+        "pandora": "https://www.pandora.com/TR:54267070"
+      }
+    },
+    {
+      "title": "Fama",
+      "feat": "Rialengo",
+      "length": "5:37",
+      "song": "fama",
+      "links": {
+        "spotify": "https://open.spotify.com/track/1ZsCYXkxLjlEQLlKWzH97s",
+        "apple": "https://music.apple.com/us/album/fama-feat-rialengo/1606058345?i=1606058804",
+        "amazonMusic": "https://music.amazon.com/albums/B09QRH16VZ?trackAsin=B09QRPJ861",
+        "tidal": "https://listen.tidal.com/track/213225504",
+        "pandora": "https://www.pandora.com/TR:54267071"
+      }
+    },
+    {
+      "title": "El Cuerpo del Delito",
+      "feat": "Benny Maldonado & Christina Diaz",
+      "length": "5:09",
+      "song": "el-cuerpo-del-delito",
+      "links": {
+        "spotify": "https://open.spotify.com/track/74Za7oQ3sGQOa6dsOI2Mid",
+        "apple": "https://music.apple.com/us/album/el-cuerpo-del-delito-feat-christina-diaz-benny-maldonado/1606058345?i=1606058805",
+        "amazonMusic": "https://music.amazon.com/albums/B09QRH16VZ?trackAsin=B09QRZG1LJ",
+        "tidal": "https://listen.tidal.com/track/213225505",
+        "pandora": "https://www.pandora.com/TR:54267072"
+      }
+    },
+    {
+      "title": "Aprendiendo a Esperar",
+      "feat": "Elmer Ferrer",
+      "length": "4:41",
+      "song": "aprendiendo-a-esperar",
+      "links": {
+        "spotify": "https://open.spotify.com/track/0xhpisirAt8U86b7UYl1un",
+        "apple": "https://music.apple.com/us/album/aprendiendo-a-esperar-feat-elmer-ferrer/1606058345?i=1606058806",
+        "tidal": "https://listen.tidal.com/track/213225506",
+        "pandora": "https://www.pandora.com/TR:54267073"
+      }
+    },
+    {
+      "title": "Soledades",
+      "feat": "Amaury Muro",
+      "length": "4:30",
+      "song": "soledades",
+      "links": {
+        "spotify": "https://open.spotify.com/track/6WsjoQ9w3lVsQEtzCvFsGD",
+        "apple": "https://music.apple.com/us/album/soledades-feat-amaury-muro/1606058345?i=1606058807",
+        "amazonMusic": "https://music.amazon.com/albums/B09QRH16VZ?trackAsin=B09QRLYFTJ",
+        "tidal": "https://listen.tidal.com/track/213225507",
+        "pandora": "https://www.pandora.com/TR:54267074"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Songwriting, vocals, guitars, arrangements, production",
+        "es": "Composición, voz, guitarras, arreglos, producción"
+      }
+    },
+    {
+      "name": "David Carrasco",
+      "role": {
+        "en": "Drums, Los Rabanales",
+        "es": "Batería, Los Rabanales"
+      }
+    },
+    {
+      "name": "Douglas Lezameta",
+      "role": {
+        "en": "Bass, Los Rabanales",
+        "es": "Bajo, Los Rabanales"
+      }
+    },
+    {
+      "name": "Benny Maldonado",
+      "role": {
+        "en": "Drums and percussion",
+        "es": "Batería y percusión"
+      },
+      "songs": [
+        "del-cuento",
+        "el-cuerpo-del-delito"
+      ]
+    },
+    {
+      "name": "Laura Bravo",
+      "role": {
+        "en": "Vocals",
+        "es": "Voz"
+      },
+      "songs": [
+        "del-cuento",
+        "pegasus-bar",
+        "culto-a-las-muletillas"
+      ]
+    },
+    {
+      "name": "Christina Diaz",
+      "role": {
+        "en": "Vocals",
+        "es": "Voz"
+      },
+      "songs": [
+        "generacion-conexion",
+        "detras-del-cristal",
+        "el-cuerpo-del-delito"
+      ]
+    },
+    {
+      "name": "Rialengo",
+      "role": {
+        "en": "Vocals",
+        "es": "Voz"
+      },
+      "songs": [
+        "fama"
+      ]
+    },
+    {
+      "name": "Elmer Ferrer",
+      "role": {
+        "en": "Lead guitar",
+        "es": "Guitarra solista"
+      },
+      "songs": [
+        "aprendiendo-a-esperar"
+      ]
+    },
+    {
+      "name": "Amaury Muro",
+      "role": {
+        "en": "Vocals",
+        "es": "Voz"
+      },
+      "songs": [
+        "soledades"
+      ]
+    },
+    {
+      "name": "C1 Mastering",
+      "role": {
+        "en": "Mastering",
+        "es": "Masterización"
+      }
+    }
+  ]
+}

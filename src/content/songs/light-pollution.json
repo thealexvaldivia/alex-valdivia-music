@@ -1,0 +1,37 @@
+{
+  "title": "Light Pollution",
+  "language": "en",
+  "lyrics": [
+    [
+      "You asked me to see the stars with you",
+      "Because you thought I was looking sad",
+      "I’m really sorry,",
+      "I couldn’t make it,",
+      "The light pollution was just too bad"
+    ],
+    [
+      "And so we looked for a bit of dark",
+      "Where to lay our heads and hold our hands",
+      "But it was difficult,",
+      "We couldn’t make it.",
+      "We couldn’t find a good place to land"
+    ],
+    [
+      "We were afraid of the sky at night.",
+      "I was so lonely and you held me tight.",
+      "Moved to the city,",
+      "Told you my name,",
+      "And still, you called me your number one."
+    ]
+  ],
+  "videos": [
+    {
+      "id": "8H5i5-D4cBo",
+      "image": "../../assets/videos/8H5i5-D4cBo.jpg",
+      "caption": {
+        "en": "Songs of Social Distancing",
+        "es": "Songs of Social Distancing"
+      }
+    }
+  ]
+}

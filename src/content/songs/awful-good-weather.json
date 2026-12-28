@@ -1,0 +1,44 @@
+{
+  "title": "Awful Good Weather",
+  "language": "en",
+  "lyrics": [
+    [
+      "You want mobility of the heart",
+      "But you’ve always kept my number",
+      "And once you covered all with a flood",
+      "Just to wake me from my slumber"
+    ],
+    [
+      "We built this glowing house hand in hand",
+      "’Cause the darkness was too lonely",
+      "And even parting ways, you and I",
+      "Now and then we share our trophies"
+    ],
+    [
+      "And now you say it’s time to go",
+      "And at the door you say “good luck”"
+    ],
+    [
+      "Parting birds of a feather",
+      "We’ve been through awful good weather",
+      "And what brought us together",
+      "Seems to be lost forever"
+    ],
+    [
+      "You want civility à la carte",
+      "And your gaze is dry and somber",
+      "I’ve seen the human heart fall apart",
+      "It’s like holding on to thunder."
+    ]
+  ],
+  "videos": [
+    {
+      "id": "lQZmuR2lXr8",
+      "image": "../../assets/videos/lQZmuR2lXr8.jpg",
+      "caption": {
+        "en": "Celeste Sessions",
+        "es": "Celeste Sessions"
+      }
+    }
+  ]
+}

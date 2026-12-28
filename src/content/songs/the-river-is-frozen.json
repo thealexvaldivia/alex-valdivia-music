@@ -1,0 +1,60 @@
+{
+  "title": "The River Is Frozen",
+  "language": "en",
+  "lyrics": [
+    [
+      "The river is frozen",
+      "Under the moonlight",
+      "You stare out the window",
+      "The flowers have died",
+      "It’s only a moment",
+      "It’s only tonight",
+      "You’re stuck in this second,",
+      "However you slice it, somehow"
+    ],
+    [
+      "The winter is calling",
+      "Your ghosts to the fire",
+      "They huddle in moaning",
+      "But you’re not inspired",
+      "You’ve heard it before",
+      "And before you got tired",
+      "It’s going to take more",
+      "Than a few hundred souls for this pyre"
+    ],
+    [
+      "You wanted a life",
+      "You got a surprise",
+      "Where is this problem child you were?",
+      "A lot of promises were made",
+      "You’re out for a ride",
+      "You’re out for a ride",
+      "You’re out for a ride"
+    ],
+    [
+      "It’s only a moment",
+      "It’s only tonight",
+      "The winter is calling and calling",
+      "Your ghosts to the fire"
+    ],
+    [
+      "You wanted a life",
+      "You got a surprise",
+      "Where is this problem child you were?",
+      "A lot of promises were made",
+      "You’re out for a ride",
+      "You’re out for a ride",
+      "You’re out for a ride"
+    ]
+  ],
+  "videos": [
+    {
+      "id": "seILiE3jd1E",
+      "image": "../../assets/videos/seILiE3jd1E.jpg",
+      "caption": {
+        "en": "Live at Little Green",
+        "es": "En vivo en Little Green"
+      }
+    }
+  ]
+}

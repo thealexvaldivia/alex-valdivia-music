@@ -1,0 +1,29 @@
+---
+import { Image } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+import { copy, type Lang } from '../lib/i18n';
+
+interface Props {
+  release: CollectionEntry<'releases'>;
+  lang: Lang;
+  sizes: string;
+  eager?: boolean;
+}
+const { release, lang, sizes, eager = false } = Astro.props;
+const { cover, title } = release.data;
+const max = cover ? Math.min(cover.width, 1200) : 0;
+const widths = [320, 480, 640, 960, 1200].filter((w) => w <= max);
+---
+{cover && (
+  <Image
+    class="cover"
+    src={cover}
+    alt={`${title}, ${copy[lang].cover}`}
+    width={max}
+    height={max}
+    widths={widths}
+    sizes={sizes}
+    loading={eager ? 'eager' : 'lazy'}
+    fetchpriority={eager ? 'high' : 'auto'}
+  />
+)}

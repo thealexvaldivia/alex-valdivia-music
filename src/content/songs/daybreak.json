@@ -1,0 +1,50 @@
+{
+  "title": "Daybreak",
+  "language": "en",
+  "lyrics": [
+    [
+      "I didn’t want to cast you out",
+      "I only want to see the shadows on the wall take shape",
+      "Don’t close your eyes",
+      "I hope you stay awake"
+    ],
+    [
+      "Tomorrow might be just too late",
+      "To say the things we always mean to take for granted",
+      "Here’s the truth",
+      "And if you want it here’s my daybreak",
+      "I don’t want to give the day away",
+      "Nobody knows how far down goes",
+      "This road you’re choosing to travel all alone"
+    ],
+    [
+      "You’re bleeding in the morning light",
+      "It’s almost like a bomb went out",
+      "And those poor souls outside are running for their lives",
+      "I didn’t mean to cast you out",
+      "Somehow my meaning is mistaken",
+      "But I don’t want to be who breaks the goddamned news",
+      "So this can feel more like a truce",
+      "This is my heartbreak",
+      "Make it your daybreak"
+    ],
+    [
+      "We didn’t see the morning light",
+      "It’s time to take your things and go",
+      "So take your things and go",
+      "But leave the shadows on the wall",
+      "This is my heartbreak",
+      "Make it your daybreak"
+    ]
+  ],
+  "videos": [
+    {
+      "id": "tXRC_R1j2ko",
+      "image": "../../assets/videos/tXRC_R1j2ko.jpg",
+      "caption": {
+        "en": "Songwriting session",
+        "es": "Sesión de composición"
+      }
+    }
+  ]
+}

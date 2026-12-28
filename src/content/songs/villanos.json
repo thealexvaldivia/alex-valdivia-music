@@ -1,0 +1,61 @@
+{
+  "title": "Villanos",
+  "language": "es",
+  "lyrics": [
+    [
+      "Cuando vuelva de la guerra,",
+      "Déjame la puerta abierta,",
+      "Quiero entrar como un villano a ver tu corazón.",
+      "Y si no me reconoces",
+      "Los espantos en la noche,",
+      "No te pierdas en la red de esa alucinación.",
+      "Y cuando laves tu vientre",
+      "Con el sudor de mi frente,",
+      "No quedará un inocente",
+      "Entre tú y yo."
+    ],
+    [
+      "Todos vertimos derroches",
+      "De maldad en nuestras noches,",
+      "¿Qué más da, sacando cuenta, un monstruo o dos?",
+      "Bautizamos lo profano",
+      "Y lo pueril del ser humano,",
+      "Y entregamos la simiente a quien nos esperó.",
+      "Es una historia gastada",
+      "La de esperar en la sala",
+      "Tejiendo cuentos de hada",
+      "A un salvador."
+    ],
+    [
+      "Dime tú: podemos diluir el hogar",
+      "En la baba sin fuerza de un mar",
+      "Que te acusa por no aprender a nadar;",
+      "O podemos ser un poco brutales y amenos,",
+      "Y quitarnos la piel al sereno",
+      "Y entregarnos sin duda lo que hay que entregar.",
+      "¿Qué tienes para entregar?"
+    ],
+    [
+      "Y si hay fuerza en este mundo",
+      "Que te arranque lo profundo",
+      "De esa conexión que guardas con ganar;",
+      "El amor, como la guerra,",
+      "Te hace malo y se te cierra,",
+      "Si se mezcla la virtud con la satisfacción.",
+      "Y cuando leas estas letras,",
+      "Abre sin miedo las puertas,",
+      "Viene un soldado que a tientas",
+      "Te buscó."
+    ]
+  ],
+  "videos": [
+    {
+      "id": "VrcYGzV-rtU",
+      "image": "../../assets/videos/VrcYGzV-rtU.jpg",
+      "caption": {
+        "en": "Studio session",
+        "es": "Sesión en el estudio"
+      }
+    }
+  ]
+}

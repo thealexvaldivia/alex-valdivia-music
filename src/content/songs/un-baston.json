@@ -1,0 +1,49 @@
+{
+  "title": "Un Bastón",
+  "language": "es",
+  "lyrics": [
+    [
+      "Hay un billete que llega hasta el río",
+      "Como decían en una canción",
+      "Y un barquito muriendo de frío",
+      "Sin capitán ni remos ni timón",
+      "Tenemos normas para que nos quieras",
+      "Para quererte y querernos la voz",
+      "Baja la vista y pasa, que allá afuera",
+      "Te esperan tiempos de agujas horneras",
+      "Y no le queda cuerda a tu reloj"
+    ],
+    [
+      "También tenemos los mapas del mundo",
+      "Para que no te falte un protector",
+      "Que te señale el lugar más profundo",
+      "Donde esconder la cabeza del sol",
+      "Si te apresuras tendremos madera",
+      "De donde hacerte a ti mismo un colchón",
+      "Para probar que estás en primavera",
+      "Que no hace falta cruzar la frontera",
+      "Que si estás listo, más listo que yo"
+    ],
+    [
+      "Lo que pedimos a cambio de todo",
+      "Es que nos guardes un leve rencor",
+      "Un poquito de arena en los ojos",
+      "Para la fuerza de toda ocasión",
+      "Y por el salvoconducto hasta el río",
+      "Por donde fluyen la vida y la flor",
+      "Hay un grillete diciendo poemas",
+      "Una ventisca contra la marea",
+      "Y un barquito que nunca es de amor"
+    ]
+  ],
+  "videos": [
+    {
+      "id": "NhsW3RM89z0",
+      "image": "../../assets/videos/NhsW3RM89z0.jpg",
+      "caption": {
+        "en": "Live demo",
+        "es": "Demo en vivo"
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "title": "The Weight",
+  "language": "en",
+  "lyrics": [
+    [
+      "There’s a voice behind your voice,",
+      "Something moving where the light won’t go.",
+      "You shift a weight that’s not your own,",
+      "But I know the sound of a cracking stone."
+    ],
+    [
+      "What you don’t say is loud enough,",
+      "It folds the air, it turns it rough."
+    ],
+    [
+      "The weight of shadows hums between,",
+      "Not quite hidden, not quite seen.",
+      "If I don’t ask and you don’t tell,",
+      "Maybe we’ll both carry this well."
+    ],
+    [
+      "I’ve felt it too, the burn that stays,",
+      "A quiet tremor that you can’t erase.",
+      "It speaks in halves, in shards, in glints,",
+      "That never leaves but only hints."
+    ],
+    [
+      "And we will walk, and we will stay,",
+      "Because no shadow fades away."
+    ],
+    [
+      "The weight of shadows hums between,",
+      "Not quite hidden, not quite seen.",
+      "If I don’t ask and you don’t tell,",
+      "Maybe we’ll both carry this well."
+    ],
+    [
+      "It’s not a burden, not a fight,",
+      "It’s just the way we live,",
+      "The way we live with night.",
+      "A trace of ash,",
+      "A bloom of stone,",
+      "Just to remind you when you’re done."
+    ],
+    [
+      "The weight of shadows hums between,",
+      "Not quite hidden, not quite seen.",
+      "If I don’t ask and you don’t tell,",
+      "Maybe we’ll both carry this well."
+    ],
+    [
+      "But here we are, and here we’ll stay,",
+      "The weight will lift some other way."
+    ]
+  ],
+  "videos": [
+    {
+      "id": "pXSBqsa4b4Y",
+      "image": "../../assets/videos/pXSBqsa4b4Y.jpg",
+      "caption": {
+        "en": "Live at Kulak’s Woodshed, Los Angeles",
+        "es": "En vivo en Kulak’s Woodshed, Los Ángeles"
+      }
+    },
+    {
+      "id": "hsXAT3QdSTw",
+      "image": "../../assets/videos/hsXAT3QdSTw.jpg",
+      "caption": {
+        "en": "Live at the Center for Creativity",
+        "es": "En vivo en el Center for Creativity"
+      }
+    }
+  ]
+}

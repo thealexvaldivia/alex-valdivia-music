@@ -1,0 +1,65 @@
+{
+  "title": "Cubano",
+  "language": "es",
+  "lyrics": [
+    [
+      "Hijo único de mi bandera.",
+      "Peregrino que mira hacia atrás.",
+      "Portador de la lengua perdida.",
+      "La carga mambisa que no cargó más.",
+      "Muerte súbita de las fronteras.",
+      "Transgresor de la vieja moral.",
+      "La fachada que esconde la fiera.",
+      "Izquierda y derecha de la soledad."
+    ],
+    [
+      "Patria ajena que me imaginé.",
+      "Media huella de Elpidio Valdés.",
+      "Una conga sola a la deriva en el mar.",
+      "El susurro desde el carnaval.",
+      "Palabrota en la felicidad.",
+      "Culpa eterna de no ser de aquí ni de allá"
+    ],
+    [
+      "El mensaje en una botella",
+      "Que lanzó una palma real",
+      "En el que te pidió:",
+      "“Ámame como soy,",
+      "No soy estas cosas nada más”"
+    ],
+    [
+      "Patria ajena que me imaginé.",
+      "Media huella de Elpidio Valdés.",
+      "Una conga sola a la deriva en el mar.",
+      "El susurro desde el carnaval.",
+      "Palabrota en la felicidad.",
+      "Culpa eterna de no ser de aquí ni de allá"
+    ],
+    [
+      "Patria ajena que me imaginé.",
+      "Media huella de Elpidio Valdés.",
+      "Una conga sola a la deriva en el mar.",
+      "El susurro desde el carnaval.",
+      "Palabrota en la felicidad.",
+      "Culpa eterna de no ser de aquí ni de allá"
+    ]
+  ],
+  "videos": [
+    {
+      "id": "ykKd9TLGKjY",
+      "image": "../../assets/videos/ykKd9TLGKjY.jpg",
+      "caption": {
+        "en": "Official video",
+        "es": "Video oficial"
+      }
+    },
+    {
+      "id": "rj00dmRhx2I",
+      "image": "../../assets/videos/rj00dmRhx2I.jpg",
+      "caption": {
+        "en": "Festival Virtual Madremonte, 2023",
+        "es": "Festival Virtual Madremonte, 2023"
+      }
+    }
+  ]
+}

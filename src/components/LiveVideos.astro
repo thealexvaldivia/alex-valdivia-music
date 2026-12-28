@@ -1,0 +1,20 @@
+---
+/** The newest videos of the YouTube playlist "Live shows". Starts with the ones saved at build time, then follows the playlist. */
+import { getCollection } from 'astro:content';
+import type { Lang } from '../lib/i18n';
+import Video from './Video.astro';
+
+const { lang } = Astro.props as { lang: Lang };
+const videos = (await getCollection('liveVideos')).sort((a, b) => a.data.position - b.data.position);
+---
+<ul class="grid" data-live-videos>
+  {videos.map(({ id, data }) => (
+    <li><Video id={id} image={data.image} text={data.title} sizes="(min-width: 720px) 23vw, 46vw" lang={lang} /></li>
+  ))}
+</ul>
+
+<script>
+  import { followPlaylist } from '../lib/live-videos';
+
+  followPlaylist(document.querySelectorAll<HTMLElement>('[data-live-videos]'));
+</script>

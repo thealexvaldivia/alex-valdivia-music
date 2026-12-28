@@ -1,0 +1,55 @@
+{
+  "title": "Airports",
+  "language": "en",
+  "lyrics": [
+    [
+      "One day they’re going to find a cure for airports,",
+      "A pill that keeps the waiting out of time.",
+      "They’ll bottle up the feeling",
+      "Of arriving where you meant to,",
+      "Without the long goodbyes"
+    ],
+    [
+      "One day they’ll chart the things that you can’t carry",
+      "The art of cutting ties without a sound",
+      "They’ll name the small betrayals",
+      "That happen when you’re leaving",
+      "And the doors that close the moment you walk out"
+    ],
+    [
+      "Maybe one day they’ll find a cure for distance",
+      "Or suss out what a clean break’s all about",
+      "Perhaps a cure for judgement",
+      "A purging of the exits",
+      "The turning point of turning inside out"
+    ],
+    [
+      "One day they’ll crack the code inside the borders",
+      "Not the ones on the maps, but in the mind",
+      "They’ll find the hidden tremor",
+      "Exposing all the fault lines",
+      "And find the thing we’re never meant to find"
+    ],
+    [
+      "Maybe one day they’ll find a cure for distance",
+      "Or suss out what a clean break’s all about",
+      "Perhaps a cure for judgement",
+      "A purging of the exits",
+      "The turning point of turning inside out"
+    ],
+    [
+      "One day they’re going to find a cure for airports",
+      "I really hope they find that cure in time"
+    ]
+  ],
+  "videos": [
+    {
+      "id": "TfkG2pqhOgo",
+      "image": "../../assets/videos/TfkG2pqhOgo.jpg",
+      "caption": {
+        "en": "Official video",
+        "es": "Video oficial"
+      }
+    }
+  ]
+}

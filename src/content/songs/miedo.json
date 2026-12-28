@@ -1,0 +1,53 @@
+{
+  "title": "Miedo",
+  "language": "es",
+  "lyrics": [
+    [
+      "Cierra los ojos y tus heridas,",
+      "Que la mañana sea tu salida:",
+      "Yo te levanto, soy tu guarida."
+    ],
+    [
+      "Abre los brazos, toma la vida;",
+      "Que el mundo entero sea tu semilla.",
+      "Voy tras tu paso y a la ofensiva."
+    ],
+    [
+      "Hay quien dice que la muerte",
+      "Debe ser tu paladar,",
+      "Tu talón,",
+      "Tu deferente.",
+      "Y el mundo, por deficiente,",
+      "No sabe qué mundo armar en vísperas de la gente"
+    ],
+    [
+      "Crécete fuerte,",
+      "Álzate, niña, contra el veneno y la mentira.",
+      "Suelta tu canto sobre la vida."
+    ],
+    [
+      "Busca el remanso, llega a la cima,",
+      "Y cuando saltes, nube suicida,",
+      "Habrá gigantes a tu",
+      "Nada queda del demente",
+      "Paso que te dio el andar",
+      "Y tu pie ya es suficiente"
+    ],
+    [
+      "Abre los ojos y tus heridas",
+      "A la mañana que te germina.",
+      "Yo te recuerdo,",
+      "Tú no me olvidas"
+    ]
+  ],
+  "videos": [
+    {
+      "id": "8DWBc4Bj-Ps",
+      "image": "../../assets/videos/8DWBc4Bj-Ps.jpg",
+      "caption": {
+        "en": "Official video",
+        "es": "Video oficial"
+      }
+    }
+  ]
+}

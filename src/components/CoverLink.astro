@@ -1,0 +1,14 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import Cover from './Cover.astro';
+import { href, type Lang } from '../lib/i18n';
+
+const { release, lang } = Astro.props as { release: CollectionEntry<'releases'>; lang: Lang };
+---
+<li>
+  <a class="cover-link" href={href(lang, `/music/${release.id}`)}>
+    <Cover release={release} lang={lang} sizes="(min-width: 720px) 23vw, 45vw" />
+    <span class="label">{release.data.title}</span>
+  </a>
+  <p><slot /></p>
+</li>

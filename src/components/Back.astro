@@ -1,0 +1,25 @@
+---
+/** Back to the page the visitor came from. `to` is where it leads when they arrived from another site. */
+import { copy, href, type Lang } from '../lib/i18n';
+
+const { lang, to } = Astro.props as { lang: Lang; to: string };
+---
+<p class="wrap back">
+  <a class="label" href={href(lang, to)} data-back>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6" /></svg>{copy[lang].back}
+  </a>
+</p>
+<script>
+  const page = (path: string) => path.replace(/^\/es(?=\/|$)/, '').replace(/\/$/, '');
+  document.querySelectorAll('[data-back]').forEach((link) =>
+    link.addEventListener('click', (event) => {
+      const { metaKey, ctrlKey, shiftKey } = event as MouseEvent;
+      if (metaKey || ctrlKey || shiftKey || !document.referrer) return;
+      const from = new URL(document.referrer);
+      /* Switching language is not a step to go back over. */
+      if (from.origin !== location.origin || page(from.pathname) === page(location.pathname)) return;
+      event.preventDefault();
+      history.back();
+    }),
+  );
+</script>

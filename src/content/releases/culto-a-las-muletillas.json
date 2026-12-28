@@ -1,0 +1,57 @@
+{
+  "title": "Culto a las Muletillas",
+  "year": 2020,
+  "type": "single",
+  "apple": "https://music.apple.com/us/album/culto-a-las-muletillas-feat-douglas-lezameta-david/1535331178",
+  "credit": "Alex Valdivia, feat. Douglas Lezameta & David Carrasco",
+  "cover": "../../assets/covers/culto-a-las-muletillas.jpg",
+  "spotify": "https://open.spotify.com/album/5sODHdoCuqpQ1RXVwwZzfM",
+  "amazonMusic": "https://music.amazon.com/albums/B08L1FFBLJ",
+  "tidal": "https://listen.tidal.com/track/158127550",
+  "pandora": "https://www.pandora.com/TR:36692917",
+  "date": "2020-09-30",
+  "note": {
+    "en": "Released on its own in 2020, and again on Soledades with Los Rabanales.",
+    "es": "Publicada por separado en 2020 y de nuevo en Soledades, con Los Rabanales."
+  },
+  "related": [
+    "soledades"
+  ],
+  "tracks": [
+    {
+      "title": "Culto a las Muletillas",
+      "length": "5:12",
+      "song": "culto-a-las-muletillas",
+      "links": {
+        "spotify": "https://open.spotify.com/track/7L2IkSfMEXRiM1JZ3qGTBd",
+        "apple": "https://music.apple.com/us/album/culto-a-las-muletillas-feat-douglas-lezameta-david/1535331178?i=1535331180",
+        "amazonMusic": "https://music.amazon.com/albums/B08L1FFBLJ?trackAsin=B08L1GZKQB",
+        "tidal": "https://listen.tidal.com/track/158127550",
+        "pandora": "https://www.pandora.com/TR:36692917"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Songwriting, vocals, guitars, arrangements, production",
+        "es": "Composición, voz, guitarras, arreglos, producción"
+      }
+    },
+    {
+      "name": "Douglas Lezameta",
+      "role": {
+        "en": "Bass",
+        "es": "Bajo"
+      }
+    },
+    {
+      "name": "David Carrasco",
+      "role": {
+        "en": "Drums",
+        "es": "Batería"
+      }
+    }
+  ]
+}

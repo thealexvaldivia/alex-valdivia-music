@@ -1,0 +1,63 @@
+{
+  "title": "Calíope en Fuga",
+  "language": "es",
+  "lyrics": [
+    [
+      "Aquí Calíope se desconsuela,",
+      "Se quita, de golpe, las flores y las colmenas.",
+      "Duermen los niños,",
+      "Los padres van a la escuela",
+      "Debajo del monte,",
+      "Encima de las azucenas"
+    ],
+    [
+      "Calíope pasa una vez",
+      "Por la frente de la gente",
+      "Que le sigue la corriente.",
+      "Guitarra en el hombro,",
+      "Papel en la espuela,",
+      "Y suelta su espanto",
+      "Entre las aceras.",
+      "Se queda en el borde Calíope.",
+      "Quiere hacerse canto, pero el canto se lo niega."
+    ],
+    [
+      "Aquí la multitud carnavalea,",
+      "Se busca entre tanto",
+      "Pistilo y primavera.",
+      "Calíope juega a decir,",
+      "Como si se conociera,",
+      "Harta de elocuencia",
+      "Y de retórica austera."
+    ],
+    [
+      "De nada vale arremeter",
+      "Las polillas de la mente",
+      "Si es que ya no tiene veinte.",
+      "Tiene un carapacho,",
+      "Tiene una tarea,",
+      "No tiene bolsillos",
+      "Ni tiene la idea,",
+      "Pero tiene tiempo Calíope.",
+      "Quiere hacerse tanto sin querer izar banderas"
+    ],
+    [
+      "Campanillea la flor con el borbotón;",
+      "De bandolera, Calíope se escapó.",
+      "Aguijonea el aire con su canción",
+      "Aventurera, nadie viene a la función.",
+      "Tartamudea Calíope, se cansó.",
+      "Venga el que quiera y encuentre su sol mayor"
+    ]
+  ],
+  "videos": [
+    {
+      "id": "ZyK8vkUVT9c",
+      "image": "../../assets/videos/ZyK8vkUVT9c.jpg",
+      "caption": {
+        "en": "Solo and acoustic",
+        "es": "Acústico a solas"
+      }
+    }
+  ]
+}

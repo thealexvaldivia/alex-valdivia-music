@@ -1,0 +1,79 @@
+{
+  "title": "El Señor de la Armonía",
+  "language": "es",
+  "lyrics": [
+    [
+      "Se acabaron los milagros",
+      "Así está la situación",
+      "Por la calle nos cruzamos",
+      "Sin mirarnos, sin hablarnos, sin razón"
+    ],
+    [
+      "Llamen a la policía",
+      "Allá abajo yace Dios",
+      "Yace en una cama fría",
+      "Sin trabajo, sin promesa, sin valor"
+    ],
+    [
+      "Ya llenamos los roperos",
+      "Y tu espalda guarda gotas de sudor",
+      "Si quieres nos atrevemos a asomarnos.",
+      "Si tú quieres, y si no…"
+    ],
+    [
+      "Y si no, nos desnudamos",
+      "Dentro del caparazón.",
+      "No lo digo con alivio",
+      "Créeme, lo digo con devoción"
+    ],
+    [
+      "Y si abrimos la ventana",
+      "Tus sirenas pueden ser su salvación",
+      "Y puede ser que mañana",
+      "Lo encontremos.",
+      "Le salvemos la vida compartiendo la absolución"
+    ],
+    [
+      "Oh, Señor de la…",
+      "De los devotos al ron",
+      "Que derrama la alegría",
+      "De las sábanas al piso el amor"
+    ],
+    [
+      "Sálvame de la sombría voltereta del pudor",
+      "Que pone las lenguas frías",
+      "Y enmudece en las conciencias",
+      "Las conciencias y la voz"
+    ],
+    [
+      "De mi cuerpo solo el barro",
+      "De tu cuerpo la costilla que quedó",
+      "Después que nos devoramos",
+      "Con el único propósito de Dios"
+    ],
+    [
+      "Se acabaron los milagros",
+      "Oh, Señor de la…",
+      "Y si no nos desnudamos",
+      "Llamen a la policía"
+    ]
+  ],
+  "videos": [
+    {
+      "id": "85IB4WIGmOY",
+      "image": "../../assets/videos/85IB4WIGmOY.jpg",
+      "caption": {
+        "en": "Festival Virtual Madremonte, 2023",
+        "es": "Festival Virtual Madremonte, 2023"
+      }
+    },
+    {
+      "id": "Ae3YOUuvm7o",
+      "image": "../../assets/videos/Ae3YOUuvm7o.jpg",
+      "caption": {
+        "en": "Songs of Social Distancing",
+        "es": "Songs of Social Distancing"
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+---
+/** The words of a song: stanzas, each a list of lines. */
+const { stanzas, lang } = Astro.props as { stanzas: string[][]; lang: string };
+---
+<div class="lyric" lang={lang}>
+  {stanzas.map((stanza) => <p>{stanza.map((line) => <span>{line}</span>)}</p>)}
+</div>

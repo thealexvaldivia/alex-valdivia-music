@@ -1,0 +1,52 @@
+{
+  "title": "Light On Every Step",
+  "language": "en",
+  "lyrics": [
+    [
+      "Is it fair to say",
+      "Every night I think of something",
+      "That I won’t remember the next day",
+      "Am I fading if it happens every night",
+      "Would it be OK",
+      "If sometimes I ask a question",
+      "And I know the answer very well",
+      "Am I wading in the waters of someone?",
+      "What makes a man",
+      "Turn into simple variations of a man?",
+      "And sometimes I say",
+      "Things that never leave the mouth",
+      "Of a man with light on every step",
+      "Am I failing every time I make amends",
+      "What makes a man",
+      "Turn into simple variations of a man",
+      "Most of the time I just don’t know",
+      "I don’t know",
+      "I don’t know"
+    ],
+    [
+      "Most of the time",
+      "I’m the one who seeks the answer",
+      "Not the one who’s throwing it around",
+      "Am I not making a path with my own hands?"
+    ],
+    [
+      "What makes a man",
+      "Turn into simple variations of a man?",
+      "Most of the time I just don’t know",
+      "I don’t know",
+      "I don’t know",
+      "But sometimes, sometimes, sometimes",
+      "Who knows?"
+    ]
+  ],
+  "videos": [
+    {
+      "id": "bw5rzCK7x6s",
+      "image": "../../assets/videos/bw5rzCK7x6s.jpg",
+      "caption": {
+        "en": "Live",
+        "es": "En vivo"
+      }
+    }
+  ]
+}

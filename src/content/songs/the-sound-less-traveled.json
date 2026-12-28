@@ -1,0 +1,52 @@
+{
+  "title": "The Sound Less Traveled",
+  "language": "en",
+  "lyrics": [
+    [
+      "From the cracks that open",
+      "In your memory",
+      "From the windy morning",
+      "Carving out the sea",
+      "From the fallen soldier",
+      "Only you can see",
+      "Only you can see"
+    ],
+    [
+      "From the crying window",
+      "To your sunken eyes",
+      "From the raven calling",
+      "For something to shine",
+      "From your last forever",
+      "From your better times",
+      "From your better times"
+    ],
+    [
+      "From the dying embers",
+      "Of a restless night",
+      "From the drifting echoes",
+      "Of a good old fight",
+      "From the fading promise",
+      "That the dawn ignites",
+      "That the dawn ignites"
+    ],
+    [
+      "From the distant thunder",
+      "Of the storm within",
+      "From the spoken practice",
+      "Underneath your skin",
+      "To the sound less traveled",
+      "Where the truth begins",
+      "Where the truth begins"
+    ]
+  ],
+  "videos": [
+    {
+      "id": "R-_c9qaFHZc",
+      "image": "../../assets/videos/R-_c9qaFHZc.jpg",
+      "caption": {
+        "en": "Live",
+        "es": "En vivo"
+      }
+    }
+  ]
+}

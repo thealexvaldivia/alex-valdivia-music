@@ -1,0 +1,49 @@
+---
+import Base from '../../layouts/Base.astro';
+import Button from '../../components/Button.astro';
+import DuoReleases from '../../components/DuoReleases.astro';
+import Photo from '../../components/Photo.astro';
+import Shows from '../../components/Shows.astro';
+import duo from '../../assets/photos/duo-portrait.jpg';
+import duoLive from '../../assets/photos/duo-live.jpg';
+import { copy, langPaths, links, type Lang } from '../../lib/i18n';
+
+export const getStaticPaths = langPaths;
+const { lang } = Astro.props as { lang: Lang };
+const t = copy[lang];
+const widths = [720, 1080, 1600, 2200];
+---
+<Base lang={lang} path="/alex-maya" title="Alex + Maya" description={t.duoText}>
+  <Photo src={duo} alt={t.altDuo} air="portrait" shape="full" widths={widths} sizes="100vw" eager />
+  <section class="section wrap stack">
+    <h1>Alex + Maya</h1>
+    <p class="fine">{t.photoCourtesy}</p>
+    <p class="lede">{t.duoText}</p>
+    <p class="actions"><Button href={links.duoVideo}>{t.watch}</Button></p>
+  </section>
+
+  <section class="section wrap stack"><DuoReleases lang={lang} /></section>
+
+  <section class="section wrap split">
+    <Photo src={duoLive} alt={t.altDuoLive} air="live" widths={widths} sizes="(min-width: 720px) 46vw, 92vw" />
+    <div class="stack">
+      <h2>{t.performance}</h2>
+      <p class="fine">{t.photoCourtesy}</p>
+      <p class="actions"><Button href={links.duoVideo} quiet>{t.watch}</Button></p>
+    </div>
+  </section>
+
+  <section class="section inverse">
+    <div class="wrap stack">
+      <h2>{t.spotlight}</h2>
+      <p class="lede">{t.spotlightText}</p>
+      <p class="actions"><Button href={links.exhibition} quiet>{t.spotlightLink}</Button></p>
+    </div>
+  </section>
+
+  <section class="section wrap stack">
+    <h2>{t.live}</h2>
+    <Shows lang={lang} />
+    <p>{t.duoBooking} <a class="text-link" href={`mailto:${links.email}`}>{links.email}</a></p>
+  </section>
+</Base>

@@ -1,0 +1,90 @@
+{
+  "title": "Tide Turns EP",
+  "year": 2017,
+  "type": "project",
+  "bandcamp": "https://alexvaldivia.bandcamp.com/album/tide-turns-ep",
+  "cover": "../../assets/covers/tide-turns-ep.jpg",
+  "note": {
+    "en": "Five songs from Tide Turns in other versions.",
+    "es": "Otras versiones de cinco canciones de Tide Turns."
+  },
+  "related": [
+    "tide-turns",
+    "tide-turns-sessions"
+  ],
+  "tracks": [
+    {
+      "title": "Not There",
+      "length": "2:48",
+      "song": "not-there",
+      "links": {
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/not-there"
+      }
+    },
+    {
+      "title": "Light On Every Step",
+      "length": "4:42",
+      "song": "light-on-every-step",
+      "links": {
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/light-on-ever-step"
+      }
+    },
+    {
+      "title": "All Wrong",
+      "length": "3:13",
+      "song": "all-wrong",
+      "links": {
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/all-wrong"
+      }
+    },
+    {
+      "title": "All These Pieces",
+      "length": "5:00",
+      "song": "all-these-pieces",
+      "links": {
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/all-these-pieces"
+      }
+    },
+    {
+      "title": "Now And Then",
+      "length": "2:55",
+      "song": "now-and-then",
+      "links": {
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/now-and-then"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Songwriting, vocals, guitars, arrangements, production",
+        "es": "Composición, voz, guitarras, arreglos, producción"
+      }
+    },
+    {
+      "name": "Manuel Sosa",
+      "role": {
+        "en": "Bass",
+        "es": "Bajo"
+      }
+    },
+    {
+      "name": "Joel Brene",
+      "role": {
+        "en": "Percussion",
+        "es": "Percusión"
+      }
+    },
+    {
+      "name": "Bonnie Newman",
+      "role": {
+        "en": "Harmonies",
+        "es": "Armonías vocales"
+      },
+      "songs": [
+        "all-wrong"
+      ]
+    }
+  ]
+}

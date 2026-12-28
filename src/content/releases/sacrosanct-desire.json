@@ -1,0 +1,172 @@
+{
+  "title": "Sacrosanct Desire",
+  "year": 2020,
+  "type": "album",
+  "apple": "https://music.apple.com/us/album/sacrosanct-desire/1524209676",
+  "cover": "../../assets/covers/sacrosanct-desire.jpg",
+  "note": {
+    "en": "Twelve songs in English about desire and devotion.",
+    "es": "Doce canciones en inglés sobre el deseo y la devoción."
+  },
+  "spotify": "https://open.spotify.com/album/3BRRKJ0lySzrVTyd2QY0E7",
+  "amazonMusic": "https://music.amazon.com/albums/B08D8NFLYL",
+  "tidal": "https://listen.tidal.com/album/149275240",
+  "pandora": "https://www.pandora.com/AL:6130419",
+  "youtubeMusic": "https://music.youtube.com/browse/MPREb_DlBfjUPgv9h",
+  "date": "2020-07-12",
+  "tracks": [
+    {
+      "title": "Awful Good Weather",
+      "length": "5:39",
+      "song": "awful-good-weather",
+      "links": {
+        "spotify": "https://open.spotify.com/track/39mJPI30KdQ1GhitKKVyip",
+        "apple": "https://music.apple.com/us/album/awful-good-weather/1524209676?i=1524209677",
+        "amazonMusic": "https://music.amazon.com/albums/B08D8NFLYL?trackAsin=B08D8MK6SC",
+        "tidal": "https://listen.tidal.com/track/149275241",
+        "pandora": "https://www.pandora.com/TR:34153598"
+      }
+    },
+    {
+      "title": "A Kind of Sickness",
+      "length": "5:33",
+      "song": "a-kind-of-sickness",
+      "links": {
+        "spotify": "https://open.spotify.com/track/5FYsakcLq3zvOWMor31ZHI",
+        "apple": "https://music.apple.com/us/album/a-kind-of-sickness/1524209676?i=1524209678",
+        "amazonMusic": "https://music.amazon.com/albums/B08D8NFLYL?trackAsin=B08D8N8WND",
+        "tidal": "https://listen.tidal.com/track/149275242",
+        "pandora": "https://www.pandora.com/TR:34153599"
+      }
+    },
+    {
+      "title": "The King Is Dead",
+      "length": "3:34",
+      "song": "the-king-is-dead",
+      "links": {
+        "spotify": "https://open.spotify.com/track/7o4dLsMbQFk6cHuYe7rpWs",
+        "apple": "https://music.apple.com/us/album/the-king-is-dead/1524209676?i=1524209679",
+        "amazonMusic": "https://music.amazon.com/albums/B08D8NFLYL?trackAsin=B08D8NK5QG",
+        "tidal": "https://listen.tidal.com/track/149275243",
+        "pandora": "https://www.pandora.com/TR:34153600"
+      }
+    },
+    {
+      "title": "A Man That Was Good",
+      "length": "3:33",
+      "song": "a-man-that-was-good",
+      "links": {
+        "spotify": "https://open.spotify.com/track/5g4AfEst8rjBYQf50F7SSL",
+        "apple": "https://music.apple.com/us/album/a-man-that-was-good/1524209676?i=1524209680",
+        "amazonMusic": "https://music.amazon.com/albums/B08D8NFLYL?trackAsin=B08D8LTYY9",
+        "tidal": "https://listen.tidal.com/track/149275244",
+        "pandora": "https://www.pandora.com/TR:34153601"
+      }
+    },
+    {
+      "title": "Daybreak",
+      "length": "3:07",
+      "song": "daybreak",
+      "links": {
+        "spotify": "https://open.spotify.com/track/4ErmEfoPQiXAbXOn7sOc9f",
+        "apple": "https://music.apple.com/us/album/daybreak/1524209676?i=1524209681",
+        "amazonMusic": "https://music.amazon.com/albums/B08D8NFLYL?trackAsin=B08D8NBJS5",
+        "tidal": "https://listen.tidal.com/track/149275245",
+        "pandora": "https://www.pandora.com/TR:34153602"
+      }
+    },
+    {
+      "title": "The Rocket",
+      "length": "5:32",
+      "song": "the-rocket",
+      "links": {
+        "spotify": "https://open.spotify.com/track/348vFYJRn0W1gKGmTf9MRz",
+        "apple": "https://music.apple.com/us/album/the-rocket/1524209676?i=1524209682",
+        "amazonMusic": "https://music.amazon.com/albums/B08D8NFLYL?trackAsin=B08D8MQZLG",
+        "tidal": "https://listen.tidal.com/track/149275246",
+        "pandora": "https://www.pandora.com/TR:34153603"
+      }
+    },
+    {
+      "title": "Thin-Skinned Lover",
+      "length": "5:48",
+      "song": "thin-skinned-lover",
+      "links": {
+        "spotify": "https://open.spotify.com/track/6vZiWcGoGV2CniTfXOuWzB",
+        "apple": "https://music.apple.com/us/album/thin-skinned-lover/1524209676?i=1524209684",
+        "amazonMusic": "https://music.amazon.com/albums/B08D8NFLYL?trackAsin=B08D8MGXKW",
+        "tidal": "https://listen.tidal.com/track/149275247",
+        "pandora": "https://www.pandora.com/TR:34153604"
+      }
+    },
+    {
+      "title": "The Heavier the Crown",
+      "length": "5:44",
+      "song": "the-heavier-the-crown",
+      "links": {
+        "spotify": "https://open.spotify.com/track/0idfj9TQtXFEXLbASU17ma",
+        "apple": "https://music.apple.com/us/album/the-heavier-the-crown/1524209676?i=1524209685",
+        "amazonMusic": "https://music.amazon.com/albums/B08D8NFLYL?trackAsin=B08D8M7356",
+        "tidal": "https://listen.tidal.com/track/149275248",
+        "pandora": "https://www.pandora.com/TR:34153605"
+      }
+    },
+    {
+      "title": "Tickets for This Ride",
+      "length": "4:30",
+      "song": "tickets-for-this-ride",
+      "links": {
+        "spotify": "https://open.spotify.com/track/6yQysZcl4IJRM6LWhIJS2V",
+        "apple": "https://music.apple.com/us/album/tickets-for-this-ride/1524209676?i=1524209686",
+        "amazonMusic": "https://music.amazon.com/albums/B08D8NFLYL?trackAsin=B08D8MYTG5",
+        "tidal": "https://listen.tidal.com/track/149275249",
+        "pandora": "https://www.pandora.com/TR:34153606"
+      }
+    },
+    {
+      "title": "Santa Monica Pier",
+      "length": "5:24",
+      "song": "santa-monica-pier",
+      "links": {
+        "spotify": "https://open.spotify.com/track/29XG0Ua0Jir8Yy0kb7sclU",
+        "apple": "https://music.apple.com/us/album/santa-monica-pier/1524209676?i=1524209687",
+        "amazonMusic": "https://music.amazon.com/albums/B08D8NFLYL?trackAsin=B08D8NQ8LM",
+        "tidal": "https://listen.tidal.com/track/149275250",
+        "pandora": "https://www.pandora.com/TR:34153607"
+      }
+    },
+    {
+      "title": "We Were Many",
+      "length": "4:44",
+      "song": "we-were-many",
+      "links": {
+        "spotify": "https://open.spotify.com/track/1BOtP9iAxSBYha6jDIw1GX",
+        "apple": "https://music.apple.com/us/album/we-were-many/1524209676?i=1524209688",
+        "amazonMusic": "https://music.amazon.com/albums/B08D8NFLYL?trackAsin=B08D8MZZ97",
+        "tidal": "https://listen.tidal.com/track/149275251",
+        "pandora": "https://www.pandora.com/TR:34153608"
+      }
+    },
+    {
+      "title": "Your Dominion",
+      "length": "4:56",
+      "song": "your-dominion",
+      "links": {
+        "spotify": "https://open.spotify.com/track/2gPorIPnkd4lUj6ko6ZtHa",
+        "apple": "https://music.apple.com/us/album/your-dominion/1524209676?i=1524209689",
+        "amazonMusic": "https://music.amazon.com/albums/B08D8NFLYL?trackAsin=B08D8NH4TV",
+        "tidal": "https://listen.tidal.com/track/149275252",
+        "pandora": "https://www.pandora.com/TR:34153609"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Songwriting, vocals, all instruments, arrangements, production",
+        "es": "Composición, voz, todos los instrumentos, arreglos, producción"
+      }
+    }
+  ]
+}

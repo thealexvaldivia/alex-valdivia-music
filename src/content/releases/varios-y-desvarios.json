@@ -1,0 +1,78 @@
+{
+  "title": "Varíos y desvaríos",
+  "year": 2005,
+  "type": "project",
+  "bandcamp": "https://alexvaldivia.bandcamp.com/album/var-os-y-desvar-os",
+  "cover": "../../assets/covers/varios-y-desvarios.jpg",
+  "note": {
+    "en": "Seven early songs, written and performed by Alex.",
+    "es": "Siete canciones de los comienzos, escritas e interpretadas por Alex."
+  },
+  "tracks": [
+    {
+      "title": "Canto gitano",
+      "length": "4:15",
+      "song": "canto-gitano",
+      "links": {
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/canto-gitano"
+      }
+    },
+    {
+      "title": "Fácil",
+      "length": "2:15",
+      "song": "facil",
+      "links": {
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/f-cil"
+      }
+    },
+    {
+      "title": "La coartada",
+      "length": "4:24",
+      "song": "la-coartada",
+      "links": {
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/la-coartada"
+      }
+    },
+    {
+      "title": "No te mueras esta noche",
+      "length": "3:31",
+      "song": "no-te-mueras-esta-noche",
+      "links": {
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/no-te-mueras-esta-noche"
+      }
+    },
+    {
+      "title": "Pedacitos nuestros",
+      "length": "2:00",
+      "song": "pedacitos-nuestros",
+      "links": {
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/pedacitos-nuestros"
+      }
+    },
+    {
+      "title": "Plan de guerra",
+      "length": "3:04",
+      "song": "plan-de-guerra",
+      "links": {
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/plan-de-guerra"
+      }
+    },
+    {
+      "title": "Tu camino",
+      "length": "2:29",
+      "song": "tu-camino",
+      "links": {
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/tu-camino"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Songwriting, vocals, all instruments, arrangements, production",
+        "es": "Composición, voz, todos los instrumentos, arreglos, producción"
+      }
+    }
+  ]
+}

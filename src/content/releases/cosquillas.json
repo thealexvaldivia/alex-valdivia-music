@@ -1,0 +1,64 @@
+{
+  "title": "Cosquillas",
+  "year": 2019,
+  "type": "single",
+  "apple": "https://music.apple.com/us/album/cosquillas-feat-francisco-murillo-judit-maldonado-benny/1458309438",
+  "credit": "Alex Valdivia, feat. Francisco Murillo, Judit Maldonado & Benny Maldonado",
+  "cover": "../../assets/covers/cosquillas.jpg",
+  "amazonMusic": "https://music.amazon.com/albums/B07Q7TD1SJ",
+  "deezer": "https://www.deezer.com/album/92144622",
+  "pandora": "https://www.pandora.com/TR:69996631",
+  "spotify": "https://open.spotify.com/album/5FGAEfSP2UCfgEX4RPLEUZ",
+  "date": "2019-03-27",
+  "note": {
+    "en": "The first song released from El Señor de la Armonía.",
+    "es": "La primera canción publicada de El Señor de la Armonía."
+  },
+  "related": [
+    "el-senor-de-la-armonia"
+  ],
+  "tracks": [
+    {
+      "title": "Cosquillas",
+      "length": "4:05",
+      "song": "cosquillas",
+      "links": {
+        "spotify": "https://open.spotify.com/track/42CZybFnZe94w2hnb7lFGC",
+        "apple": "https://music.apple.com/us/album/cosquillas-feat-francisco-murillo-judit-maldonado-benny/1458309438?i=1458309439",
+        "amazonMusic": "https://music.amazon.com/albums/B07Q7TD1SJ?trackAsin=B07Q4KG2DP",
+        "deezer": "https://www.deezer.com/track/658003152",
+        "pandora": "https://www.pandora.com/TR:69996631"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Songwriting, vocals, guitars, arrangements, production",
+        "es": "Composición, voz, guitarras, arreglos, producción"
+      }
+    },
+    {
+      "name": "Francisco Murillo",
+      "role": {
+        "en": "Vocals",
+        "es": "Voz"
+      }
+    },
+    {
+      "name": "Judit Maldonado",
+      "role": {
+        "en": "Vocals",
+        "es": "Voz"
+      }
+    },
+    {
+      "name": "Benny Maldonado",
+      "role": {
+        "en": "Drums and percussion",
+        "es": "Batería y percusión"
+      }
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "title": "Minnesota",
+  "year": 2026,
+  "type": "single",
+  "apple": "https://music.apple.com/us/album/minnesota-single/6784775732",
+  "date": "2026-07-09",
+  "credit": "Alex Valdivia & Maya Valdivia",
+  "cover": "../../assets/covers/minnesota.jpg",
+  "tags": [
+    "duo"
+  ],
+  "spotify": "https://open.spotify.com/album/6Zoe51BMX1IDH5671V5CLp",
+  "amazonMusic": "https://music.amazon.com/albums/B0H6QS598Q",
+  "tidal": "https://listen.tidal.com/track/537230986",
+  "deezer": "https://www.deezer.com/album/1015383421",
+  "pandora": "https://www.pandora.com/TR:208244778",
+  "note": {
+    "en": "A song in English by Alex and Maya.",
+    "es": "Una canción en inglés de Alex y Maya."
+  },
+  "related": [
+    "measure-the-silence",
+    "airports",
+    "from-the-land-of-milk-and-honey"
+  ],
+  "tracks": [
+    {
+      "title": "Minnesota",
+      "length": "3:41",
+      "song": "minnesota",
+      "links": {
+        "spotify": "https://open.spotify.com/track/6HOxdi6bWk7qsRGPa6PbpD",
+        "apple": "https://music.apple.com/us/album/minnesota/6784775732?i=6784775733",
+        "amazonMusic": "https://music.amazon.com/albums/B0H6QS598Q?trackAsin=B0H6QSDNCC",
+        "tidal": "https://listen.tidal.com/track/537230986",
+        "deezer": "https://www.deezer.com/track/4117155131",
+        "pandora": "https://www.pandora.com/TR:208244778"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Songwriting, vocals, guitars, arrangements, production",
+        "es": "Composición, voz, guitarras, arreglos, producción"
+      }
+    },
+    {
+      "name": "Maya Valdivia",
+      "role": {
+        "en": "Vocals, keyboards",
+        "es": "Voz, teclados"
+      }
+    },
+    {
+      "name": "Michael Romanowski",
+      "role": {
+        "en": "Mastering, Coast Mastering",
+        "es": "Masterización, Coast Mastering"
+      }
+    }
+  ]
+}

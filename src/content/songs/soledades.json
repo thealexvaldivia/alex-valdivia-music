@@ -1,0 +1,44 @@
+{
+  "title": "Soledades",
+  "language": "es",
+  "lyrics": [
+    [
+      "Soledades que vivo prendido de tu soledad",
+      "Vienen a arrullarme",
+      "Esta noche canté mil canciones",
+      "Buscando llenar el lugar",
+      "Donde tu soledad caprichosa",
+      "Le quitó la ropa a mi soledad"
+    ],
+    [
+      "He querido escribirle unos versos al lapso en que nos amamos",
+      "Solo brota un amargo sabor a ese llanto que conoces ya",
+      "Y así sientes el peso del hambre profunda que muerde con la soledad"
+    ],
+    [
+      "Y estoy aquí pidiéndote",
+      "Un guiño, una catástrofe",
+      "Un atajo para volver",
+      "A ese susurro, a ese placer",
+      "Soledades que vivo prendido de tu soledad",
+      "Vienen a arrullarme",
+      "Como un ruido que imaginé",
+      "Como un tajo que abre el papel"
+    ],
+    [
+      "Soledades que escribo pegado a un recuerdo de tu soledad vienen a encontrarme",
+      "Como si nos sobraran razones para alimentar a este mal",
+      "Con que nos recordamos las cosas que le añaden peso a esta soledad"
+    ]
+  ],
+  "videos": [
+    {
+      "id": "5RBVR-AukaY",
+      "image": "../../assets/videos/5RBVR-AukaY.jpg",
+      "caption": {
+        "en": "Official video",
+        "es": "Video oficial"
+      }
+    }
+  ]
+}

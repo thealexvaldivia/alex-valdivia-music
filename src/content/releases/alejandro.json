@@ -1,0 +1,227 @@
+{
+  "title": "Alejandro",
+  "year": 2015,
+  "type": "album",
+  "apple": "https://music.apple.com/us/album/alejandro/990358588",
+  "cover": "../../assets/covers/alejandro.jpg",
+  "amazonMusic": "https://music.amazon.com/albums/B00X0UJKP8",
+  "tidal": "https://listen.tidal.com/album/47625397",
+  "deezer": "https://www.deezer.com/album/10185910",
+  "pandora": "https://www.pandora.com/AL:16238405",
+  "spotify": "https://open.spotify.com/album/6GkZNvfmsmMgtIuOYvMokF",
+  "date": "2015-04-24",
+  "note": {
+    "en": "Fifteen songs in Spanish, released on the same day as Ismael.",
+    "es": "Quince canciones en español, publicadas el mismo día que Ismael."
+  },
+  "related": [
+    "ismael",
+    "rescate"
+  ],
+  "tracks": [
+    {
+      "title": "Cruzar el Río",
+      "length": "1:33",
+      "song": "cruzar-el-rio",
+      "links": {
+        "spotify": "https://open.spotify.com/track/3O1KLmoVfnhCvBSi4l7JIe",
+        "apple": "https://music.apple.com/us/album/cruzar-el-r%C3%ADo/990358588?i=990358590",
+        "amazonMusic": "https://music.amazon.com/albums/B00X0UJKP8?trackAsin=B00X0UJMOC",
+        "tidal": "https://listen.tidal.com/track/47625398",
+        "deezer": "https://www.deezer.com/track/99475158",
+        "pandora": "https://www.pandora.com/TR:71726039"
+      }
+    },
+    {
+      "title": "Voy Decidido",
+      "length": "2:01",
+      "song": "voy-decidido",
+      "links": {
+        "spotify": "https://open.spotify.com/track/5udaQqSIk4rHFIu0kdLmb4",
+        "apple": "https://music.apple.com/us/album/voy-decidido/990358588?i=990358591",
+        "amazonMusic": "https://music.amazon.com/albums/B00X0UJKP8?trackAsin=B00X0UJOI6",
+        "tidal": "https://listen.tidal.com/track/47625399",
+        "deezer": "https://www.deezer.com/track/99475160",
+        "pandora": "https://www.pandora.com/TR:71726040"
+      }
+    },
+    {
+      "title": "Fauna y Carnada",
+      "length": "4:33",
+      "song": "fauna-y-carnada",
+      "links": {
+        "spotify": "https://open.spotify.com/track/3ocWRxpOaOu8lIdMB5Ua6E",
+        "apple": "https://music.apple.com/us/album/fauna-y-carnada/990358588?i=990358592",
+        "amazonMusic": "https://music.amazon.com/albums/B00X0UJKP8?trackAsin=B00X0UJQWA",
+        "tidal": "https://listen.tidal.com/track/47625400",
+        "deezer": "https://www.deezer.com/track/99475162",
+        "pandora": "https://www.pandora.com/TR:71726041"
+      }
+    },
+    {
+      "title": "Epifanía",
+      "length": "5:19",
+      "song": "epifania",
+      "links": {
+        "spotify": "https://open.spotify.com/track/19bMP02rjcYT2fisUIRDk1",
+        "apple": "https://music.apple.com/us/album/epifan%C3%ADa/990358588?i=990358593",
+        "amazonMusic": "https://music.amazon.com/albums/B00X0UJKP8?trackAsin=B00X0UJSPK",
+        "tidal": "https://listen.tidal.com/track/47625401",
+        "deezer": "https://www.deezer.com/track/99475164",
+        "pandora": "https://www.pandora.com/TR:71726042"
+      }
+    },
+    {
+      "title": "Ésta de Dragones",
+      "length": "3:14",
+      "song": "esta-de-dragones",
+      "links": {
+        "spotify": "https://open.spotify.com/track/4OGsx7wxv2CDzRIucLbcmO",
+        "apple": "https://music.apple.com/us/album/esta-de-dragones/990358588?i=990358594",
+        "amazonMusic": "https://music.amazon.com/albums/B00X0UJKP8?trackAsin=B00X0UJUNA",
+        "tidal": "https://listen.tidal.com/track/47625402",
+        "deezer": "https://www.deezer.com/track/99475166",
+        "pandora": "https://www.pandora.com/TR:71726043"
+      }
+    },
+    {
+      "title": "La Ciudad",
+      "length": "2:16",
+      "song": "la-ciudad",
+      "links": {
+        "spotify": "https://open.spotify.com/track/2OnBaN9kv8L8KbU6j6fjK5",
+        "apple": "https://music.apple.com/us/album/la-ciudad/990358588?i=990358745",
+        "amazonMusic": "https://music.amazon.com/albums/B00X0UJKP8?trackAsin=B00X0UJWJM",
+        "tidal": "https://listen.tidal.com/track/47625403",
+        "deezer": "https://www.deezer.com/track/99475168",
+        "pandora": "https://www.pandora.com/TR:71726044"
+      }
+    },
+    {
+      "title": "Escarcha",
+      "length": "4:40",
+      "song": "escarcha",
+      "links": {
+        "spotify": "https://open.spotify.com/track/49F3sHSoYhIpW5mCA2p4Kb",
+        "apple": "https://music.apple.com/us/album/escarcha/990358588?i=990358746",
+        "amazonMusic": "https://music.amazon.com/albums/B00X0UJKP8?trackAsin=B00X0UJY5O",
+        "tidal": "https://listen.tidal.com/track/47625404",
+        "deezer": "https://www.deezer.com/track/99475170",
+        "pandora": "https://www.pandora.com/TR:71726045"
+      }
+    },
+    {
+      "title": "Augusta Mañana",
+      "length": "4:09",
+      "song": "augusta-manana",
+      "links": {
+        "spotify": "https://open.spotify.com/track/71oF9X4srIJWbPHmDX0NX0",
+        "apple": "https://music.apple.com/us/album/augusta-ma%C3%B1ana/990358588?i=990358747",
+        "amazonMusic": "https://music.amazon.com/albums/B00X0UJKP8?trackAsin=B00X0UK002",
+        "tidal": "https://listen.tidal.com/track/47625405",
+        "deezer": "https://www.deezer.com/track/99475172",
+        "pandora": "https://www.pandora.com/TR:71726046"
+      }
+    },
+    {
+      "title": "No Te Mueras Esta Noche",
+      "length": "4:15",
+      "song": "no-te-mueras-esta-noche",
+      "links": {
+        "spotify": "https://open.spotify.com/track/7ESJUPjuhGpphUgO6ukyS3",
+        "apple": "https://music.apple.com/us/album/no-te-mueras-esta-noche/990358588?i=990358748",
+        "amazonMusic": "https://music.amazon.com/albums/B00X0UJKP8?trackAsin=B00X0UK1Q0",
+        "tidal": "https://listen.tidal.com/track/47625406",
+        "deezer": "https://www.deezer.com/track/99475174",
+        "pandora": "https://www.pandora.com/TR:71726047"
+      }
+    },
+    {
+      "title": "Nosotros",
+      "length": "3:52",
+      "song": "nosotros",
+      "links": {
+        "spotify": "https://open.spotify.com/track/1jTVClw3iCBVs47y0IPJhA",
+        "apple": "https://music.apple.com/us/album/nosotros/990358588?i=990358749",
+        "amazonMusic": "https://music.amazon.com/albums/B00X0UJKP8?trackAsin=B00X0UK3BI",
+        "tidal": "https://listen.tidal.com/track/47625407",
+        "deezer": "https://www.deezer.com/track/99475176",
+        "pandora": "https://www.pandora.com/TR:71726048"
+      }
+    },
+    {
+      "title": "Permaneceremos",
+      "length": "4:08",
+      "song": "permaneceremos",
+      "links": {
+        "spotify": "https://open.spotify.com/track/3KuPV14f0D6PuTNSiC5oJU",
+        "apple": "https://music.apple.com/us/album/permaneceremos/990358588?i=990358750",
+        "amazonMusic": "https://music.amazon.com/albums/B00X0UJKP8?trackAsin=B00X0UK55C",
+        "tidal": "https://listen.tidal.com/track/47625408",
+        "deezer": "https://www.deezer.com/track/99475178",
+        "pandora": "https://www.pandora.com/TR:71726049"
+      }
+    },
+    {
+      "title": "Animal Segundo",
+      "length": "3:53",
+      "song": "animal-segundo",
+      "links": {
+        "spotify": "https://open.spotify.com/track/0BupnNRpDZGca6YbqUrUOw",
+        "apple": "https://music.apple.com/us/album/animal-segundo/990358588?i=990358751",
+        "amazonMusic": "https://music.amazon.com/albums/B00X0UJKP8?trackAsin=B00X0UK6QK",
+        "tidal": "https://listen.tidal.com/track/47625409",
+        "deezer": "https://www.deezer.com/track/99475180",
+        "pandora": "https://www.pandora.com/TR:71726050"
+      }
+    },
+    {
+      "title": "Última Vez",
+      "length": "5:36",
+      "song": "ultima-vez",
+      "links": {
+        "spotify": "https://open.spotify.com/track/0qqlmkiXq4XddYcpFvOORF",
+        "apple": "https://music.apple.com/us/album/%C3%BAltima-vez/990358588?i=990358752",
+        "amazonMusic": "https://music.amazon.com/albums/B00X0UJKP8?trackAsin=B00X0UK8MC",
+        "tidal": "https://listen.tidal.com/track/47625410",
+        "deezer": "https://www.deezer.com/track/99475182",
+        "pandora": "https://www.pandora.com/TR:71726051"
+      }
+    },
+    {
+      "title": "A Veces",
+      "length": "2:13",
+      "song": "a-veces",
+      "links": {
+        "spotify": "https://open.spotify.com/track/2Q4HbvqVLKV5F77jB2ot3b",
+        "apple": "https://music.apple.com/us/album/a-veces/990358588?i=990358753",
+        "amazonMusic": "https://music.amazon.com/albums/B00X0UJKP8?trackAsin=B00X0UKAKM",
+        "tidal": "https://listen.tidal.com/track/47625411",
+        "deezer": "https://www.deezer.com/track/99475184",
+        "pandora": "https://www.pandora.com/TR:71726052"
+      }
+    },
+    {
+      "title": "Yo Quiero un Perro",
+      "length": "3:30",
+      "song": "yo-quiero-un-perro",
+      "links": {
+        "spotify": "https://open.spotify.com/track/5ZTS06jixrDPcAXjdZRyAQ",
+        "apple": "https://music.apple.com/us/album/yo-quiero-un-perro/990358588?i=990358754",
+        "amazonMusic": "https://music.amazon.com/albums/B00X0UJKP8?trackAsin=B00X0UKCZU",
+        "tidal": "https://listen.tidal.com/track/47625412",
+        "deezer": "https://www.deezer.com/track/99475186",
+        "pandora": "https://www.pandora.com/TR:71726053"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Songwriting, vocals, all instruments, arrangements, production",
+        "es": "Composición, voz, todos los instrumentos, arreglos, producción"
+      }
+    }
+  ]
+}

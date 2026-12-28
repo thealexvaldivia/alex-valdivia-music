@@ -1,0 +1,148 @@
+{
+  "title": "The Core of the Feud",
+  "year": 2017,
+  "type": "album",
+  "apple": "https://music.apple.com/us/album/the-core-of-the-feud/1220546593",
+  "cover": "../../assets/covers/the-core-of-the-feud.jpg",
+  "amazonMusic": "https://music.amazon.com/albums/B06XWW15NZ",
+  "tidal": "https://listen.tidal.com/album/72148141",
+  "pandora": "https://www.pandora.com/AL:16811634",
+  "bandcamp": "https://alexvaldivia.bandcamp.com/album/the-core-of-the-feud",
+  "spotify": "https://open.spotify.com/album/507C3OZMc95CEtFnBtbPKF",
+  "date": "2017-03-23",
+  "note": {
+    "en": "Nine songs in English, released on the same day as Desobediencias, an album in Spanish.",
+    "es": "Nueve canciones en inglés, publicadas el mismo día que Desobediencias, un álbum en español."
+  },
+  "related": [
+    "desobediencias"
+  ],
+  "tracks": [
+    {
+      "title": "Animals Showing Their Teeth",
+      "length": "4:32",
+      "song": "animals-showing-their-teeth",
+      "links": {
+        "spotify": "https://open.spotify.com/track/58PJI6PaEMXfnBUKqJvPBZ",
+        "apple": "https://music.apple.com/us/album/animals-showing-their-teeth/1220546593?i=1220546598",
+        "amazonMusic": "https://music.amazon.com/albums/B06XWW15NZ?trackAsin=B06XX2Y422",
+        "tidal": "https://listen.tidal.com/track/72148142",
+        "pandora": "https://www.pandora.com/TR:74322875",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/animals-showing-their-teeth"
+      }
+    },
+    {
+      "title": "A Man Is Being Born",
+      "length": "3:22",
+      "song": "a-man-is-being-born",
+      "links": {
+        "spotify": "https://open.spotify.com/track/62TB2HExkCIKQkT9EYqHco",
+        "apple": "https://music.apple.com/us/album/a-man-is-being-born/1220546593?i=1220546599",
+        "amazonMusic": "https://music.amazon.com/albums/B06XWW15NZ?trackAsin=B06XWVHH8L",
+        "tidal": "https://listen.tidal.com/track/72148143",
+        "pandora": "https://www.pandora.com/TR:74322876",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/a-man-is-being-born"
+      }
+    },
+    {
+      "title": "Someone at the Door",
+      "length": "3:05",
+      "song": "someone-at-the-door",
+      "links": {
+        "spotify": "https://open.spotify.com/track/73LeiBci6lSIS1hoNqNm6C",
+        "apple": "https://music.apple.com/us/album/someone-at-the-door/1220546593?i=1220546600",
+        "amazonMusic": "https://music.amazon.com/albums/B06XWW15NZ?trackAsin=B06XX3Z88T",
+        "tidal": "https://listen.tidal.com/track/72148144",
+        "pandora": "https://www.pandora.com/TR:74322877",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/someone-at-the-door"
+      }
+    },
+    {
+      "title": "Holding a Grudge",
+      "length": "4:26",
+      "song": "holding-a-grudge",
+      "links": {
+        "spotify": "https://open.spotify.com/track/3CHQ8KqRX0YjInKVx7Mc51",
+        "apple": "https://music.apple.com/us/album/holding-a-grudge/1220546593?i=1220546601",
+        "amazonMusic": "https://music.amazon.com/albums/B06XWW15NZ?trackAsin=B06XX3WM8L",
+        "tidal": "https://listen.tidal.com/track/72148145",
+        "pandora": "https://www.pandora.com/TR:74322878",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/holding-a-grudge"
+      }
+    },
+    {
+      "title": "The Collector of Faces",
+      "length": "3:56",
+      "song": "the-collector-of-faces",
+      "links": {
+        "spotify": "https://open.spotify.com/track/1NM4KKPzvL0uEx7TajntQA",
+        "apple": "https://music.apple.com/us/album/the-collector-of-faces/1220546593?i=1220546602",
+        "amazonMusic": "https://music.amazon.com/albums/B06XWW15NZ?trackAsin=B06XWVHJM2",
+        "tidal": "https://listen.tidal.com/track/72148146",
+        "pandora": "https://www.pandora.com/TR:74322879",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/the-collector-of-faces"
+      }
+    },
+    {
+      "title": "The Line",
+      "length": "3:55",
+      "song": "the-line",
+      "links": {
+        "spotify": "https://open.spotify.com/track/29wFE79A9krBIFDGEfTs1S",
+        "apple": "https://music.apple.com/us/album/the-line/1220546593?i=1220546603",
+        "amazonMusic": "https://music.amazon.com/albums/B06XWW15NZ?trackAsin=B06XX14Z35",
+        "tidal": "https://listen.tidal.com/track/72148147",
+        "pandora": "https://www.pandora.com/TR:74322880",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/the-line"
+      }
+    },
+    {
+      "title": "A Million Miles",
+      "length": "2:47",
+      "song": "a-million-miles",
+      "links": {
+        "spotify": "https://open.spotify.com/track/3RvX2NT4zrA6qG2RIJqRyR",
+        "apple": "https://music.apple.com/us/album/a-million-miles/1220546593?i=1220546604",
+        "amazonMusic": "https://music.amazon.com/albums/B06XWW15NZ?trackAsin=B06XX4F611",
+        "tidal": "https://listen.tidal.com/track/72148148",
+        "pandora": "https://www.pandora.com/TR:74322881",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/a-million-miles"
+      }
+    },
+    {
+      "title": "Throwaway #8",
+      "length": "3:11",
+      "song": "throwaway-8",
+      "links": {
+        "spotify": "https://open.spotify.com/track/4IN45bs3u3HEiHKqTJTnGv",
+        "apple": "https://music.apple.com/us/album/throwaway-8/1220546593?i=1220546605",
+        "amazonMusic": "https://music.amazon.com/albums/B06XWW15NZ?trackAsin=B06XX46VCJ",
+        "tidal": "https://listen.tidal.com/track/72148149",
+        "pandora": "https://www.pandora.com/TR:74322882",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/throwaway-8"
+      }
+    },
+    {
+      "title": "This Place",
+      "length": "4:38",
+      "song": "this-place",
+      "links": {
+        "spotify": "https://open.spotify.com/track/7x8PG6tYSqLXayBfDSRPXG",
+        "apple": "https://music.apple.com/us/album/this-place/1220546593?i=1220546606",
+        "amazonMusic": "https://music.amazon.com/albums/B06XWW15NZ?trackAsin=B06XX348YQ",
+        "tidal": "https://listen.tidal.com/track/72148150",
+        "pandora": "https://www.pandora.com/TR:74322883",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/this-place"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Songwriting, vocals, all instruments, arrangements, production",
+        "es": "Composición, voz, todos los instrumentos, arreglos, producción"
+      }
+    }
+  ]
+}

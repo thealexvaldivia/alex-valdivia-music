@@ -1,0 +1,137 @@
+{
+  "title": "Tide Turns Sessions",
+  "year": 2017,
+  "type": "project",
+  "credit": "Alejandro and the Third",
+  "bandcamp": "https://alexvaldivia.bandcamp.com/album/tide-turns-sessions",
+  "cover": "../../assets/covers/tide-turns-sessions.jpg",
+  "note": {
+    "en": "Eleven songs from Tide Turns in other versions, plus “Making Nice.”",
+    "es": "Otras versiones de once canciones de Tide Turns, más «Making Nice»."
+  },
+  "related": [
+    "tide-turns",
+    "tide-turns-ep"
+  ],
+  "tracks": [
+    {
+      "title": "All These Pieces",
+      "length": "5:18",
+      "song": "all-these-pieces",
+      "links": {
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/all-these-pieces-2"
+      }
+    },
+    {
+      "title": "All Wrong",
+      "length": "3:10",
+      "song": "all-wrong",
+      "links": {
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/all-wrong-2"
+      }
+    },
+    {
+      "title": "An Attempt To Find God",
+      "length": "3:40",
+      "song": "an-attempt-to-find-god",
+      "links": {
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/an-attempt-to-find-god"
+      }
+    },
+    {
+      "title": "Bend Your Shape",
+      "length": "3:46",
+      "song": "bend-your-shape",
+      "links": {
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/bend-your-shape"
+      }
+    },
+    {
+      "title": "Don't Want To Take You Home",
+      "length": "5:40",
+      "song": "dont-want-to-take-you-home",
+      "links": {
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/dont-want-to-take-you-home"
+      }
+    },
+    {
+      "title": "Light On Every Step",
+      "length": "5:16",
+      "song": "light-on-every-step",
+      "links": {
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/light-on-every-step"
+      }
+    },
+    {
+      "title": "Making Nice",
+      "length": "3:35",
+      "song": "making-nice",
+      "links": {
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/making-nice"
+      }
+    },
+    {
+      "title": "Now And Then",
+      "length": "3:56",
+      "song": "now-and-then",
+      "links": {
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/now-and-then-2"
+      }
+    },
+    {
+      "title": "Run Back Home",
+      "length": "9:42",
+      "song": "run-back-home",
+      "links": {
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/run-back-home"
+      }
+    },
+    {
+      "title": "The End Of Midnight",
+      "length": "13:51",
+      "song": "the-end-of-midnight",
+      "links": {
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/the-end-of-midnight"
+      }
+    },
+    {
+      "title": "Wait For A While",
+      "length": "4:24",
+      "song": "wait-for-a-while",
+      "links": {
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/wait-for-a-while"
+      }
+    },
+    {
+      "title": "Whatever The TV Says",
+      "length": "4:54",
+      "song": "whatever-the-tv-says",
+      "links": {
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/whatever-the-tv-says"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Songwriting, vocals, guitars, arrangements, production",
+        "es": "Composición, voz, guitarras, arreglos, producción"
+      }
+    },
+    {
+      "name": "Manuel Sosa",
+      "role": {
+        "en": "Bass",
+        "es": "Bajo"
+      }
+    },
+    {
+      "name": "Joel Brene",
+      "role": {
+        "en": "Percussion",
+        "es": "Percusión"
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "title": "La Petite Mort II",
+  "language": "es",
+  "lyrics": [
+    [
+      "¿Quién es?",
+      "Soy yo",
+      "¿Quién va?",
+      "Soy yo",
+      "¿Y quién es usted?",
+      "Soy una masa enorme entre sus ojos y su sien.",
+      "¿Qué quiere usted saber de mí? ¿Cómo me encontró?",
+      "He estado siempre afuera y bien adentro de los dos.",
+      "¿Qué puedo hacer yo por usted? ¡Quisiera saber!",
+      "Vengo a hablar de la nada de la que escapa usted.",
+      "Ni más allá, ni más acá, todo vive en mí. Lo vivo con lo muerto y cien mil años para huir.",
+      "¿Recuerda usted tal vez a un dios? ¿No le hace feliz?",
+      "O dioses somos todos o ninguno de los dos",
+      "Y ahora que estamos aquí, ¿qué se debe hacer?",
+      "O mirar hacia afuera o acordarnos de crecer",
+      "¿Existe usted, existe usted?",
+      "¿Quién puede saber? Afuera sólo existe porque adentro vive usted.",
+      "¿Quisiera usted salir de aquí?",
+      "¿Y adónde es aquí?",
+      "Esto es solo un impulso que el nervio llama vivir"
+    ]
+  ],
+  "videos": [
+    {
+      "id": "vHDkrbKgWnQ",
+      "image": "../../assets/videos/vHDkrbKgWnQ.jpg",
+      "caption": {
+        "en": "La Petite Mort, parts 1 to 6. Celeste Sessions",
+        "es": "La Petite Mort, partes 1 a 6. Celeste Sessions"
+      }
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "title": "Rescate",
+  "year": 2018,
+  "type": "album",
+  "apple": "https://music.apple.com/us/album/rescate/1418991660",
+  "cover": "../../assets/covers/rescate.jpg",
+  "spotify": "https://open.spotify.com/album/7wNExyk6yaHKPGtggMNluM",
+  "amazonMusic": "https://music.amazon.com/albums/B07FZJKDL9",
+  "tidal": "https://listen.tidal.com/album/92771017",
+  "deezer": "https://www.deezer.com/album/69491542",
+  "pandora": "https://www.pandora.com/AL:16932515",
+  "date": "2018-07-21",
+  "note": {
+    "en": "Thirteen songs, eight of them brought back from Alejandro and Ismael.",
+    "es": "Trece canciones, ocho de ellas rescatadas de Alejandro e Ismael."
+  },
+  "related": [
+    "alejandro",
+    "ismael"
+  ],
+  "tracks": [
+    {
+      "title": "Augusta Mañana",
+      "length": "5:15",
+      "song": "augusta-manana",
+      "links": {
+        "spotify": "https://open.spotify.com/track/62fH6pMf1E0gi0gOXOVjbM",
+        "apple": "https://music.apple.com/us/album/augusta-ma%C3%B1ana/1418991660?i=1418991661",
+        "amazonMusic": "https://music.amazon.com/albums/B07FZJKDL9?trackAsin=B07FZK6T31",
+        "tidal": "https://listen.tidal.com/track/92771018",
+        "deezer": "https://www.deezer.com/track/534553212",
+        "pandora": "https://www.pandora.com/TR:74861132"
+      }
+    },
+    {
+      "title": "Ese Sol Tan Loco",
+      "length": "3:10",
+      "song": "ese-sol-tan-loco",
+      "links": {
+        "spotify": "https://open.spotify.com/track/5PdsU43kBtRduDJjx2TkAb",
+        "apple": "https://music.apple.com/us/album/ese-sol-tan-loco/1418991660?i=1418991663",
+        "amazonMusic": "https://music.amazon.com/albums/B07FZJKDL9?trackAsin=B07FZK17HV",
+        "tidal": "https://listen.tidal.com/track/92771019",
+        "deezer": "https://www.deezer.com/track/534553222",
+        "pandora": "https://www.pandora.com/TR:74861133"
+      }
+    },
+    {
+      "title": "Animal Extraño",
+      "length": "5:47",
+      "song": "animal-extrano",
+      "links": {
+        "spotify": "https://open.spotify.com/track/0AYkRf7znGEobF1i49vthU",
+        "apple": "https://music.apple.com/us/album/animal-extra%C3%B1o/1418991660?i=1418991664",
+        "amazonMusic": "https://music.amazon.com/albums/B07FZJKDL9?trackAsin=B07FZN642G",
+        "tidal": "https://listen.tidal.com/track/92771020",
+        "deezer": "https://www.deezer.com/track/534553232",
+        "pandora": "https://www.pandora.com/TR:74861134"
+      }
+    },
+    {
+      "title": "Nosotros",
+      "length": "3:34",
+      "song": "nosotros",
+      "links": {
+        "spotify": "https://open.spotify.com/track/6EtzALAUc2ogIRzZGPc5nm",
+        "apple": "https://music.apple.com/us/album/nosotros/1418991660?i=1418991665",
+        "amazonMusic": "https://music.amazon.com/albums/B07FZJKDL9?trackAsin=B07FZLSR1P",
+        "tidal": "https://listen.tidal.com/track/92771021",
+        "deezer": "https://www.deezer.com/track/534553242",
+        "pandora": "https://www.pandora.com/TR:74861135"
+      }
+    },
+    {
+      "title": "Ok",
+      "length": "3:25",
+      "song": "ok",
+      "links": {
+        "spotify": "https://open.spotify.com/track/4aJqtWMZcFyCsvjngyoRSJ",
+        "apple": "https://music.apple.com/us/album/ok/1418991660?i=1418991666",
+        "amazonMusic": "https://music.amazon.com/albums/B07FZJKDL9?trackAsin=B07FZJK6DT",
+        "tidal": "https://listen.tidal.com/track/92771022",
+        "deezer": "https://www.deezer.com/track/534553252",
+        "pandora": "https://www.pandora.com/TR:74861136"
+      }
+    },
+    {
+      "title": "Flores y Tormentas",
+      "feat": "Reidel Fito Bernal",
+      "length": "5:04",
+      "song": "flores-y-tormentas",
+      "links": {
+        "spotify": "https://open.spotify.com/track/6VbxtPvqOo41A9hBlDoAbv",
+        "apple": "https://music.apple.com/us/album/flores-y-tormentas-feat-reidel-fito-bernal/1418991660?i=1418991667",
+        "amazonMusic": "https://music.amazon.com/albums/B07FZJKDL9?trackAsin=B07FZKSHYD",
+        "tidal": "https://listen.tidal.com/track/92771023",
+        "deezer": "https://www.deezer.com/track/534553262",
+        "pandora": "https://www.pandora.com/TR:74861137"
+      }
+    },
+    {
+      "title": "Permaneceremos",
+      "length": "5:21",
+      "song": "permaneceremos",
+      "links": {
+        "spotify": "https://open.spotify.com/track/3RhprvCZuevcHNQsx2hWPg",
+        "apple": "https://music.apple.com/us/album/permaneceremos/1418991660?i=1418991701",
+        "amazonMusic": "https://music.amazon.com/albums/B07FZJKDL9?trackAsin=B07FZLC5SX",
+        "tidal": "https://listen.tidal.com/track/92771024",
+        "deezer": "https://www.deezer.com/track/534553272",
+        "pandora": "https://www.pandora.com/TR:74861138"
+      }
+    },
+    {
+      "title": "Pigmalión",
+      "length": "2:34",
+      "song": "pigmalion",
+      "links": {
+        "spotify": "https://open.spotify.com/track/75XvbSiChKFEkzpygnoj1X",
+        "apple": "https://music.apple.com/us/album/pigmali%C3%B3n/1418991660?i=1418991703",
+        "amazonMusic": "https://music.amazon.com/albums/B07FZJKDL9?trackAsin=B07FZL4T3K",
+        "tidal": "https://listen.tidal.com/track/92771025",
+        "deezer": "https://www.deezer.com/track/534553282",
+        "pandora": "https://www.pandora.com/TR:74861139"
+      }
+    },
+    {
+      "title": "Delito del Optimista",
+      "length": "4:29",
+      "song": "delito-del-optimista",
+      "links": {
+        "spotify": "https://open.spotify.com/track/79KACelie1FfRNp10hz2R6",
+        "apple": "https://music.apple.com/us/album/delito-del-optimista/1418991660?i=1418991704",
+        "amazonMusic": "https://music.amazon.com/albums/B07FZJKDL9?trackAsin=B07FZK4VLD",
+        "tidal": "https://listen.tidal.com/track/92771026",
+        "deezer": "https://www.deezer.com/track/534553292",
+        "pandora": "https://www.pandora.com/TR:74861140"
+      }
+    },
+    {
+      "title": "Pasajero",
+      "feat": "Kike Barrios",
+      "length": "5:09",
+      "song": "pasajero",
+      "links": {
+        "spotify": "https://open.spotify.com/track/7KvDKOnhuztZ9Cl6LRcqCl",
+        "apple": "https://music.apple.com/us/album/pasajero-feat-kike-barrios/1418991660?i=1418991705",
+        "amazonMusic": "https://music.amazon.com/albums/B07FZJKDL9?trackAsin=B07FZK5W19",
+        "tidal": "https://listen.tidal.com/track/92771027",
+        "deezer": "https://www.deezer.com/track/534553302",
+        "pandora": "https://www.pandora.com/TR:74861141"
+      }
+    },
+    {
+      "title": "Cruzar el Río",
+      "length": "2:19",
+      "song": "cruzar-el-rio",
+      "links": {
+        "spotify": "https://open.spotify.com/track/2erIJh9a26VlqqVVpZ6Pin",
+        "apple": "https://music.apple.com/us/album/cruzar-el-r%C3%ADo/1418991660?i=1418991706",
+        "amazonMusic": "https://music.amazon.com/albums/B07FZJKDL9?trackAsin=B07FZK35WL",
+        "tidal": "https://listen.tidal.com/track/92771028",
+        "deezer": "https://www.deezer.com/track/534553312",
+        "pandora": "https://www.pandora.com/TR:74861142"
+      }
+    },
+    {
+      "title": "Susana",
+      "length": "3:27",
+      "song": "susana",
+      "links": {
+        "spotify": "https://open.spotify.com/track/6Ijb4dC3pPwS6qTTOXWC7X",
+        "apple": "https://music.apple.com/us/album/susana/1418991660?i=1418991707",
+        "amazonMusic": "https://music.amazon.com/albums/B07FZJKDL9?trackAsin=B07FZJL4CX",
+        "tidal": "https://listen.tidal.com/track/92771029",
+        "deezer": "https://www.deezer.com/track/534553322",
+        "pandora": "https://www.pandora.com/TR:74861143"
+      }
+    },
+    {
+      "title": "Yo Quiero un Perro",
+      "length": "3:32",
+      "song": "yo-quiero-un-perro",
+      "links": {
+        "spotify": "https://open.spotify.com/track/65g1cINSmNQIEEYklUgCfG",
+        "apple": "https://music.apple.com/us/album/yo-quiero-un-perro/1418991660?i=1418991708",
+        "tidal": "https://listen.tidal.com/track/92771030",
+        "deezer": "https://www.deezer.com/track/534553332",
+        "pandora": "https://www.pandora.com/TR:71726053"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Songwriting, vocals, all instruments, arrangements, production",
+        "es": "Composición, voz, todos los instrumentos, arreglos, producción"
+      }
+    },
+    {
+      "name": "Reidel Fito Bernal",
+      "role": {
+        "en": "Vocals",
+        "es": "Voz"
+      },
+      "songs": [
+        "flores-y-tormentas"
+      ]
+    },
+    {
+      "name": "Kike Barrios",
+      "role": {
+        "en": "Vocals",
+        "es": "Voz"
+      },
+      "songs": [
+        "pasajero"
+      ]
+    }
+  ]
+}

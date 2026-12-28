@@ -1,0 +1,48 @@
+{
+  "title": "La Petite Mort VI",
+  "language": "es",
+  "lyrics": [
+    [
+      "No sirvieron las palabras que entoné al llevarte a cuestas.",
+      "Siempre estuvo el baile bueno de tus manos en mi piel",
+      "Regalándome las fiestas.",
+      "Vuelvo a ti desabrigado y con el cuerpo almidonado",
+      "Y la certeza de que algún rincón del mundo arderá.",
+      "Tiene que pasar."
+    ],
+    [
+      "Vida sigue siendo un sueño",
+      "¿Y qué más da? Mi cuerpo vive aquí.",
+      "Como un santo quise verte resucitar,",
+      "Dejarte descubrir."
+    ],
+    [
+      "A lo lejos suena una guitarra",
+      "Con un canto que debimos aprender.",
+      "Pero siempre busca vida en sus amarras",
+      "Y volvemos a la hora del placer"
+    ],
+    [
+      "Si hay una razón de estar aquí",
+      "Muéstramela ya, que siento el fin.",
+      "No logro entender, qué quieres de mí,",
+      "¿Una historia real? ¿Un final feliz?"
+    ],
+    [
+      "Vive el animal dentro de mí",
+      "Preso de un afán de su raíz.",
+      "Logra alucinar y te encuentra al fin",
+      "Sin examinar, sin saber sentir."
+    ]
+  ],
+  "videos": [
+    {
+      "id": "vHDkrbKgWnQ",
+      "image": "../../assets/videos/vHDkrbKgWnQ.jpg",
+      "caption": {
+        "en": "La Petite Mort, parts 1 to 6. Celeste Sessions",
+        "es": "La Petite Mort, partes 1 a 6. Celeste Sessions"
+      }
+    }
+  ]
+}

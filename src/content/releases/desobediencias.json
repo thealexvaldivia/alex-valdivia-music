@@ -1,0 +1,187 @@
+{
+  "title": "Desobediencias",
+  "year": 2017,
+  "type": "album",
+  "apple": "https://music.apple.com/us/album/desobediencias/1220546463",
+  "cover": "../../assets/covers/desobediencias.jpg",
+  "amazonMusic": "https://music.amazon.com/albums/B06XX364B5",
+  "tidal": "https://listen.tidal.com/album/72148105",
+  "deezer": "https://www.deezer.com/album/15794608",
+  "pandora": "https://www.pandora.com/AL:16811638",
+  "bandcamp": "https://alexvaldivia.bandcamp.com/album/desobediencias",
+  "date": "2017-03-23",
+  "note": {
+    "en": "Twelve songs in Spanish, released on the same day as The Core of the Feud, an album in English.",
+    "es": "Doce canciones en español, publicadas el mismo día que The Core of the Feud, un álbum en inglés."
+  },
+  "related": [
+    "the-core-of-the-feud"
+  ],
+  "tracks": [
+    {
+      "title": "Miedo",
+      "length": "4:40",
+      "song": "miedo",
+      "links": {
+        "apple": "https://music.apple.com/us/album/miedo/1220546463?i=1220546831",
+        "amazonMusic": "https://music.amazon.com/albums/B06XX364B5?trackAsin=B06XWVF9DP",
+        "tidal": "https://listen.tidal.com/track/72148106",
+        "deezer": "https://www.deezer.com/track/145384344",
+        "pandora": "https://www.pandora.com/TR:74322908",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/miedo"
+      }
+    },
+    {
+      "title": "Maya a las 6",
+      "length": "2:06",
+      "song": "maya-a-las-6",
+      "links": {
+        "apple": "https://music.apple.com/us/album/maya-a-las-6/1220546463?i=1220546832",
+        "amazonMusic": "https://music.amazon.com/albums/B06XX364B5?trackAsin=B06XX1W34X",
+        "tidal": "https://listen.tidal.com/track/72148107",
+        "deezer": "https://www.deezer.com/track/145384346",
+        "pandora": "https://www.pandora.com/TR:74322909",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/maya-a-las-6"
+      }
+    },
+    {
+      "title": "Circunstancia",
+      "length": "3:44",
+      "song": "circunstancia",
+      "links": {
+        "apple": "https://music.apple.com/us/album/circunstancia/1220546463?i=1220546833",
+        "amazonMusic": "https://music.amazon.com/albums/B06XX364B5?trackAsin=B06XWJCQ8P",
+        "tidal": "https://listen.tidal.com/track/72148108",
+        "deezer": "https://www.deezer.com/track/145384348",
+        "pandora": "https://www.pandora.com/TR:74322910",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/circunstancia"
+      }
+    },
+    {
+      "title": "La desobediencia",
+      "length": "2:28",
+      "song": "la-desobediencia",
+      "links": {
+        "apple": "https://music.apple.com/us/album/la-desobediencia/1220546463?i=1220546834",
+        "amazonMusic": "https://music.amazon.com/albums/B06XX364B5?trackAsin=B06XX1LGRL",
+        "tidal": "https://listen.tidal.com/track/72148109",
+        "deezer": "https://www.deezer.com/track/145384350",
+        "pandora": "https://www.pandora.com/TR:74322911",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/la-desobediencia"
+      }
+    },
+    {
+      "title": "La duda",
+      "length": "4:43",
+      "song": "la-duda",
+      "links": {
+        "apple": "https://music.apple.com/us/album/la-duda/1220546463?i=1220546835",
+        "amazonMusic": "https://music.amazon.com/albums/B06XX364B5?trackAsin=B06XX2ZYWM",
+        "tidal": "https://listen.tidal.com/track/72148110",
+        "deezer": "https://www.deezer.com/track/145384352",
+        "pandora": "https://www.pandora.com/TR:74322912",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/la-duda"
+      }
+    },
+    {
+      "title": "Refracción",
+      "length": "3:07",
+      "song": "refraccion",
+      "links": {
+        "apple": "https://music.apple.com/us/album/refracci%C3%B3n/1220546463?i=1220546836",
+        "amazonMusic": "https://music.amazon.com/albums/B06XX364B5?trackAsin=B06XX48KJX",
+        "tidal": "https://listen.tidal.com/track/72148111",
+        "deezer": "https://www.deezer.com/track/145384354",
+        "pandora": "https://www.pandora.com/TR:74322913",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/refracci-n"
+      }
+    },
+    {
+      "title": "De viaje",
+      "length": "3:47",
+      "song": "de-viaje",
+      "links": {
+        "apple": "https://music.apple.com/us/album/de-viaje/1220546463?i=1220546837",
+        "amazonMusic": "https://music.amazon.com/albums/B06XX364B5?trackAsin=B06XX54HJQ",
+        "tidal": "https://listen.tidal.com/track/72148112",
+        "deezer": "https://www.deezer.com/track/145384356",
+        "pandora": "https://www.pandora.com/TR:74322914",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/de-viaje"
+      }
+    },
+    {
+      "title": "Tema del náufrago",
+      "length": "3:57",
+      "song": "tema-del-naufrago",
+      "links": {
+        "apple": "https://music.apple.com/us/album/tema-del-n%C3%A1ufrago/1220546463?i=1220546838",
+        "amazonMusic": "https://music.amazon.com/albums/B06XX364B5?trackAsin=B06XWP8FXW",
+        "tidal": "https://listen.tidal.com/track/72148113",
+        "deezer": "https://www.deezer.com/track/145384358",
+        "pandora": "https://www.pandora.com/TR:74322915",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/tema-del-n-ufrago"
+      }
+    },
+    {
+      "title": "Morir por llover",
+      "length": "5:05",
+      "song": "morir-por-llover",
+      "links": {
+        "apple": "https://music.apple.com/us/album/morir-por-llover/1220546463?i=1220546839",
+        "amazonMusic": "https://music.amazon.com/albums/B06XX364B5?trackAsin=B06XWJCPX3",
+        "tidal": "https://listen.tidal.com/track/72148114",
+        "deezer": "https://www.deezer.com/track/145384360",
+        "pandora": "https://www.pandora.com/TR:74322916",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/morir-por-llover"
+      }
+    },
+    {
+      "title": "En todos lados",
+      "length": "3:00",
+      "song": "en-todos-lados",
+      "links": {
+        "apple": "https://music.apple.com/us/album/en-todos-lados/1220546463?i=1220546840",
+        "amazonMusic": "https://music.amazon.com/albums/B06XX364B5?trackAsin=B06XWVR52Z",
+        "tidal": "https://listen.tidal.com/track/72148115",
+        "deezer": "https://www.deezer.com/track/145384362",
+        "pandora": "https://www.pandora.com/TR:74322917",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/en-todos-lados"
+      }
+    },
+    {
+      "title": "La máquina de insectos",
+      "length": "2:48",
+      "song": "la-maquina-de-insectos",
+      "links": {
+        "apple": "https://music.apple.com/us/album/la-m%C3%A1quina-de-insectos/1220546463?i=1220546841",
+        "amazonMusic": "https://music.amazon.com/albums/B06XX364B5?trackAsin=B06XX2DRD7",
+        "tidal": "https://listen.tidal.com/track/72148116",
+        "deezer": "https://www.deezer.com/track/145384364",
+        "pandora": "https://www.pandora.com/TR:74322918",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/la-m-quina-de-insectos"
+      }
+    },
+    {
+      "title": "¿Cuánto de amanecer?",
+      "length": "3:27",
+      "song": "cuanto-de-amanecer",
+      "links": {
+        "apple": "https://music.apple.com/us/album/cu%C3%A1nto-de-amanecer/1220546463?i=1220546842",
+        "amazonMusic": "https://music.amazon.com/albums/B06XX364B5?trackAsin=B06XX1WTCP",
+        "tidal": "https://listen.tidal.com/track/72148117",
+        "deezer": "https://www.deezer.com/track/145384366",
+        "pandora": "https://www.pandora.com/TR:74322919",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/cu-nto-de-amanecer"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Songwriting, vocals, all instruments, arrangements, production",
+        "es": "Composición, voz, todos los instrumentos, arreglos, producción"
+      }
+    }
+  ]
+}

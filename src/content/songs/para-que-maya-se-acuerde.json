@@ -1,0 +1,72 @@
+{
+  "title": "Para Que Maya Se Acuerde",
+  "language": "es",
+  "lyrics": [
+    [
+      "Recuerda, mi amor,",
+      "Te trajeron truenos y centellas",
+      "Desde la inconsciencia del Olimpo.",
+      "Ya eras musical",
+      "Cuando te formaban las murallas",
+      "Que ahora quieres siempre revelar.",
+      "No te creas ese cuento amargo",
+      "De las soledades y la cruz",
+      "Búscate sentir el as bajo la manga",
+      "La moneda que no cae",
+      "La sirena que te llama a ver la luz",
+      "Imagínate, dijeron los poetas muertos",
+      "A la puerta de la imaginación",
+      "También morirás.",
+      "No dejes que te alivie el peso",
+      "Ni te espante la felicidad",
+      "Y cuando te aprieten las amarras,",
+      "Nos aprietan a otros como tú",
+      "Igual o peor.",
+      "¿Quién dijo que era solo espinas el camino hacia esa cruz?",
+      "No pretendas que eres solamente",
+      "Esta tempestad",
+      "Que truene, que hiele",
+      "Las arterias de la noche y la ciudad.",
+      "Pasa el temporal y queda la ruina",
+      "Y en la ruina la simiente",
+      "Para regresar a verte como estás.",
+      "Lleva siempre el don",
+      "Feliz de regresar a verte",
+      "Como sabes que lo llevo yo."
+    ]
+  ],
+  "videos": [
+    {
+      "id": "0azj7yGDFkI",
+      "image": "../../assets/videos/0azj7yGDFkI.jpg",
+      "caption": {
+        "en": "Official video",
+        "es": "Video oficial"
+      }
+    },
+    {
+      "id": "sG0FfXNQJo4",
+      "image": "../../assets/videos/sG0FfXNQJo4.jpg",
+      "caption": {
+        "en": "Studio session",
+        "es": "Sesión en el estudio"
+      }
+    },
+    {
+      "id": "ZuMFWovwSLg",
+      "image": "../../assets/videos/ZuMFWovwSLg.jpg",
+      "caption": {
+        "en": "Festival Virtual Madremonte, 2023",
+        "es": "Festival Virtual Madremonte, 2023"
+      }
+    },
+    {
+      "id": "Fs-v1uArrlQ",
+      "image": "../../assets/videos/Fs-v1uArrlQ.jpg",
+      "caption": {
+        "en": "Solo and acoustic",
+        "es": "Acústico a solas"
+      }
+    }
+  ]
+}

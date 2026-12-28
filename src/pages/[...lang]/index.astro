@@ -1,0 +1,136 @@
+---
+import { getCollection, getEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Button from '../../components/Button.astro';
+import Cover from '../../components/Cover.astro';
+import CoverLink from '../../components/CoverLink.astro';
+import Photo from '../../components/Photo.astro';
+import LiveVideos from '../../components/LiveVideos.astro';
+import Shows from '../../components/Shows.astro';
+import rock from '../../assets/photos/rock.jpg';
+import duo from '../../assets/photos/duo-portrait.jpg';
+import duoLive from '../../assets/photos/duo-live.jpg';
+import solo from '../../assets/photos/solo.jpg';
+import { copy, href, langPaths, links, type Lang } from '../../lib/i18n';
+import { isSingle, time } from '../../lib/recordings';
+
+export const getStaticPaths = langPaths;
+const { lang } = Astro.props as { lang: Lang };
+const t = copy[lang];
+
+const album = (await getEntry('releases', 'measure-the-silence'))!;
+const single = (await getEntry('releases', 'la-medida'))!;
+const tether = (await getEntry('songs', 'tether'))!;
+const featuredLines = tether.data.lyrics.at(-1)!;
+/** Everything released, newest first: full records, then singles. */
+const releases = (await getCollection('releases')).sort((a, b) => time(b) - time(a));
+const records = releases.filter((r) => !isSingle(r));
+const singles = releases.filter(isSingle);
+const albumPage = href(lang, `/music/${album.id}`);
+const half = '(min-width: 720px) 46vw, 92vw';
+---
+<Base lang={lang} path="/">
+  <Photo src={rock} alt="" air="cover" shape="opening" widths={[720, 1080, 1400]} sizes="(max-aspect-ratio: 1) 100vh, 100vw" eager />
+
+  <section class="section wrap split" aria-labelledby="album-title">
+    <a href={albumPage} tabindex="-1" aria-hidden="true"><Cover release={album} lang={lang} sizes={half} /></a>
+    <div class="stack">
+      <div>
+        <h2 id="album-title" class="title-large">{album.data.title}</h2>
+        <p class="credit">{album.data.credit}</p>
+      </div>
+      <p class="lede">{album.data.note![lang]}</p>
+      <p class="actions">
+        <Button href={`${albumPage}#listen`}>{t.listenAlbum}</Button>
+        <Button href={`${albumPage}#tracklist`} quiet>{t.readLyrics}</Button>
+      </p>
+      <ol class="rows">
+        {album.data.tracks.map((track, i) => (
+          <li>
+            <a class="row numbered" href={href(lang, `/lyrics/${track.song.id}`)}>
+              <span class="side">{i + 1}</span><span class="label">{track.title}</span>
+            </a>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="section wrap split" aria-labelledby="medida">
+    <a href={href(lang, `/music/${single.id}`)} tabindex="-1" aria-hidden="true"><Cover release={single} lang={lang} sizes={half} /></a>
+    <div class="stack">
+      <h2 id="medida" class="title-large">{single.data.title}</h2>
+      <p class="lede">{t.medida}</p>
+      <p class="actions">
+        <Button href={href(lang, `/music/${single.id}#listen`)}>{t.listenSingle}</Button>
+        <Button href={href(lang, `/music/${single.id}#lyrics`)} quiet>{t.readLyrics}</Button>
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="duo" aria-labelledby="duo-title">
+    <Photo src={duo} alt={t.altDuo} air="portrait" shape="full" widths={[720, 1080, 1600, 2200]} sizes="100vw" />
+    <div class="wrap stack">
+      <h2 id="duo-title" class="title-large">Alex + Maya</h2>
+      <p class="lede">{t.duoText}</p>
+      <p class="actions">
+        <Button href={links.duoVideo}>{t.watch}</Button>
+        <Button href={href(lang, '/alex-maya')} quiet>{t.duoMore}</Button>
+      </p>
+    </div>
+  </section>
+
+  <section class="section wrap stack" id="records" aria-labelledby="records-title">
+    <h2 id="records-title">{t.records}</h2>
+    <p>{t.recordsText}</p>
+    <ul class="grid">
+      {records.map((r) => <CoverLink release={r} lang={lang}>{r.data.year}</CoverLink>)}
+    </ul>
+  </section>
+
+  <section class="section wrap stack" id="singles" aria-labelledby="singles-title">
+    <h2 id="singles-title">{t.singles}</h2>
+    <ul class="grid">
+      {singles.map((r) => (
+        <CoverLink release={r} lang={lang}>{r.data.type === 'guest' && `${r.data.credit}, `}{r.data.year}</CoverLink>
+      ))}
+    </ul>
+    <p class="actions"><Button href={href(lang, '/music')} quiet>{t.allRecords}</Button></p>
+  </section>
+
+  <section class="section wrap stack" id="lyrics" aria-label={t.lyrics}>
+    <blockquote class="quote" lang={tether.data.language}>
+      {featuredLines.map((line) => <span>{line}</span>)}
+    </blockquote>
+    <p>{t.wordsText}</p>
+    <p class="actions">
+      <Button href={href(lang, '/lyrics/tether')}>{t.readTether}</Button>
+      <Button href={href(lang, '/lyrics')} quiet>{t.browseLyrics}</Button>
+    </p>
+  </section>
+
+  <section class="section" id="live" aria-labelledby="live-title">
+    <Photo src={duoLive} alt={t.altDuoLive} air="live" shape="full" widths={[720, 1080, 1600, 2200]} sizes="100vw" />
+    <div class="wrap stack">
+      <h2 id="live-title">{t.live}</h2>
+      <Shows lang={lang} />
+      <ul class="rows">
+        <li><a class="row" href={links.releaseShow}><span><span class="label">{t.show}</span><small>{t.showPlace}</small></span></a></li>
+      </ul>
+      <p>{t.liveText}</p>
+      <p class="actions"><Button href={links.instagram} quiet>{t.follow}</Button></p>
+      <h3 class="title-small">{t.liveVideos}</h3>
+      <LiveVideos lang={lang} />
+      <p class="actions"><Button href={links.liveShows} quiet>{t.allLive}</Button></p>
+    </div>
+  </section>
+
+  <section class="section wrap split" id="about" aria-labelledby="about-title">
+    <Photo src={solo} alt={t.altSolo} air="solo" shape="tall" widths={[480, 720, 1080, 1448]} sizes={half} />
+    <div class="stack">
+      <h2 id="about-title">{t.aboutTitle}</h2>
+      <p>{t.aboutText}</p>
+      <p>{t.booking}<br /><a class="text-link" href={`mailto:${links.email}`}>{links.email}</a></p>
+    </div>
+  </section>
+</Base>

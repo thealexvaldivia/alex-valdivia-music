@@ -1,0 +1,187 @@
+{
+  "title": "Ismael",
+  "year": 2015,
+  "type": "album",
+  "apple": "https://music.apple.com/us/album/ismael/990352348",
+  "cover": "../../assets/covers/ismael.jpg",
+  "amazonMusic": "https://music.amazon.com/albums/B00X0UG2V8",
+  "tidal": "https://listen.tidal.com/album/47625570",
+  "pandora": "https://www.pandora.com/AL:14900016",
+  "spotify": "https://open.spotify.com/album/08T0yipHKYFNC8feHEpDdj",
+  "date": "2015-04-24",
+  "note": {
+    "en": "Thirteen songs in Spanish, released on the same day as Alejandro.",
+    "es": "Trece canciones en español, publicadas el mismo día que Alejandro."
+  },
+  "related": [
+    "alejandro",
+    "rescate"
+  ],
+  "tracks": [
+    {
+      "title": "Canción de la Madrugada",
+      "length": "4:38",
+      "song": "cancion-de-la-madrugada",
+      "links": {
+        "spotify": "https://open.spotify.com/track/70cyyLEnVAtvzi7iY1VG3e",
+        "apple": "https://music.apple.com/us/album/canci%C3%B3n-de-la-madrugada/990352348?i=990352415",
+        "amazonMusic": "https://music.amazon.com/albums/B00X0UG2V8?trackAsin=B00X0UG4VQ",
+        "tidal": "https://listen.tidal.com/track/47625571",
+        "pandora": "https://www.pandora.com/TR:65924963"
+      }
+    },
+    {
+      "title": "Ese Sol Tan Loco",
+      "length": "3:30",
+      "song": "ese-sol-tan-loco",
+      "links": {
+        "spotify": "https://open.spotify.com/track/7sZ8A7UOCdeFJxOWrDTvN7",
+        "apple": "https://music.apple.com/us/album/ese-sol-tan-loco/990352348?i=990352416",
+        "amazonMusic": "https://music.amazon.com/albums/B00X0UG2V8?trackAsin=B00X0UG6V4",
+        "tidal": "https://listen.tidal.com/track/47625572",
+        "pandora": "https://www.pandora.com/TR:65924964"
+      }
+    },
+    {
+      "title": "Esta Mañana",
+      "length": "3:44",
+      "song": "esta-manana",
+      "links": {
+        "spotify": "https://open.spotify.com/track/5Mh4B7BRB7OWwqB0mdjuJp",
+        "apple": "https://music.apple.com/us/album/esta-ma%C3%B1ana/990352348?i=990352417",
+        "amazonMusic": "https://music.amazon.com/albums/B00X0UG2V8?trackAsin=B00X0UG92A",
+        "tidal": "https://listen.tidal.com/track/47625573",
+        "pandora": "https://www.pandora.com/TR:65924965"
+      }
+    },
+    {
+      "title": "A Quemarropa",
+      "length": "2:18",
+      "song": "a-quemarropa",
+      "links": {
+        "spotify": "https://open.spotify.com/track/06vMHcOh2DtacI85Ah6JTd",
+        "apple": "https://music.apple.com/us/album/a-quemarropa/990352348?i=990352418",
+        "amazonMusic": "https://music.amazon.com/albums/B00X0UG2V8?trackAsin=B00X0UGAWY",
+        "tidal": "https://listen.tidal.com/track/47625574",
+        "pandora": "https://www.pandora.com/TR:65924966"
+      }
+    },
+    {
+      "title": "Azules Guitarras",
+      "length": "4:13",
+      "song": "azules-guitarras",
+      "links": {
+        "spotify": "https://open.spotify.com/track/55zywkVppQLqxMFYCX5kc6",
+        "apple": "https://music.apple.com/us/album/azules-guitarras/990352348?i=990352419",
+        "amazonMusic": "https://music.amazon.com/albums/B00X0UG2V8?trackAsin=B00X0UGDA8",
+        "tidal": "https://listen.tidal.com/track/47625575",
+        "pandora": "https://www.pandora.com/TR:65924967"
+      }
+    },
+    {
+      "title": "Entre Tal y Tal",
+      "length": "2:36",
+      "song": "entre-tal-y-tal",
+      "links": {
+        "spotify": "https://open.spotify.com/track/1ON3n6BkQbEMRWuVqH6w8W",
+        "apple": "https://music.apple.com/us/album/entre-tal-y-tal/990352348?i=990352420",
+        "amazonMusic": "https://music.amazon.com/albums/B00X0UG2V8?trackAsin=B00X0UGFK6",
+        "tidal": "https://listen.tidal.com/track/47625576",
+        "pandora": "https://www.pandora.com/TR:65924968"
+      }
+    },
+    {
+      "title": "Las Faltas",
+      "length": "5:23",
+      "song": "las-faltas",
+      "links": {
+        "spotify": "https://open.spotify.com/track/3AmjTBaTnmpnKnTrPx1VOp",
+        "apple": "https://music.apple.com/us/album/las-faltas/990352348?i=990352421",
+        "amazonMusic": "https://music.amazon.com/albums/B00X0UG2V8?trackAsin=B00X0UGHXQ",
+        "tidal": "https://listen.tidal.com/track/47625577",
+        "pandora": "https://www.pandora.com/TR:65924969"
+      }
+    },
+    {
+      "title": "Ok",
+      "length": "3:31",
+      "song": "ok",
+      "links": {
+        "spotify": "https://open.spotify.com/track/0vEKJikC6NFphZsRFN4JV6",
+        "apple": "https://music.apple.com/us/album/ok/990352348?i=990352422",
+        "amazonMusic": "https://music.amazon.com/albums/B00X0UG2V8?trackAsin=B00X0UGKLU",
+        "tidal": "https://listen.tidal.com/track/47625578",
+        "pandora": "https://www.pandora.com/TR:65924970"
+      }
+    },
+    {
+      "title": "Pedacitos Nuestros",
+      "length": "2:01",
+      "song": "pedacitos-nuestros",
+      "links": {
+        "spotify": "https://open.spotify.com/track/1rdplVS9Qiad6mMfqlCH4Q",
+        "apple": "https://music.apple.com/us/album/pedacitos-nuestros/990352348?i=990352423",
+        "amazonMusic": "https://music.amazon.com/albums/B00X0UG2V8?trackAsin=B00X0UGMPE",
+        "tidal": "https://listen.tidal.com/track/47625579",
+        "pandora": "https://www.pandora.com/TR:65924971"
+      }
+    },
+    {
+      "title": "Pedazo de Sal",
+      "length": "4:32",
+      "song": "pedazo-de-sal",
+      "links": {
+        "spotify": "https://open.spotify.com/track/4XUWK7u4Z8pRYISk6eppzp",
+        "apple": "https://music.apple.com/us/album/pedazo-de-sal/990352348?i=990352424",
+        "amazonMusic": "https://music.amazon.com/albums/B00X0UG2V8?trackAsin=B00X0UGONO",
+        "tidal": "https://listen.tidal.com/track/47625580",
+        "pandora": "https://www.pandora.com/TR:65924972"
+      }
+    },
+    {
+      "title": "Rocío",
+      "length": "6:09",
+      "song": "rocio",
+      "links": {
+        "spotify": "https://open.spotify.com/track/6TwOAg8W7VWbZy0FgYyGIQ",
+        "apple": "https://music.apple.com/us/album/rocio/990352348?i=990352425",
+        "amazonMusic": "https://music.amazon.com/albums/B00X0UG2V8?trackAsin=B00X0UGSSA",
+        "tidal": "https://listen.tidal.com/track/47625581",
+        "pandora": "https://www.pandora.com/TR:65924973"
+      }
+    },
+    {
+      "title": "Susana",
+      "length": "2:19",
+      "song": "susana",
+      "links": {
+        "spotify": "https://open.spotify.com/track/03fKvESmajlszuYh1jOs7Z",
+        "apple": "https://music.apple.com/us/album/susana/990352348?i=990352426",
+        "amazonMusic": "https://music.amazon.com/albums/B00X0UG2V8?trackAsin=B00X0UGUME",
+        "tidal": "https://listen.tidal.com/track/47625582",
+        "pandora": "https://www.pandora.com/TR:65924974"
+      }
+    },
+    {
+      "title": "Traspiés",
+      "length": "4:31",
+      "song": "traspies",
+      "links": {
+        "spotify": "https://open.spotify.com/track/4Us2qmdxa7b7VOELr6X8Hm",
+        "apple": "https://music.apple.com/us/album/traspies/990352348?i=990352427",
+        "amazonMusic": "https://music.amazon.com/albums/B00X0UG2V8?trackAsin=B00X0UGWHC",
+        "tidal": "https://listen.tidal.com/track/47625583",
+        "pandora": "https://www.pandora.com/TR:65924975"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Songwriting, vocals, all instruments, arrangements, production",
+        "es": "Composición, voz, todos los instrumentos, arreglos, producción"
+      }
+    }
+  ]
+}

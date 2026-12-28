@@ -1,0 +1,70 @@
+{
+  "title": "No Me Atrevo",
+  "language": "es",
+  "lyrics": [
+    [
+      "Para escribir la canción que le debo",
+      "No me hace falta un espacio mejor,",
+      "Una presencia mística en los dedos",
+      "Ni un torrencial de musas en la voz.",
+      "No me hace falta un encuentro con nada",
+      "Que alumbre a mi calle,",
+      "Ni lunas cerradas o abiertas,",
+      "Saber las respuestas que busca asustada",
+      "De noche en la sala"
+    ],
+    [
+      "La canción acecha",
+      "Aunque no la entienda,",
+      "Aunque no se sienta",
+      "Por ninguna brecha;",
+      "La canción se sabe",
+      "Libre de esos aires,",
+      "Es por eso que anda",
+      "También sin alardes."
+    ],
+    [
+      "Vaya a saber usted la penitencia",
+      "Que cumpliría un canto sin valor,",
+      "Si se asomase una tarde a su puerta",
+      "Lleno de escudos y sin corazón;",
+      "No llegaría el cobarde a tocarla",
+      "Ni el cuerpo a estudiarla",
+      "Y se postraría en su puerta",
+      "Besando su sombra, hasta que una limosna",
+      "Le borre las vueltas."
+    ],
+    [
+      "La canción acecha",
+      "Aunque no la entienda,",
+      "Aunque no se sienta",
+      "Por ninguna brecha;",
+      "La canción se sabe",
+      "Libre de esos aires,",
+      "Es por eso que anda",
+      "También sin alardes."
+    ],
+    [
+      "No le escribí la canción que le debo,",
+      "No me atrevo, no."
+    ]
+  ],
+  "videos": [
+    {
+      "id": "A5ij2yjuX0g",
+      "image": "../../assets/videos/A5ij2yjuX0g.jpg",
+      "caption": {
+        "en": "Songs of Social Distancing",
+        "es": "Songs of Social Distancing"
+      }
+    },
+    {
+      "id": "hUpbUi_b9NA",
+      "image": "../../assets/videos/hUpbUi_b9NA.jpg",
+      "caption": {
+        "en": "Solo and acoustic",
+        "es": "Acústico a solas"
+      }
+    }
+  ]
+}

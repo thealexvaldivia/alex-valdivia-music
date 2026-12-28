@@ -1,0 +1,188 @@
+{
+  "title": "Sandalias del Olimpo",
+  "year": 2018,
+  "type": "album",
+  "apple": "https://music.apple.com/us/album/sandalias-del-olimpo/1356331008",
+  "cover": "../../assets/covers/sandalias-del-olimpo.jpg",
+  "amazonMusic": "https://music.amazon.com/albums/B07B92T3XG",
+  "tidal": "https://listen.tidal.com/album/85557808",
+  "pandora": "https://www.pandora.com/AL:15600965",
+  "bandcamp": "https://alexvaldivia.bandcamp.com/album/sandalias-del-olimpo",
+  "spotify": "https://open.spotify.com/album/5VunntwfDjmKX8YDTRliVs",
+  "date": "2018-02-19",
+  "note": {
+    "en": "Nine songs for nine cities, from Sancti Spíritus to San Francisco.",
+    "es": "Nueve canciones para nueve ciudades, de Sancti Spíritus a San Francisco."
+  },
+  "tracks": [
+    {
+      "title": "Sancti Spiritus",
+      "length": "6:36",
+      "song": "sancti-spiritus",
+      "links": {
+        "spotify": "https://open.spotify.com/track/2o3uP8icj6CPcn6tTsoo0V",
+        "apple": "https://music.apple.com/us/album/sancti-spiritus/1356331008?i=1356331010",
+        "amazonMusic": "https://music.amazon.com/albums/B07B92T3XG?trackAsin=B07B945YLF",
+        "tidal": "https://listen.tidal.com/track/85557809",
+        "pandora": "https://www.pandora.com/TR:69114054",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/sancti-spiritus"
+      }
+    },
+    {
+      "title": "San José",
+      "feat": "Francisco Murillo",
+      "length": "4:51",
+      "song": "san-jose",
+      "links": {
+        "spotify": "https://open.spotify.com/track/7lhQmXvQ08dpkWEeGT9dfx",
+        "apple": "https://music.apple.com/us/album/san-jos%C3%A9-feat-francisco-murillo/1356331008?i=1356331011",
+        "amazonMusic": "https://music.amazon.com/albums/B07B92T3XG?trackAsin=B07B92YZR7",
+        "tidal": "https://listen.tidal.com/track/85557810",
+        "pandora": "https://www.pandora.com/TR:69114055",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/san-jos-con-francisco-murillo"
+      }
+    },
+    {
+      "title": "Tampa",
+      "feat": "Gabriel Valdivia",
+      "length": "5:28",
+      "song": "tampa",
+      "links": {
+        "spotify": "https://open.spotify.com/track/2RskoJvoiQrDPsq4ZbCvyE",
+        "apple": "https://music.apple.com/us/album/tampa-feat-gabriel-valdivia/1356331008?i=1356331012",
+        "amazonMusic": "https://music.amazon.com/albums/B07B92T3XG?trackAsin=B07B91851D",
+        "tidal": "https://listen.tidal.com/track/85557811",
+        "pandora": "https://www.pandora.com/TR:69114056",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/tampa-con-gabriel-valdivia"
+      }
+    },
+    {
+      "title": "Miami",
+      "length": "5:07",
+      "song": "miami",
+      "links": {
+        "spotify": "https://open.spotify.com/track/3bNv5jbFsKElfQzjn1aUPX",
+        "apple": "https://music.apple.com/us/album/miami/1356331008?i=1356331013",
+        "amazonMusic": "https://music.amazon.com/albums/B07B92T3XG?trackAsin=B07B94XPKV",
+        "tidal": "https://listen.tidal.com/track/85557812",
+        "pandora": "https://www.pandora.com/TR:69114057",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/miami"
+      }
+    },
+    {
+      "title": "Atlanta",
+      "feat": "Manuel Sosa & Joel Brene",
+      "length": "5:56",
+      "song": "atlanta",
+      "links": {
+        "spotify": "https://open.spotify.com/track/1d2pwrBAxdqxdtBHzdDL3P",
+        "apple": "https://music.apple.com/us/album/atlanta-feat-manuel-sosa-joel-brene/1356331008?i=1356331014",
+        "amazonMusic": "https://music.amazon.com/albums/B07B92T3XG?trackAsin=B07B926MSW",
+        "tidal": "https://listen.tidal.com/track/85557813",
+        "pandora": "https://www.pandora.com/TR:69114058",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/atlanta-con-manuel-sosa-y-joel-brene"
+      }
+    },
+    {
+      "title": "Jakarta",
+      "length": "3:14",
+      "song": "jakarta",
+      "links": {
+        "spotify": "https://open.spotify.com/track/2ClbnpgN1MC0i9EmpoHz0V",
+        "apple": "https://music.apple.com/us/album/jakarta/1356331008?i=1356331020",
+        "amazonMusic": "https://music.amazon.com/albums/B07B92T3XG?trackAsin=B07B91P2VH",
+        "tidal": "https://listen.tidal.com/track/85557814",
+        "pandora": "https://www.pandora.com/TR:69114059",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/jakarta"
+      }
+    },
+    {
+      "title": "Madrid",
+      "length": "3:59",
+      "song": "madrid",
+      "links": {
+        "spotify": "https://open.spotify.com/track/5irbx3BKEC91JmsuIpcFNp",
+        "apple": "https://music.apple.com/us/album/madrid/1356331008?i=1356331021",
+        "amazonMusic": "https://music.amazon.com/albums/B07B92T3XG?trackAsin=B07B918B2C",
+        "tidal": "https://listen.tidal.com/track/85557815",
+        "pandora": "https://www.pandora.com/TR:69114060",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/madrid"
+      }
+    },
+    {
+      "title": "Sydney",
+      "length": "4:39",
+      "song": "sydney",
+      "links": {
+        "spotify": "https://open.spotify.com/track/5QnUQnHuHnHJwBcOZLhqRN",
+        "apple": "https://music.apple.com/us/album/sydney/1356331008?i=1356331022",
+        "amazonMusic": "https://music.amazon.com/albums/B07B92T3XG?trackAsin=B07B93BZ56",
+        "tidal": "https://listen.tidal.com/track/85557816",
+        "pandora": "https://www.pandora.com/TR:69114061",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/sydney"
+      }
+    },
+    {
+      "title": "San Francisco",
+      "length": "4:27",
+      "song": "san-francisco",
+      "links": {
+        "spotify": "https://open.spotify.com/track/7iZZW0844it5hRZ60Jklly",
+        "apple": "https://music.apple.com/us/album/san-francisco/1356331008?i=1356331023",
+        "amazonMusic": "https://music.amazon.com/albums/B07B92T3XG?trackAsin=B07B92LD8F",
+        "tidal": "https://listen.tidal.com/track/85557817",
+        "pandora": "https://www.pandora.com/TR:69114062",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/san-francisco"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Songwriting, vocals, guitars, arrangements, production",
+        "es": "Composición, voz, guitarras, arreglos, producción"
+      }
+    },
+    {
+      "name": "Francisco Murillo",
+      "role": {
+        "en": "Vocals",
+        "es": "Voz"
+      },
+      "songs": [
+        "san-jose"
+      ]
+    },
+    {
+      "name": "Gabriel Valdivia",
+      "role": {
+        "en": "Guest",
+        "es": "Colaboración"
+      },
+      "songs": [
+        "tampa"
+      ]
+    },
+    {
+      "name": "Manuel Sosa",
+      "role": {
+        "en": "Guest",
+        "es": "Colaboración"
+      },
+      "songs": [
+        "atlanta"
+      ]
+    },
+    {
+      "name": "Joel Brene",
+      "role": {
+        "en": "Guest",
+        "es": "Colaboración"
+      },
+      "songs": [
+        "atlanta"
+      ]
+    }
+  ]
+}

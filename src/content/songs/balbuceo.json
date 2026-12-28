@@ -1,0 +1,76 @@
+{
+  "title": "Balbuceo",
+  "language": "es",
+  "lyrics": [
+    [
+      "Cuarenta rimas descompuestas,",
+      "La imaginación abierta",
+      "Y un disco rayado en la misma oración.",
+      "Una botella con mareo,",
+      "Un disimulo, un merodeo",
+      "Pensando en escribirle a tu satisfacción.",
+      "Un libro viejo con poesías",
+      "Con esquinitas conmovidas",
+      "Y un dibujito que esgrimías",
+      "¡Qué osadía!"
+    ],
+    [
+      "Diez mil excusas que rodeo",
+      "Para inventarte los deseos",
+      "Y nada sirve, nada vale en esta situación",
+      "En la que no nos encontramos",
+      "Pero al final nos adentramos",
+      "Buscando un desenlace a la conversación.",
+      "Y no sabemos si le hablamos",
+      "A los demás o si apilamos",
+      "Un soliloquio que abusamos",
+      "Y exportamos"
+    ],
+    [
+      "Ganas de cantar, nada que contar,",
+      "La piedrecita en el zapato no se quiere despertar.",
+      "No tengo nadie a quien culpar, nada que adulzar,",
+      "La cara triste del teatro no ha querido regresar",
+      "A repartir canciones buenas de las que toreo",
+      "Cuando escapamos de las siestas y de los recreos.",
+      "Yo también puedo hablarte rápido pero apaleo",
+      "La algarabía del estribillo con el mercadeo.",
+      "Y veo lo que ves tú, pero parece un poquito más feo.",
+      "Y creo que estar aquí nos va endulzando con el balbuceo."
+    ],
+    [
+      "Hecho de flores y ballestas,",
+      "Entre las velas y las fiestas,",
+      "Yo quise componer un blues montando en un cañón;",
+      "Pero salió de la floresta",
+      "Esta vasija aguafiestas",
+      "Llena de imágenes queriendo hacer canción.",
+      "Y habrá que ver si la salvamos",
+      "O la responsabilizamos",
+      "Por los fandangos que extraviamos",
+      "Los veranos"
+    ],
+    [
+      "Ganas de cantar, nada que contar,",
+      "Hoy el fantasma de la ópera salió a buscar el mar.",
+      "No tiene a nadie que culpar, nada que endulzar;",
+      "Las bambalinas de oficina no nos dejan de brillar.",
+      "Y los sonidos en la radio son un pisoteo,",
+      "La cara oculta del teatro hace un alardeo",
+      "De virtuosismo que termina con un balanceo",
+      "De cara o cruz mientras creemos en nuestro apogeo",
+      "Y leo nuestro destino en la baraja sorda del solfeo",
+      "Y creo que estar aquí nos va ganando con el balbuceo"
+    ]
+  ],
+  "videos": [
+    {
+      "id": "rGlVne79wkU",
+      "image": "../../assets/videos/rGlVne79wkU.jpg",
+      "caption": {
+        "en": "Solo and acoustic",
+        "es": "Acústico a solas"
+      }
+    }
+  ]
+}

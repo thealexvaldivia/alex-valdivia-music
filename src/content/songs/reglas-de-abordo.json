@@ -1,0 +1,52 @@
+{
+  "title": "Reglas De Abordo",
+  "language": "es",
+  "lyrics": [
+    [
+      "Adelante, señor",
+      "Venga a ver el espejo de un dios,",
+      "Que en realidad es mil cosas más",
+      "Si parece mentira no vuelva a mirar"
+    ],
+    [
+      "Desate su ambición",
+      "Este circo no tiene opinión.",
+      "Tiene un imán con que al final",
+      "Al tesoro escondido le dé por llorar"
+    ],
+    [
+      "No se asuste si escucha el motor",
+      "Del andamio que aguanta el palco",
+      "Viene a bien mantener la ilusión",
+      "Y la contradicción"
+    ],
+    [
+      "El precio de admisión",
+      "Es saberse perdido y buscar",
+      "Ley cardinal: nunca encontrar",
+      "No termina el camino espectacular"
+    ],
+    [
+      "A cambio le ofrecemos dolor",
+      "En dosis casi imperceptibles",
+      "Las cadenas del niño interior",
+      "Y hombre que habitó"
+    ],
+    [
+      "Venga a ver el espejo, señor",
+      "Con la cara que más le guste",
+      "Quédese a acicalar el tumor",
+      "De la contradicción"
+    ]
+  ],
+  "videos": [
+    {
+      "id": "BIstlWLzSeg",
+      "image": "../../assets/videos/BIstlWLzSeg.jpg",
+      "caption": {
+        "en": "Studio session",
+        "es": "Sesión en el estudio"
+      }
+    }
+  ]
+}

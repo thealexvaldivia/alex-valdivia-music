@@ -1,0 +1,39 @@
+{
+  "title": "La Medida",
+  "year": 2026,
+  "type": "single",
+  "apple": "https://music.apple.com/us/album/la-medida-single/6814605695",
+  "cover": "../../assets/covers/la-medida.jpg",
+  "date": "2026-09-20",
+  "spotify": "https://open.spotify.com/album/3XFCozW8CfJN3CgRRNSgRo",
+  "amazonMusic": "https://music.amazon.com/albums/B0HKLTPNY7",
+  "tidal": "https://listen.tidal.com/track/563203508",
+  "deezer": "https://www.deezer.com/album/1101888112",
+  "note": {
+    "en": "The stars don’t care. I do. A song in Spanish about wanting more from life, and wanting a hand in making it.",
+    "es": "A los astros no les importa. A mí sí. Una canción sobre querer más de la vida y saberme su autor."
+  },
+  "tracks": [
+    {
+      "title": "La Medida",
+      "length": "3:31",
+      "song": "la-medida",
+      "links": {
+        "spotify": "https://open.spotify.com/track/7p4pJrHODuohMlUUyiNrbk",
+        "apple": "https://music.apple.com/us/album/la-medida/6814605695?i=6814605696",
+        "amazonMusic": "https://music.amazon.com/albums/B0HKLTPNY7?trackAsin=B0HKLLQL8W",
+        "tidal": "https://listen.tidal.com/track/563203508",
+        "deezer": "https://www.deezer.com/track/4299404742"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Songwriting, vocals, all instruments, arrangements, production",
+        "es": "Composición, voz, todos los instrumentos, arreglos, producción"
+      }
+    }
+  ]
+}

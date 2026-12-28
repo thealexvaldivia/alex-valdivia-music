@@ -1,0 +1,35 @@
+---
+/** Who did what: on a whole release, or on one of its songs. */
+import type { CollectionEntry } from 'astro:content';
+import { copy, type Lang } from '../lib/i18n';
+
+type Release = CollectionEntry<'releases'>;
+interface Props {
+  release: Release;
+  lang: Lang;
+  /** Show only the people on this song. */
+  track?: Release['data']['tracks'][number];
+}
+const { release, lang, track } = Astro.props;
+const { credits, tracks, coverCredit } = release.data;
+const list = track
+  ? (track.credits ?? credits.filter(({ songs }) => !songs || songs.some(({ id }) => id === track.song.id)))
+  : credits;
+
+/** On a release, a guest's role ends with the songs they are on: Vocals on “Cosquillas”. */
+const role = ({ role, songs }: (typeof credits)[number]) => {
+  if (track || !songs) return role?.[lang];
+  const names = songs.map(({ id }) => tracks.find((t) => t.song.id === id)!.title);
+  const quoted = names.map((name) => (lang === 'es' ? `«${name}»` : `“${name}”`));
+  const joined = new Intl.ListFormat(lang === 'es' ? 'es' : 'en-GB').format(quoted);
+  return `${role?.[lang]} ${copy[lang].on} ${joined}`;
+};
+---
+{list.length > 0 && (
+  <dl class="rows">
+    {list.map((c) => (
+      <div class="row"><div><dt>{c.name}</dt>{c.role && <dd><small>{role(c)}</small></dd>}</div></div>
+    ))}
+    {!track && coverCredit && <div class="row"><div><dt>{coverCredit}</dt><dd><small>{copy[lang].coverDesign}</small></dd></div></div>}
+  </dl>
+)}

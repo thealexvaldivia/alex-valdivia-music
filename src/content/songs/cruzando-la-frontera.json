@@ -1,0 +1,80 @@
+{
+  "title": "Cruzando La Frontera",
+  "language": "es",
+  "lyrics": [
+    [
+      "Cruzando la frontera del amor flaco",
+      "Llegó la primavera luciendo un saco",
+      "Por esta carretera vendrá el verano",
+      "Pero la primavera viene silbando"
+    ],
+    [
+      "Llevo días repasando un paso de tropel",
+      "El sendero reposado y yo sin entender",
+      "Qué nos lleva y qué nos da la sombra del papel",
+      "Y quizá del otro lado resucitaré"
+    ],
+    [
+      "Hay que ser por este rumbo un tipo de animal",
+      "Que se encuentra solamente a sí mirando al mar",
+      "Y acaricia el horizonte sin desanimar",
+      "Escapando de una nada casi torrencial"
+    ],
+    [
+      "Y me busco envanecido para no eludir",
+      "Al destino que ha parido huellas para mí",
+      "Vamos secos de conquistas y de relucir",
+      "A bañarnos en la arena que hay que repartir"
+    ],
+    [
+      "Cruzando la frontera del amor flaco",
+      "Llegó la primavera luciendo un saco",
+      "Por esta carretera vendrá el verano",
+      "Pero la primavera viene silbando."
+    ],
+    [
+      "Hay un puente que divide al santo del grial",
+      "Hay un cuerpo que se exhibe frente a su corral",
+      "Llevo marcas en la espalda y luto en el ojal",
+      "Llevo las naves quemadas, cabos sin atar"
+    ],
+    [
+      "Por la estela que atropella el ruido del camión",
+      "Ha pasado día a día un eco de escorpión",
+      "Que se va difuminando con la confusión",
+      "De acudir a los caprichos de la situación"
+    ],
+    [
+      "La frontera se defiende con un bisturí",
+      "Que biseca los naufragios que sobreviví",
+      "Para no multiplicar el pan que dividí",
+      "Cuando fui de todos lados y no fui de aquí"
+    ]
+  ],
+  "videos": [
+    {
+      "id": "A8ct6-8xkSw",
+      "image": "../../assets/videos/A8ct6-8xkSw.jpg",
+      "caption": {
+        "en": "Songs of Social Distancing",
+        "es": "Songs of Social Distancing"
+      }
+    },
+    {
+      "id": "v14Xjax2-GQ",
+      "image": "../../assets/videos/v14Xjax2-GQ.jpg",
+      "caption": {
+        "en": "Live at Little Green",
+        "es": "En vivo en Little Green"
+      }
+    },
+    {
+      "id": "IYwPrG2Coeg",
+      "image": "../../assets/videos/IYwPrG2Coeg.jpg",
+      "caption": {
+        "en": "Festival Virtual Madremonte, 2023",
+        "es": "Festival Virtual Madremonte, 2023"
+      }
+    }
+  ]
+}

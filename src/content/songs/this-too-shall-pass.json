@@ -1,0 +1,38 @@
+{
+  "title": "This Too Shall Pass",
+  "language": "en",
+  "lyrics": [
+    [
+      "This is one of those things that happen every once in a while:",
+      "Everything goes to hell.",
+      "And from hell we start counting the days to the end of the world."
+    ],
+    [
+      "But hear me well:",
+      "This too shall pass",
+      "I’ll say it again:",
+      "This too shall pass"
+    ],
+    [
+      "This is one of those things that happens when you fly near the sun:",
+      "Everything goes so wrong.",
+      "And we’re singing the song as we fall to the end of the world."
+    ],
+    [
+      "But hear me well:",
+      "This too shall pass",
+      "Like you and I:",
+      "This too shall pass"
+    ]
+  ],
+  "videos": [
+    {
+      "id": "RkueUQRALAw",
+      "image": "../../assets/videos/RkueUQRALAw.jpg",
+      "caption": {
+        "en": "Songs of Social Distancing",
+        "es": "Songs of Social Distancing"
+      }
+    }
+  ]
+}

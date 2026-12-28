@@ -1,0 +1,76 @@
+{
+  "title": "Gatos Del Yayabo",
+  "language": "es",
+  "lyrics": [
+    [
+      "Te quedaba muy mal esa boina roja de París",
+      "Pero aún conservabas un vientecillo de Madrid",
+      "Y el invierno afloraba con gotas de sal",
+      "Notre Dame no tenía otra cosa digna de adorar.",
+      "Esos días rompían cualquier intención de explorar."
+    ],
+    [
+      "Fingías que conocías",
+      "Las calles que se torcían",
+      "Y en el asiento de un taxi",
+      "Pediste los versos que nunca te haría.",
+      "Esos días servían de guía para los demás."
+    ],
+    [
+      "Y subir y seguir caminando por bien",
+      "De encontrarnos un único paso lejano y descalzo,",
+      "Un tiempo barato, un último abrazo para despegar",
+      "Al zig-zag de New York en la torre mayor de un pueblucho",
+      "Con ínfimos gatos lamiendo zapatos del río Yayabo;",
+      "No es para esos tantos que he hecho esta canción."
+    ],
+    [
+      "Una noche abrirás las coronas de aquella ciudad",
+      "Y te van a saltar los aromas de alguna humedad",
+      "Con la música que profesamos amar",
+      "Y las trágicas frentes que no nos quisieron hablar.",
+      "Hay bufandas menos respingonas que aquella Madame."
+    ],
+    [
+      "Hay canciones que valdrían",
+      "Lo que una triste armonía",
+      "Pueda alcanzar con arpegios",
+      "Moliendo recuerdos que no conocía.",
+      "Esos días tenían un canto que no he de cantar."
+    ]
+  ],
+  "videos": [
+    {
+      "id": "kZxdRie-lsU",
+      "image": "../../assets/videos/kZxdRie-lsU.jpg",
+      "caption": {
+        "en": "Studio session",
+        "es": "Sesión en el estudio"
+      }
+    },
+    {
+      "id": "6xChBqVs0cg",
+      "image": "../../assets/videos/6xChBqVs0cg.jpg",
+      "caption": {
+        "en": "Live at Little Green",
+        "es": "En vivo en Little Green"
+      }
+    },
+    {
+      "id": "FJb4JwxCLAA",
+      "image": "../../assets/videos/FJb4JwxCLAA.jpg",
+      "caption": {
+        "en": "Songs of Social Distancing",
+        "es": "Songs of Social Distancing"
+      }
+    },
+    {
+      "id": "gqvKHtuI6c0",
+      "image": "../../assets/videos/gqvKHtuI6c0.jpg",
+      "caption": {
+        "en": "Solo and acoustic",
+        "es": "Acústico a solas"
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Cubano",
+  "year": 2023,
+  "type": "single",
+  "apple": "https://music.apple.com/us/album/cubano-single/1717076282",
+  "credit": "Alex Valdivia",
+  "cover": "../../assets/covers/cubano.jpg",
+  "spotify": "https://open.spotify.com/album/1I0trsRsZMKx090IZXRNmZ",
+  "amazonMusic": "https://music.amazon.com/albums/B0CNJHRTJK",
+  "tidal": "https://listen.tidal.com/track/329295259",
+  "deezer": "https://www.deezer.com/album/513995622",
+  "pandora": "https://www.pandora.com/TR:109754444",
+  "date": "2023-11-17",
+  "note": {
+    "en": "A song in Spanish about belonging neither here nor there.",
+    "es": "Una canción sobre no ser de aquí ni de allá."
+  },
+  "tracks": [
+    {
+      "title": "Cubano",
+      "length": "3:39",
+      "song": "cubano",
+      "links": {
+        "spotify": "https://open.spotify.com/track/2G7vz6S8bj7OzyYGtBdkuN",
+        "apple": "https://music.apple.com/us/album/cubano/1717076282?i=1717076284",
+        "amazonMusic": "https://music.amazon.com/albums/B0CNJHRTJK?trackAsin=B0CNJGL2TJ",
+        "tidal": "https://listen.tidal.com/track/329295259",
+        "deezer": "https://www.deezer.com/track/2548024292",
+        "pandora": "https://www.pandora.com/TR:109754444"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Songwriting, vocals, all instruments, arrangements, production",
+        "es": "Composición, voz, todos los instrumentos, arreglos, producción"
+      }
+    }
+  ]
+}

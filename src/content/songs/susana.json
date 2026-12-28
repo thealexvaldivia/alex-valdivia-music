@@ -1,0 +1,15 @@
+{
+  "title": "Susana",
+  "language": "es",
+  "lyrics": [],
+  "videos": [
+    {
+      "id": "VLYPFWEhfZ0",
+      "image": "../../assets/videos/VLYPFWEhfZ0.jpg",
+      "caption": {
+        "en": "Solo and acoustic",
+        "es": "Acústico a solas"
+      }
+    }
+  ]
+}

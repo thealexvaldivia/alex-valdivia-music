@@ -1,0 +1,154 @@
+{
+  "title": "Tallereo",
+  "year": 2017,
+  "type": "album",
+  "apple": "https://music.apple.com/us/album/tallereo/1227268827",
+  "cover": "../../assets/covers/tallereo.jpg",
+  "spotify": "https://open.spotify.com/album/5ZLq9AW5xQzQTRIzN1KWJY",
+  "amazonMusic": "https://music.amazon.com/albums/B06ZYQ4L68",
+  "tidal": "https://listen.tidal.com/album/72905327",
+  "deezer": "https://www.deezer.com/album/40029931",
+  "pandora": "https://www.pandora.com/AL:16818291",
+  "bandcamp": "https://alexvaldivia.bandcamp.com/album/tallereo",
+  "date": "2017-04-13",
+  "note": {
+    "en": "A workshop of nine songs about making art: inspiration, writer’s block, critics, and the audience.",
+    "es": "Un taller de nueve canciones sobre crear: la inspiración, el bloqueo, la crítica y el público."
+  },
+  "tracks": [
+    {
+      "title": "Balbuceo",
+      "length": "4:24",
+      "song": "balbuceo",
+      "links": {
+        "spotify": "https://open.spotify.com/track/3CUNWhmQGCEEoAyWCrUHFl",
+        "apple": "https://music.apple.com/us/album/balbuceo/1227268827?i=1227268829",
+        "amazonMusic": "https://music.amazon.com/albums/B06ZYQ4L68?trackAsin=B071CJ4NGG",
+        "tidal": "https://listen.tidal.com/track/72905328",
+        "deezer": "https://www.deezer.com/track/350791391",
+        "pandora": "https://www.pandora.com/TR:74348915",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/balbuceo"
+      }
+    },
+    {
+      "title": "Gatos del Yayabo",
+      "length": "4:20",
+      "song": "gatos-del-yayabo",
+      "links": {
+        "spotify": "https://open.spotify.com/track/680s19d84C3MWAuPfqIPCq",
+        "apple": "https://music.apple.com/us/album/gatos-del-yayabo/1227268827?i=1227268830",
+        "amazonMusic": "https://music.amazon.com/albums/B06ZYQ4L68?trackAsin=B071Y1Y6MC",
+        "tidal": "https://listen.tidal.com/track/72905329",
+        "deezer": "https://www.deezer.com/track/350791401",
+        "pandora": "https://www.pandora.com/TR:74348916",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/gatos-del-yayabo"
+      }
+    },
+    {
+      "title": "Los Humores de Euterpe",
+      "length": "4:16",
+      "song": "los-humores-de-euterpe",
+      "links": {
+        "spotify": "https://open.spotify.com/track/56sHcTrRaecZYTlHcdB2I3",
+        "apple": "https://music.apple.com/us/album/los-humores-de-euterpe/1227268827?i=1227268831",
+        "amazonMusic": "https://music.amazon.com/albums/B06ZYQ4L68?trackAsin=B06ZYFKBWH",
+        "tidal": "https://listen.tidal.com/track/72905330",
+        "deezer": "https://www.deezer.com/track/350791411",
+        "pandora": "https://www.pandora.com/TR:74348917",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/los-humores-de-euterpe"
+      }
+    },
+    {
+      "title": "El Bloqueo",
+      "length": "3:54",
+      "song": "el-bloqueo",
+      "links": {
+        "spotify": "https://open.spotify.com/track/2RvP80hfUzg9RCiJ1ClFGk",
+        "apple": "https://music.apple.com/us/album/el-bloqueo/1227268827?i=1227268832",
+        "amazonMusic": "https://music.amazon.com/albums/B06ZYQ4L68?trackAsin=B071R9V8CN",
+        "tidal": "https://listen.tidal.com/track/72905331",
+        "deezer": "https://www.deezer.com/track/350791421",
+        "pandora": "https://www.pandora.com/TR:74348918",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/el-bloqueo"
+      }
+    },
+    {
+      "title": "Muerte de un Hombre de las Damas",
+      "length": "5:48",
+      "song": "muerte-de-un-hombre-de-las-damas",
+      "links": {
+        "spotify": "https://open.spotify.com/track/1aImjRQQ9rZsijNGZNcGEe",
+        "apple": "https://music.apple.com/us/album/muerte-de-un-hombre-de-las-damas/1227268827?i=1227268833",
+        "amazonMusic": "https://music.amazon.com/albums/B06ZYQ4L68?trackAsin=B06ZYQ47WF",
+        "tidal": "https://listen.tidal.com/track/72905332",
+        "deezer": "https://www.deezer.com/track/350791431",
+        "pandora": "https://www.pandora.com/TR:74348919",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/muerte-de-un-hombre-de-las-damas"
+      }
+    },
+    {
+      "title": "Calíope en Fuga",
+      "length": "4:34",
+      "song": "caliope-en-fuga",
+      "links": {
+        "spotify": "https://open.spotify.com/track/21EOF7GHVjH0ShAXwGf7eo",
+        "apple": "https://music.apple.com/us/album/cal%C3%ADope-en-fuga/1227268827?i=1227268834",
+        "amazonMusic": "https://music.amazon.com/albums/B06ZYQ4L68?trackAsin=B06ZXVLK9F",
+        "tidal": "https://listen.tidal.com/track/72905333",
+        "deezer": "https://www.deezer.com/track/350791441",
+        "pandora": "https://www.pandora.com/TR:74348920",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/cal-ope-en-fuga"
+      }
+    },
+    {
+      "title": "Desavenencia",
+      "length": "4:25",
+      "song": "desavenencia",
+      "links": {
+        "spotify": "https://open.spotify.com/track/4quaCK48ZteG3Zk6wZnepn",
+        "apple": "https://music.apple.com/us/album/desavenencia/1227268827?i=1227268835",
+        "amazonMusic": "https://music.amazon.com/albums/B06ZYQ4L68?trackAsin=B06ZY4ZMY9",
+        "tidal": "https://listen.tidal.com/track/72905334",
+        "deezer": "https://www.deezer.com/track/350791451",
+        "pandora": "https://www.pandora.com/TR:74348921",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/desavenencia"
+      }
+    },
+    {
+      "title": "Opinión",
+      "length": "3:37",
+      "song": "opinion",
+      "links": {
+        "spotify": "https://open.spotify.com/track/2WSuQPIo3c0aFPfw8tnlaG",
+        "apple": "https://music.apple.com/us/album/opini%C3%B3n/1227268827?i=1227268836",
+        "tidal": "https://listen.tidal.com/track/72905335",
+        "deezer": "https://www.deezer.com/track/350791461",
+        "pandora": "https://www.pandora.com/TR:74348922",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/opini-n"
+      }
+    },
+    {
+      "title": "Animal Constante",
+      "length": "6:59",
+      "song": "animal-constante",
+      "links": {
+        "spotify": "https://open.spotify.com/track/3AcVOj9xK8fY8R6eaXuyOz",
+        "apple": "https://music.apple.com/us/album/animal-constante/1227268827?i=1227268837",
+        "amazonMusic": "https://music.amazon.com/albums/B06ZYQ4L68?trackAsin=B071YB5BC9",
+        "tidal": "https://listen.tidal.com/track/72905336",
+        "deezer": "https://www.deezer.com/track/350791471",
+        "pandora": "https://www.pandora.com/TR:74348923",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/animal-constante"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Songwriting, vocals, all instruments, arrangements, production",
+        "es": "Composición, voz, todos los instrumentos, arreglos, producción"
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+---
+interface Props {
+  href: string;
+  /** The first action in a group is solid; the rest are quiet. */
+  quiet?: boolean;
+}
+const { href, quiet = false } = Astro.props;
+---
+<a class:list={['button', { quiet }]} href={href}><slot /></a>

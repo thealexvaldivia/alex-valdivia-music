@@ -1,0 +1,66 @@
+{
+  "title": "Ok",
+  "language": "es",
+  "lyrics": [
+    [
+      "Aquí estoy en el andén, otra vez quiero dar la vuelta",
+      "Me estoy cansando de decir que me mantengo bien alerta",
+      "Aquí vienen los que están contentos",
+      "Aquí vienen los que desde adentro",
+      "Se desnuda el devenir",
+      "Aquí la duda y la raíz"
+    ],
+    [
+      "Aquí estoy mirando el tren, cansado de la madrugada",
+      "Harto de la gravedad de la canción mejor pagada",
+      "Aquí quedan torpes cicatrices",
+      "Aquí parte el diablo de las luces",
+      "Muy poco de que elegir",
+      "Aquí me pierdo por ahí"
+    ],
+    [
+      "No creas que quedo mal",
+      "Mal",
+      "Faltas dentro pero da igual",
+      "Da igual",
+      "Si estoy tranquilo, estoy OK",
+      "Estoy saciándome la sed",
+      "Estoy cayendo a la merced de lucecitas sin porqué",
+      "¿Y quién te dijo que muero?"
+    ],
+    [
+      "Aquí estoy con la mirada atropellada entre las ruedas",
+      "Creo que he visto una luz y tiene dimensiones nuevas",
+      "Pero estoy cansado de ese cuento",
+      "Y del fabuloso complemento",
+      "De creerse porque sí",
+      "De enlutarse la nariz"
+    ],
+    [
+      "Me deshago de la inmaculada",
+      "Posición de los que pierden nada",
+      "Sálvame de ese matiz",
+      "Si me encuentras por ahí"
+    ],
+    [
+      "No creas que quedo mal",
+      "Mal",
+      "Faltas dentro pero da igual",
+      "Da igual",
+      "Si estoy tranquilo, estoy OK",
+      "Estoy saciándome la sed",
+      "Estoy cayendo a la merced de lucecitas sin porqué",
+      "¿Y quién te dijo que muero?"
+    ]
+  ],
+  "videos": [
+    {
+      "id": "jXIO_NfcHhw",
+      "image": "../../assets/videos/jXIO_NfcHhw.jpg",
+      "caption": {
+        "en": "Solo and acoustic",
+        "es": "Acústico a solas"
+      }
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "title": "Bipolar: North",
+  "year": 2013,
+  "type": "project",
+  "credit": "Triptico",
+  "bandcamp": "https://triptico.bandcamp.com/album/bipolar-part-1-north",
+  "cover": "../../assets/covers/bipolar-north.jpg",
+  "note": {
+    "en": "The English half of Bipolar, by the San Francisco band Triptico.",
+    "es": "La mitad en inglés de Bipolar, de Triptico, banda de San Francisco."
+  },
+  "related": [
+    "bipolar-south"
+  ],
+  "tracks": [
+    {
+      "title": "The Wasteland",
+      "length": "4:37",
+      "song": "the-wasteland",
+      "links": {
+        "bandcamp": "https://triptico.bandcamp.com/track/the-wasteland"
+      }
+    },
+    {
+      "title": "Barbara",
+      "length": "3:32",
+      "song": "barbara",
+      "links": {
+        "bandcamp": "https://triptico.bandcamp.com/track/barbara"
+      }
+    },
+    {
+      "title": "Unspoken",
+      "length": "4:25",
+      "song": "unspoken",
+      "links": {
+        "bandcamp": "https://triptico.bandcamp.com/track/unspoken"
+      }
+    },
+    {
+      "title": "Better Luck",
+      "length": "3:35",
+      "song": "better-luck",
+      "links": {
+        "bandcamp": "https://triptico.bandcamp.com/track/better-luck"
+      }
+    },
+    {
+      "title": "Left Behind",
+      "length": "4:04",
+      "song": "left-behind",
+      "links": {
+        "bandcamp": "https://triptico.bandcamp.com/track/left-behind"
+      }
+    },
+    {
+      "title": "The Leper",
+      "length": "4:03",
+      "song": "the-leper",
+      "links": {
+        "bandcamp": "https://triptico.bandcamp.com/track/the-leper"
+      }
+    },
+    {
+      "title": "Broken Spaces",
+      "length": "2:36",
+      "song": "broken-spaces",
+      "links": {
+        "bandcamp": "https://triptico.bandcamp.com/track/broken-spaces"
+      }
+    },
+    {
+      "title": "Under The Spell",
+      "length": "3:08",
+      "song": "under-the-spell",
+      "links": {
+        "bandcamp": "https://triptico.bandcamp.com/track/under-the-spell"
+      }
+    },
+    {
+      "title": "Travels",
+      "length": "3:46",
+      "song": "travels",
+      "links": {
+        "bandcamp": "https://triptico.bandcamp.com/track/travels"
+      }
+    },
+    {
+      "title": "Get On Your Knees",
+      "length": "3:55",
+      "song": "get-on-your-knees",
+      "links": {
+        "bandcamp": "https://triptico.bandcamp.com/track/get-on-your-knees"
+      }
+    },
+    {
+      "title": "Mourning Tree",
+      "length": "7:05",
+      "song": "mourning-tree",
+      "links": {
+        "bandcamp": "https://triptico.bandcamp.com/track/mourning-tree"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Songwriting, vocals, guitars, arrangements, production",
+        "es": "Composición, voz, guitarras, arreglos, producción"
+      }
+    },
+    {
+      "name": "Gabriel Valdivia",
+      "role": {
+        "en": "Bass",
+        "es": "Bajo"
+      }
+    },
+    {
+      "name": "James Ferrel",
+      "role": {
+        "en": "Drums",
+        "es": "Batería"
+      }
+    }
+  ]
+}

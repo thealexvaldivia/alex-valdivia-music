@@ -1,0 +1,196 @@
+{
+  "title": "Birds",
+  "year": 2020,
+  "type": "album",
+  "apple": "https://music.apple.com/us/album/birds/1524210325",
+  "cover": "../../assets/covers/birds.jpg",
+  "note": {
+    "en": "Songs about the lives on either side of a window.",
+    "es": "Canciones sobre las vidas a ambos lados de una ventana."
+  },
+  "spotify": "https://open.spotify.com/album/5VJEKamLpzUjTBh95TEuys",
+  "amazonMusic": "https://music.amazon.com/albums/B08D8N1H8C",
+  "tidal": "https://listen.tidal.com/album/149275424",
+  "deezer": "https://www.deezer.com/album/161946652",
+  "pandora": "https://www.pandora.com/AL:6130424",
+  "date": "2020-07-13",
+  "tracks": [
+    {
+      "title": "Birds",
+      "length": "3:50",
+      "song": "birds",
+      "links": {
+        "spotify": "https://open.spotify.com/track/4gXr1I5C8UHtKXTfN63ZlS",
+        "apple": "https://music.apple.com/us/album/birds/1524210325?i=1524210326",
+        "amazonMusic": "https://music.amazon.com/albums/B08D8N1H8C?trackAsin=B08D8N9WSK",
+        "tidal": "https://listen.tidal.com/track/149275425",
+        "deezer": "https://www.deezer.com/track/1028085482",
+        "pandora": "https://www.pandora.com/TR:34153634"
+      }
+    },
+    {
+      "title": "Light Pollution",
+      "length": "5:52",
+      "song": "light-pollution",
+      "links": {
+        "spotify": "https://open.spotify.com/track/3VifHY8GhRQAgx3EielWEK",
+        "apple": "https://music.apple.com/us/album/light-pollution/1524210325?i=1524210327",
+        "amazonMusic": "https://music.amazon.com/albums/B08D8N1H8C?trackAsin=B08D8NVYWP",
+        "tidal": "https://listen.tidal.com/track/149275426",
+        "deezer": "https://www.deezer.com/track/1028085492",
+        "pandora": "https://www.pandora.com/TR:34153635"
+      }
+    },
+    {
+      "title": "8 AM Shadow",
+      "length": "3:06",
+      "song": "8-am-shadow",
+      "links": {
+        "spotify": "https://open.spotify.com/track/21fBUpH0mLoDwNY192oET6",
+        "apple": "https://music.apple.com/us/album/8-am-shadow/1524210325?i=1524210328",
+        "amazonMusic": "https://music.amazon.com/albums/B08D8N1H8C?trackAsin=B08D8MYK92",
+        "tidal": "https://listen.tidal.com/track/149275427",
+        "deezer": "https://www.deezer.com/track/1028085502",
+        "pandora": "https://www.pandora.com/TR:34153636"
+      }
+    },
+    {
+      "title": "From the Top",
+      "length": "6:14",
+      "song": "from-the-top",
+      "links": {
+        "spotify": "https://open.spotify.com/track/5h5cqzv2wEP3bGj31Po6Af",
+        "apple": "https://music.apple.com/us/album/from-the-top/1524210325?i=1524210329",
+        "tidal": "https://listen.tidal.com/track/149275428",
+        "deezer": "https://www.deezer.com/track/1028085512",
+        "pandora": "https://www.pandora.com/TR:34153637"
+      }
+    },
+    {
+      "title": "102 Degrees",
+      "length": "3:18",
+      "song": "102-degrees",
+      "links": {
+        "spotify": "https://open.spotify.com/track/3o3NtrbmUD7SZG3v0JFCGf",
+        "apple": "https://music.apple.com/us/album/102-degrees/1524210325?i=1524210330",
+        "amazonMusic": "https://music.amazon.com/albums/B08D8N1H8C?trackAsin=B08D8MVFP2",
+        "tidal": "https://listen.tidal.com/track/149275429",
+        "deezer": "https://www.deezer.com/track/1028085522",
+        "pandora": "https://www.pandora.com/TR:34153638"
+      }
+    },
+    {
+      "title": "2 Minutes to Midnight",
+      "length": "4:10",
+      "song": "2-minutes-to-midnight",
+      "links": {
+        "spotify": "https://open.spotify.com/track/1JYWdBURHSAdBCieQxAUCT",
+        "apple": "https://music.apple.com/us/album/2-minutes-to-midnight/1524210325?i=1524210331",
+        "amazonMusic": "https://music.amazon.com/albums/B08D8N1H8C?trackAsin=B08D8N9DGB",
+        "tidal": "https://listen.tidal.com/track/149275430",
+        "deezer": "https://www.deezer.com/track/1028085532",
+        "pandora": "https://www.pandora.com/TR:34153639"
+      }
+    },
+    {
+      "title": "On the Wing",
+      "length": "4:38",
+      "song": "on-the-wing",
+      "links": {
+        "spotify": "https://open.spotify.com/track/3IYplmVWg48ECUlcdL8IJs",
+        "apple": "https://music.apple.com/us/album/on-the-wing/1524210325?i=1524210332",
+        "amazonMusic": "https://music.amazon.com/albums/B08D8N1H8C?trackAsin=B08D8N5QNR",
+        "tidal": "https://listen.tidal.com/track/149275431",
+        "deezer": "https://www.deezer.com/track/1028085542",
+        "pandora": "https://www.pandora.com/TR:34153640"
+      }
+    },
+    {
+      "title": "Dreaming of Maya",
+      "length": "4:26",
+      "song": "dreaming-of-maya",
+      "links": {
+        "spotify": "https://open.spotify.com/track/1LV44fuKA6km2cMhqYjNYR",
+        "apple": "https://music.apple.com/us/album/dreaming-of-maya/1524210325?i=1524210333",
+        "amazonMusic": "https://music.amazon.com/albums/B08D8N1H8C?trackAsin=B08D8PGPM1",
+        "tidal": "https://listen.tidal.com/track/149275432",
+        "deezer": "https://www.deezer.com/track/1028085552",
+        "pandora": "https://www.pandora.com/TR:34153641"
+      }
+    },
+    {
+      "title": "Is That Ok?",
+      "length": "4:54",
+      "song": "is-that-ok",
+      "links": {
+        "spotify": "https://open.spotify.com/track/6qZTwwn2saTvfAoEyG2sau",
+        "apple": "https://music.apple.com/us/album/is-that-ok/1524210325?i=1524210334",
+        "amazonMusic": "https://music.amazon.com/albums/B08D8N1H8C?trackAsin=B08D8LV6S9",
+        "tidal": "https://listen.tidal.com/track/149275433",
+        "deezer": "https://www.deezer.com/track/1028085562",
+        "pandora": "https://www.pandora.com/TR:34153642"
+      }
+    },
+    {
+      "title": "In Flight",
+      "length": "4:31",
+      "song": "in-flight",
+      "links": {
+        "spotify": "https://open.spotify.com/track/0RshOiQDrHg3mfeF39pDEu",
+        "apple": "https://music.apple.com/us/album/in-flight/1524210325?i=1524210335",
+        "amazonMusic": "https://music.amazon.com/albums/B08D8N1H8C?trackAsin=B08D8NHM3Y",
+        "tidal": "https://listen.tidal.com/track/149275434",
+        "deezer": "https://www.deezer.com/track/1028085572",
+        "pandora": "https://www.pandora.com/TR:34153643"
+      }
+    },
+    {
+      "title": "This Too Shall Pass",
+      "length": "3:18",
+      "song": "this-too-shall-pass",
+      "links": {
+        "spotify": "https://open.spotify.com/track/6WV1yFGOg8CR5cADdJnQJ2",
+        "apple": "https://music.apple.com/us/album/this-too-shall-pass/1524210325?i=1524210486",
+        "amazonMusic": "https://music.amazon.com/albums/B08D8N1H8C?trackAsin=B08D8MQZLW",
+        "tidal": "https://listen.tidal.com/track/149275435",
+        "deezer": "https://www.deezer.com/track/1028085582",
+        "pandora": "https://www.pandora.com/TR:34153644"
+      }
+    },
+    {
+      "title": "New Normal",
+      "length": "5:03",
+      "song": "new-normal",
+      "links": {
+        "spotify": "https://open.spotify.com/track/6oLMYBUEOjWlL8G6X6MlWb",
+        "apple": "https://music.apple.com/us/album/new-normal/1524210325?i=1524210487",
+        "amazonMusic": "https://music.amazon.com/albums/B08D8N1H8C?trackAsin=B08D8MNS1L",
+        "tidal": "https://listen.tidal.com/track/149275436",
+        "deezer": "https://www.deezer.com/track/1028085592",
+        "pandora": "https://www.pandora.com/TR:34153645"
+      }
+    },
+    {
+      "title": "Street Birds",
+      "length": "6:43",
+      "song": "street-birds",
+      "links": {
+        "spotify": "https://open.spotify.com/track/1tqcB6ehqCb33fqh7zW1tk",
+        "apple": "https://music.apple.com/us/album/street-birds/1524210325?i=1524210488",
+        "amazonMusic": "https://music.amazon.com/albums/B08D8N1H8C?trackAsin=B08D8NS7N7",
+        "tidal": "https://listen.tidal.com/track/149275437",
+        "deezer": "https://www.deezer.com/track/1028085602",
+        "pandora": "https://www.pandora.com/TR:34153646"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Songwriting, vocals, all instruments, arrangements, production",
+        "es": "Composición, voz, todos los instrumentos, arreglos, producción"
+      }
+    }
+  ]
+}

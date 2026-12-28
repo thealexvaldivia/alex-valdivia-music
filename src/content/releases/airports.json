@@ -1,0 +1,57 @@
+{
+  "title": "Airports",
+  "year": 2026,
+  "type": "single",
+  "apple": "https://music.apple.com/us/album/airports-single/1868461961",
+  "date": "2026-01-01",
+  "credit": "Alex Valdivia & Maya Valdivia",
+  "cover": "../../assets/covers/airports.jpg",
+  "tags": [
+    "duo"
+  ],
+  "spotify": "https://open.spotify.com/album/0lQTuxVL8QWBg7mlzjoqM6",
+  "amazonMusic": "https://music.amazon.com/albums/B0GGCWVZSW",
+  "tidal": "https://listen.tidal.com/track/489133402",
+  "deezer": "https://www.deezer.com/album/896779662",
+  "pandora": "https://www.pandora.com/TR:188608264",
+  "note": {
+    "en": "A song in English by Alex and Maya.",
+    "es": "Una canción en inglés de Alex y Maya."
+  },
+  "related": [
+    "measure-the-silence",
+    "minnesota",
+    "from-the-land-of-milk-and-honey"
+  ],
+  "tracks": [
+    {
+      "title": "Airports",
+      "length": "3:11",
+      "song": "airports",
+      "links": {
+        "spotify": "https://open.spotify.com/track/3blpJyRLpqU4jCerKGHsi8",
+        "apple": "https://music.apple.com/us/album/airports/1868461961?i=1868461962",
+        "amazonMusic": "https://music.amazon.com/albums/B0GGCWVZSW?trackAsin=B0GGDLN1J3",
+        "tidal": "https://listen.tidal.com/track/489133402",
+        "deezer": "https://www.deezer.com/track/3772228542",
+        "pandora": "https://www.pandora.com/TR:188608264"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Songwriting, vocals, guitars, arrangements, production",
+        "es": "Composición, voz, guitarras, arreglos, producción"
+      }
+    },
+    {
+      "name": "Maya Valdivia",
+      "role": {
+        "en": "Vocals, keyboards",
+        "es": "Voz, teclados"
+      }
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+/* Components. Everything lines up on the left edge of its column, on every screen. */
+
+/* Layout */
+.wrap { width: 100%; max-width: var(--page); margin-inline: auto; padding-inline: var(--gutter); }
+.section { padding-block: var(--space-section); }
+.section + .section:not(.inverse, .inverse + *) { padding-top: 0; }
+.stack { display: grid; gap: var(--space-3); justify-items: start; align-content: start; }
+.stack > * { max-width: 100%; }
+.stack > :is(ul, ol, dl, .photo, .split, .grid) { width: 100%; }
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4) var(--gap); align-items: start; }
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px clamp(14px, 1.6vw, 24px); }
+.inverse { background: var(--bone); color: var(--black); }
+
+.stack > h3 { margin-top: var(--space-3); }
+
+/* Type */
+.lede { font: 400 var(--text-lede)/1.5 var(--serif); }
+.fine { font-size: var(--text-small); color: var(--dim); }
+.credit { letter-spacing: 0.05em; }
+.title-small { font-size: var(--title-small); }
+.title-large { font-size: var(--title-large); line-height: 1.06; }
+.label { font: 500 var(--text-small)/1.4 var(--sans); letter-spacing: 0.12em; text-transform: uppercase; }
+.quote { font: 400 var(--text-quote)/1.24 var(--display); letter-spacing: 0.02em; max-width: none; }
+.quote span { display: block; }
+.lyric { font: 400 var(--text-lyric)/1.5 var(--serif); }
+.lyric p + p { margin-top: 1.5em; }
+.lyric span { display: block; padding-left: 1.2em; text-indent: -1.2em; }
+
+/* Buttons and links */
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-2); max-width: none; }
+.button { display: inline-flex; align-items: center; justify-content: center; min-height: var(--control); padding: 10px 22px; border: 1px solid; border-color: var(--bone); background: var(--bone); color: var(--black); font: 500 var(--text-small)/1.35 var(--sans); letter-spacing: 0.1em; text-align: center; text-transform: uppercase; text-decoration: none; transition: background 0.25s, color 0.25s; }
+.button.quiet, .button:hover { background: transparent; color: var(--bone); }
+.button.quiet:hover { background: var(--bone); color: var(--black); }
+.inverse .button.quiet { border-color: var(--black); color: var(--black); }
+.inverse .button.quiet:hover { background: var(--black); color: var(--bone); }
+.listen { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-2); max-width: 560px; }
+.listen .button { justify-content: flex-start; gap: 12px; width: 100%; height: 100%; padding-inline: 16px; text-align: left; }
+.listen svg { flex: none; width: 20px; height: 20px; fill: currentColor; }
+.listen li:only-child { grid-column: 1 / -1; }
+.text-link { text-underline-offset: 0.3em; text-decoration-thickness: 1px; overflow-wrap: anywhere; }
+.text-link:hover { text-decoration-thickness: 2px; }
+
+/* Back: the first thing on album and song pages */
+.back { max-width: var(--page); padding-top: var(--space-3); }
+.back a { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; text-decoration: none; }
+.back a:hover { text-decoration: underline; text-underline-offset: 0.5em; text-decoration-thickness: 1px; }
+.back svg { width: 20px; height: 20px; margin-left: -3px; fill: none; stroke: currentColor; stroke-width: 1.5; }
+.back ~ .section:first-of-type { padding-top: var(--space-3); }
+
+/* Rows: every list of songs, records, shows and credits */
+.rows > * { border-top: 1px solid var(--line); }
+.rows > :last-child { border-bottom: 1px solid var(--line); }
+.rows + .rows { margin-top: calc(var(--space-3) * -1); }
+.rows + .rows > :first-child { border-top: 0; }
+.row { display: grid; grid-template-columns: 1fr auto; gap: 2px 20px; align-items: center; margin-inline: calc(var(--space-2) * -1); padding: 13px var(--space-2); text-decoration: none; }
+.row.numbered { grid-template-columns: 1.9em 1fr auto; }
+.row.pictured { grid-template-columns: 72px 1fr auto; }
+.row strong { font-weight: 500; letter-spacing: 0.07em; text-transform: uppercase; }
+.row small { display: block; font-size: var(--text-note); }
+.row small, .row .side { font-size: var(--text-note); color: var(--dim); font-variant-numeric: tabular-nums; }
+dl .row { margin-inline: 0; padding-inline: 0; }
+a.row:hover { background: var(--bone); color: var(--black); }
+a.row:hover :is(small, .side) { color: inherit; }
+.row img { width: 72px; height: 72px; object-fit: cover; }
+
+/* A recording: the release it is on, then where to hear it */
+.recording { display: grid; gap: var(--space-1); width: 100%; }
+.recording .row, .songbook > .row { padding-block: var(--space-1); }
+/* Album and song pages: words or tracklist always on the right, everything about them on the left.
+   On a phone the words come first, then the credits, then the videos. */
+@media (min-width: 720px) {
+  .sided { grid-template-rows: auto 1fr; row-gap: var(--space-4); }
+  .sided > * { grid-column: 1; }
+  .sided > .main { grid-area: 1 / 2 / span 2; }
+}
+/* A song's videos: a thumbnail with a play mark, then the title */
+/* The first video is large; the others go two by two under it */
+.videos { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3) var(--space-2); width: 100%; }
+.videos > :first-child, .videos > :nth-child(2):last-child { grid-column: 1 / -1; }
+.video { display: grid; gap: 2px; text-decoration: none; }
+.video .frame { position: relative; display: block; margin-bottom: 6px; }
+.video img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; transition: opacity 0.25s; }
+.video:hover img { opacity: 0.72; }
+.video svg { position: absolute; inset: 0; margin: auto; width: 56px; padding: 14px; border-radius: 50%; background: var(--shade); fill: var(--bone); }
+:is(.grid, .videos > :not(:first-child, :nth-child(2):last-child)) .video svg { width: 40px; padding: 10px; }
+.video small { font-size: var(--text-note); line-height: 1.45; color: var(--dim); }
+/* Lyrics index: one release on the left, its songs on the right */
+.section.songbook { display: grid; grid-template-columns: 1fr 2fr; gap: var(--space-2) var(--gap); align-items: start; padding-block: 0 var(--space-4); }
+
+/* Covers */
+.cover { width: 100%; }
+.cover-link { display: grid; gap: var(--space-1); text-decoration: none; }
+.cover-link .cover { margin-bottom: 6px; transition: opacity 0.25s; }
+.cover-link:hover .cover { opacity: 0.72; }
+.cover-link + p { font-size: var(--text-note); line-height: 1.45; color: var(--dim); margin-top: 4px; }
+
+/* Photographs: no tint, zoom or fade. Only the air behind the people moves. */
+.photo { position: relative; overflow: hidden; }
+.photo img { width: 100%; }
+.photo canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.photo.tall { aspect-ratio: 4 / 5; }
+/* From edge to edge of the window, and never taller than it */
+.photo.full { width: 100%; aspect-ratio: 3 / 2; max-height: 100svh; }
+.section > .photo.full { margin-bottom: var(--space-4); }
+.photo.opening { height: max(calc(100svh - 190px), 420px); }
+.photo:is(.tall, .opening, .full) img { height: 100%; object-fit: cover; object-position: 50% 22%; }
+.photo.tall img { object-position: 50% 0; }
+
+/* Header and footer */
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 16px; top: 12px; z-index: 9; background: var(--bone); color: var(--black); padding: 10px 16px; }
+.wordmark { font: 400 var(--wordmark)/1.12 var(--display); letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none; padding-block: 8px; }
+.site-header { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 4px clamp(16px, 3vw, 40px); padding: 10px var(--gutter); background: var(--black); border-bottom: 1px solid var(--line); }
+.site-header nav { display: flex; gap: 0 clamp(16px, 2.4vw, 36px); margin-left: auto; }
+.site-header nav a { padding-block: 11px; white-space: nowrap; text-decoration: none; }
+.site-header a:is(:hover, [aria-current]):not(.wordmark), .site-footer li a:hover { text-decoration: underline; text-underline-offset: 0.5em; text-decoration-thickness: 1px; }
+.langs { display: flex; margin-right: -10px; }
+.langs a { display: grid; place-items: center; min-width: 40px; min-height: 44px; font-size: var(--text-small); letter-spacing: 0.1em; text-decoration: none; }
+/* The homepage opens on the name, across the full column */
+.site-header.home { position: absolute; inset: 0 0 auto; display: block; max-width: var(--page); margin-inline: auto; padding-top: 52px; color: var(--black); background: none; border: 0; }
+.home .wordmark { font-size: calc((min(100vw, var(--page)) - 2 * var(--gutter)) / 7.22); line-height: 1; letter-spacing: 0.06em; margin-left: -0.03em; white-space: nowrap; padding: 0; }
+.home nav { justify-content: center; margin: clamp(6px, 1vh, 14px) 0 0; }
+.home .langs { position: absolute; top: 8px; right: var(--gutter); }
+.site-footer { background: var(--footer); border-top: 1px solid var(--line); }
+.site-footer .wrap { padding-block: var(--space-4); }
+.site-footer ul { display: flex; flex-wrap: wrap; gap: 0 26px; }
+.site-footer li a { display: inline-block; padding-block: 10px; text-decoration: none; }
+
+@media (max-width: 899px) {
+  /* The menu bar scrolls away here, so links to a section need no room for it */
+  html { scroll-padding-top: var(--space-3); }
+  .site-header { position: static; flex-wrap: wrap; }
+  .site-header:not(.home) .wordmark { font-size: var(--wordmark-small); }
+  .site-header:not(.home) .langs { margin-left: auto; }
+  .site-header nav { order: 3; width: 100%; max-width: 560px; margin-left: 0; justify-content: space-between; gap: 0 8px; }
+  .home nav { margin-inline: auto; }
+  .site-header nav a { font-size: var(--text-note); letter-spacing: 0.03em; }
+}
+@media (max-width: 719px) {
+  h1, h2 { letter-spacing: 0.08em; }
+  .split { grid-template-columns: minmax(0, 1fr); }
+  .grid { grid-template-columns: 1fr 1fr; }
+  .section.songbook { grid-template-columns: minmax(0, 1fr); }
+  /* Buttons fill the column, so their edges always meet */
+  .actions { display: grid; width: 100%; }
+  .listen .button { gap: 9px; padding-inline: 12px; letter-spacing: 0.04em; }
+  /* The menu takes two rows of three */
+  .site-header nav { display: grid; grid-template-columns: repeat(3, 1fr); }
+  .site-header nav a { padding-block: 9px; font-size: var(--text-small); letter-spacing: 0.06em; }
+  .home nav { justify-items: center; }
+  .photo.opening { height: max(calc(100svh - 290px), 380px); }
+  .photo.full { aspect-ratio: 5 / 4; }
+}

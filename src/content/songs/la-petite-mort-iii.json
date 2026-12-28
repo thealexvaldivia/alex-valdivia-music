@@ -1,0 +1,43 @@
+{
+  "title": "La Petite Mort III",
+  "language": "es",
+  "lyrics": [
+    [
+      "Aquí en la oscuridad",
+      "Persiguiendo un placer,",
+      "Olvidando el dolor de aprender a nacer."
+    ],
+    [
+      "Alguna voz allá",
+      "O las luces de aquél…",
+      "Debe existir un orden del que pueda aprender"
+    ],
+    [
+      "La tempestad del mar,",
+      "El caos de no ser",
+      "Más que un cortocircuito consciente, tal vez."
+    ],
+    [
+      "Este cuerpo es vital;",
+      "Si es real, no lo sé.",
+      "El mundo es de cristal",
+      "Porque yo lo inventé."
+    ],
+    [
+      "La biología de andar",
+      "Debajo de la piel",
+      "Buscando una señal",
+      "Un impulso, un deber."
+    ]
+  ],
+  "videos": [
+    {
+      "id": "vHDkrbKgWnQ",
+      "image": "../../assets/videos/vHDkrbKgWnQ.jpg",
+      "caption": {
+        "en": "La Petite Mort, parts 1 to 6. Celeste Sessions",
+        "es": "La Petite Mort, partes 1 a 6. Celeste Sessions"
+      }
+    }
+  ]
+}

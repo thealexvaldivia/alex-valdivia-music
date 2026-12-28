@@ -1,0 +1,17 @@
+---
+/** A button for every service in `links`: a release's own fields, or one track's `links`. */
+import Button from './Button.astro';
+import { platforms, type Links } from '../lib/platforms';
+
+const { links } = Astro.props as { links: Links };
+const found = platforms.filter(({ key }) => links[key]);
+---
+<ul class="listen">
+  {found.map(({ key, name, icon }) => (
+    <li>
+      <Button href={links[key]!} quiet>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d={icon} /></svg>{name}
+      </Button>
+    </li>
+  ))}
+</ul>

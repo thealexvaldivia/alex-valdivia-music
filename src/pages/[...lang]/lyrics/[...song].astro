@@ -1,0 +1,86 @@
+---
+import { Image } from 'astro:assets';
+import { getCollection, type CollectionEntry } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import Button from '../../../components/Button.astro';
+import Credits from '../../../components/Credits.astro';
+import Lyric from '../../../components/Lyric.astro';
+import Videos from '../../../components/Videos.astro';
+import Listen from '../../../components/Listen.astro';
+import { copy, href, langPaths, type Lang } from '../../../lib/i18n';
+import { getRecordings, isSingle, songLinks, songPath, type Recording } from '../../../lib/recordings';
+
+export async function getStaticPaths() {
+  const recordings = await getRecordings();
+  return (await getCollection('songs')).flatMap((song) => {
+    const list = recordings.get(song.id)!;
+    return list.flatMap((current) =>
+      langPaths().map(({ params, props }) => ({
+        params: { ...params, song: songPath(list, current.release).replace('/lyrics/', '') },
+        props: { ...props, song, list, current },
+      })),
+    );
+  });
+}
+const { lang, song, list, current } = Astro.props as {
+  lang: Lang;
+  song: CollectionEntry<'songs'>;
+  list: Recording[];
+  current: Recording;
+};
+const t = copy[lang];
+const { data } = song;
+const { release, number, track } = current;
+const others = list.filter((r) => r !== current);
+/** A single carries the song's own name, so it is called a single instead of repeating it. */
+const label = (r: Recording) => (isSingle(r.release) ? t.single : r.release.data.title);
+const feat = track.feat && !release.data.credit.includes('feat.') && track.feat;
+---
+<Base lang={lang} path={songPath(list, release)} canonical={`/lyrics/${song.id}`} back={`/music/${release.id}`} title={data.title}>
+  <article class="section wrap split sided">
+    <header class="stack">
+      <h1 lang={data.language}>{data.title}</h1>
+      <div class="recording">
+        <a class="row pictured" href={href(lang, `/music/${release.id}`)}>
+          <Image src={release.data.cover!} alt="" width={72} height={72} densities={[1, 2, 3]} />
+          <span>
+            <span class="label">{label(current)}</span>
+            <small>{release.data.credit}, {release.data.year}{!isSingle(release) && `. ${t.track} ${number}`}</small>
+            {feat && <small>feat. {feat}</small>}
+          </span>
+        </a>
+        <Listen links={songLinks(list, current)} />
+      </div>
+    </header>
+    <div class="main">
+      {data.lyrics.length > 0
+        ? <Lyric stanzas={data.lyrics} lang={data.language} />
+        : <div class="lyric"><p>{data.instrumental ? t.instrumental : t.noLyrics}</p></div>}
+    </div>
+    <footer class="stack">
+      {release.data.credits.length > 0 && (
+        <div class="recording">
+          <h2 class="label">{t.credits}</h2>
+          <Credits release={release} track={track} lang={lang} />
+        </div>
+      )}
+      {data.videos.length > 0 && <Videos videos={data.videos} lang={lang} />}
+      {others.length > 0 && (
+        <div class="recording" id="versions">
+          <h2 class="label">{t.alsoOn}</h2>
+          <ul class="rows">
+            {others.map((r) => (
+              <li>
+                <a class="row" href={href(lang, songPath(list, r.release))}>
+                  <span class="label">{label(r)}</span><span class="side">{r.release.data.year}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+      {data.writers.length > 0 && <p class="fine">{t.written} {data.writers.join(', ')}</p>}
+      <p class="actions"><Button href={href(lang, '/lyrics')} quiet>{t.backLyrics}</Button></p>
+    </footer>
+  </article>
+</Base>

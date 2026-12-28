@@ -1,0 +1,202 @@
+{
+  "title": "Tide Turns",
+  "year": 2014,
+  "type": "project",
+  "apple": "https://music.apple.com/us/album/tide-turns/935530244",
+  "credit": "Alejandro and the Third",
+  "cover": "../../assets/covers/tide-turns.jpg",
+  "amazonMusic": "https://music.amazon.com/albums/B00POVRW5G",
+  "tidal": "https://listen.tidal.com/album/37606356",
+  "deezer": "https://www.deezer.com/album/9054699",
+  "pandora": "https://www.pandora.com/AL:16155752",
+  "spotify": "https://open.spotify.com/album/0KuXliT6jaNoVor6pqYEGs",
+  "date": "2014-10-27",
+  "note": {
+    "en": "Twelve songs in English by Alejandro and the Third.",
+    "es": "Doce canciones en inglés de Alejandro and the Third."
+  },
+  "related": [
+    "tide-turns-sessions",
+    "tide-turns-ep"
+  ],
+  "tracks": [
+    {
+      "title": "All These Pieces",
+      "length": "5:05",
+      "song": "all-these-pieces",
+      "links": {
+        "spotify": "https://open.spotify.com/track/6STVJQOquf58uYy5FpJCw5",
+        "apple": "https://music.apple.com/us/album/all-these-pieces/935530244?i=935530248",
+        "amazonMusic": "https://music.amazon.com/albums/B00POVRW5G?trackAsin=B00POVRXU0",
+        "tidal": "https://listen.tidal.com/track/37606357",
+        "deezer": "https://www.deezer.com/track/89437165",
+        "pandora": "https://www.pandora.com/TR:71345039"
+      }
+    },
+    {
+      "title": "Don't Want to Take You Home",
+      "length": "3:31",
+      "song": "dont-want-to-take-you-home",
+      "links": {
+        "spotify": "https://open.spotify.com/track/1EhHxB5zuGHf6hzCUpLRTJ",
+        "apple": "https://music.apple.com/us/album/dont-want-to-take-you-home/935530244?i=935530249",
+        "amazonMusic": "https://music.amazon.com/albums/B00POVRW5G?trackAsin=B00POVS110",
+        "tidal": "https://listen.tidal.com/track/37606358",
+        "deezer": "https://www.deezer.com/track/89437167",
+        "pandora": "https://www.pandora.com/TR:71345040"
+      }
+    },
+    {
+      "title": "Light On Every Step",
+      "length": "4:43",
+      "song": "light-on-every-step",
+      "links": {
+        "spotify": "https://open.spotify.com/track/4pNg6z27FX4MHAFU0Mz4Tb",
+        "apple": "https://music.apple.com/us/album/light-on-every-step/935530244?i=935530250",
+        "amazonMusic": "https://music.amazon.com/albums/B00POVRW5G?trackAsin=B00POVS2OG",
+        "tidal": "https://listen.tidal.com/track/37606359",
+        "deezer": "https://www.deezer.com/track/89437169",
+        "pandora": "https://www.pandora.com/TR:71345041"
+      }
+    },
+    {
+      "title": "Not There",
+      "length": "2:56",
+      "song": "not-there",
+      "links": {
+        "spotify": "https://open.spotify.com/track/2vNYf7eHg0s3Aco8I2g2vB",
+        "apple": "https://music.apple.com/us/album/not-there/935530244?i=935530251",
+        "amazonMusic": "https://music.amazon.com/albums/B00POVRW5G?trackAsin=B00POVS4HQ",
+        "tidal": "https://listen.tidal.com/track/37606360",
+        "deezer": "https://www.deezer.com/track/89437171",
+        "pandora": "https://www.pandora.com/TR:71345042"
+      }
+    },
+    {
+      "title": "Bend Your Shape",
+      "length": "4:23",
+      "song": "bend-your-shape",
+      "links": {
+        "spotify": "https://open.spotify.com/track/5fVqwuMKLPdgBjGTpaKm9f",
+        "apple": "https://music.apple.com/us/album/bend-your-shape/935530244?i=935530252",
+        "amazonMusic": "https://music.amazon.com/albums/B00POVRW5G?trackAsin=B00POVS6C4",
+        "tidal": "https://listen.tidal.com/track/37606361",
+        "deezer": "https://www.deezer.com/track/89437173",
+        "pandora": "https://www.pandora.com/TR:71345043"
+      }
+    },
+    {
+      "title": "Now and Then",
+      "length": "3:40",
+      "song": "now-and-then",
+      "links": {
+        "spotify": "https://open.spotify.com/track/0dW0qNPQFw8dvLRDPMZg7J",
+        "apple": "https://music.apple.com/us/album/now-and-then/935530244?i=935530253",
+        "tidal": "https://listen.tidal.com/track/37606362",
+        "deezer": "https://www.deezer.com/track/89437175",
+        "pandora": "https://www.pandora.com/TR:71345044"
+      }
+    },
+    {
+      "title": "An Attempt to Find God",
+      "length": "3:35",
+      "song": "an-attempt-to-find-god",
+      "links": {
+        "spotify": "https://open.spotify.com/track/5udWGceVsXRuEl0vwFNGu7",
+        "apple": "https://music.apple.com/us/album/an-attempt-to-find-god/935530244?i=935530254",
+        "amazonMusic": "https://music.amazon.com/albums/B00POVRW5G?trackAsin=B00POVS9OE",
+        "tidal": "https://listen.tidal.com/track/37606363",
+        "deezer": "https://www.deezer.com/track/89437177",
+        "pandora": "https://www.pandora.com/TR:71345045"
+      }
+    },
+    {
+      "title": "Run Back Home",
+      "length": "5:50",
+      "song": "run-back-home",
+      "links": {
+        "spotify": "https://open.spotify.com/track/1h1900oh5QziQscne9IxUk",
+        "apple": "https://music.apple.com/us/album/run-back-home/935530244?i=935530256",
+        "amazonMusic": "https://music.amazon.com/albums/B00POVRW5G?trackAsin=B00POVSBPQ",
+        "tidal": "https://listen.tidal.com/track/37606364",
+        "deezer": "https://www.deezer.com/track/89437179",
+        "pandora": "https://www.pandora.com/TR:71345046"
+      }
+    },
+    {
+      "title": "All Wrong",
+      "length": "3:17",
+      "song": "all-wrong",
+      "links": {
+        "spotify": "https://open.spotify.com/track/708YZ9DnUm75RPhyrnq9c8",
+        "apple": "https://music.apple.com/us/album/all-wrong/935530244?i=935530257",
+        "amazonMusic": "https://music.amazon.com/albums/B00POVRW5G?trackAsin=B00POVSDIG",
+        "tidal": "https://listen.tidal.com/track/37606365",
+        "deezer": "https://www.deezer.com/track/89437181",
+        "pandora": "https://www.pandora.com/TR:71345047"
+      }
+    },
+    {
+      "title": "The End of Midnight",
+      "length": "7:31",
+      "song": "the-end-of-midnight",
+      "links": {
+        "spotify": "https://open.spotify.com/track/5jkHtsXeBhObHDevLVX88e",
+        "apple": "https://music.apple.com/us/album/the-end-of-midnight/935530244?i=935530258",
+        "amazonMusic": "https://music.amazon.com/albums/B00POVRW5G?trackAsin=B00POVSFDO",
+        "tidal": "https://listen.tidal.com/track/37606366",
+        "deezer": "https://www.deezer.com/track/89437183",
+        "pandora": "https://www.pandora.com/TR:71345048"
+      }
+    },
+    {
+      "title": "Whatever the TV Says",
+      "length": "4:15",
+      "song": "whatever-the-tv-says",
+      "links": {
+        "spotify": "https://open.spotify.com/track/04dPYwLtfZnZQQy3mYk8Ez",
+        "apple": "https://music.apple.com/us/album/whatever-the-tv-says/935530244?i=935530259",
+        "amazonMusic": "https://music.amazon.com/albums/B00POVRW5G?trackAsin=B00POVSH7I",
+        "tidal": "https://listen.tidal.com/track/37606367",
+        "deezer": "https://www.deezer.com/track/89437185",
+        "pandora": "https://www.pandora.com/TR:71345049"
+      }
+    },
+    {
+      "title": "Wait for a While",
+      "length": "4:24",
+      "song": "wait-for-a-while",
+      "links": {
+        "spotify": "https://open.spotify.com/track/3hkYFhqX3mbpxjh81gHzS7",
+        "apple": "https://music.apple.com/us/album/wait-for-a-while/935530244?i=935530260",
+        "amazonMusic": "https://music.amazon.com/albums/B00POVRW5G?trackAsin=B00POVSJ9O",
+        "tidal": "https://listen.tidal.com/track/37606368",
+        "deezer": "https://www.deezer.com/track/89437187",
+        "pandora": "https://www.pandora.com/TR:71345050"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Songwriting, vocals, guitars, arrangements, production",
+        "es": "Composición, voz, guitarras, arreglos, producción"
+      }
+    },
+    {
+      "name": "Manuel Sosa",
+      "role": {
+        "en": "Bass",
+        "es": "Bajo"
+      }
+    },
+    {
+      "name": "Joel Brene",
+      "role": {
+        "en": "Percussion",
+        "es": "Percusión"
+      }
+    }
+  ]
+}

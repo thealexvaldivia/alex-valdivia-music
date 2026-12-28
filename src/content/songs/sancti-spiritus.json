@@ -1,0 +1,70 @@
+{
+  "title": "Sancti Spiritus",
+  "language": "es",
+  "lyrics": [
+    [
+      "Sancti Spiritus le cierra la puerta a su ciudad,",
+      "Con agua del río irá a lavar los pies del viajero que va a llegar.",
+      "Siempre un paso atrás, se inventa en el aire una amistad,",
+      "Calor con resfrío y luz de vitral, portales vacíos mirando el mar."
+    ],
+    [
+      "Cubre su niñez con el mosquitero de recordar",
+      "Ojos de taíno y paz del hogar en cada vidriera.",
+      "Suelta su canción y no hay una esquina para escapar",
+      "De su voz de pino entre las palmeras."
+    ],
+    [
+      "Sancti Spiritus le debe su nombre a tu caridad,",
+      "Se viste de trinos cuando le subes por las aceras del boulevard.",
+      "Siempre el corazón descansa en el parque, tomando el sol de todos los martes,",
+      "Libando un ron que al fin se reparte entre su tensión."
+    ],
+    [
+      "Ven a susurrar lo mal que te trata la situación",
+      "Entre las mulatas y rocanrol que forran de latas.",
+      "Escoge el arroz de su campana de torre mayor,",
+      "Túmbate a la orilla de su motor de narices ñatas."
+    ],
+    [
+      "Sancti Spiritus es una perla salvaje",
+      "Que te tiran por la borda:",
+      "Te mata, pero te engorda.",
+      "No es una ciudad, es una fruta mordida,",
+      "Es sal para tus heridas,",
+      "Es una ola sin mar."
+    ],
+    [
+      "Ven a caminar por calles de piedra sin bautizar,",
+      "Manchando el destino que llevarás de vuelta a tu tierra.",
+      "Pisa el diapasón del tres que tocará tu decepción",
+      "Debajo del árbol que abandonó un tren en Colón."
+    ],
+    [
+      "Sancti Spiritus es una perla salvaje",
+      "Que te tiran por la borda:",
+      "Te mata, pero te engorda.",
+      "No es una ciudad, es una fruta mordida,",
+      "Es sal para tus heridas,",
+      "Es una ola sin mar."
+    ]
+  ],
+  "videos": [
+    {
+      "id": "TG0wFgndYds",
+      "image": "../../assets/videos/TG0wFgndYds.jpg",
+      "caption": {
+        "en": "Official video",
+        "es": "Video oficial"
+      }
+    },
+    {
+      "id": "LzMXqPhLyP0",
+      "image": "../../assets/videos/LzMXqPhLyP0.jpg",
+      "caption": {
+        "en": "Studio session",
+        "es": "Sesión en el estudio"
+      }
+    }
+  ]
+}

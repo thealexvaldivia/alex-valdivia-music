@@ -1,0 +1,69 @@
+{
+  "title": "El Fin del Mundo",
+  "language": "es",
+  "lyrics": [
+    [
+      "Es muy tarde ya",
+      "No quiero hablar de política más",
+      "El mundo encuentra razones",
+      "Para cortarnos las flores",
+      "Y ya conoces",
+      "Que al final solo quiero cantar",
+      "Un poco nuestras canciones",
+      "Que se nos caen en la noche",
+      "Si al noticiero le da por hablar",
+      "…le da por hablar"
+    ],
+    [
+      "Es muy tarde ya",
+      "La casa duerme y no hay cabos que atar",
+      "Entre sueños infantiles",
+      "Desarmemos los misiles",
+      "Gana esta guerra",
+      "Y que el humo sea solo señal",
+      "Para encontrarte tendida",
+      "Justo al borde de la vida",
+      "Y tus ventanas mirándome entrar"
+    ],
+    [
+      "Es muy tarde ya",
+      "¿Qué nos importa a estas horas ganar?",
+      "Ya estallarán allá afuera",
+      "Los partidos de cualquiera",
+      "Y frente al grito",
+      "Déjame estar en la tranquilidad",
+      "De los pliegues de tus vueltas",
+      "De la lengua de tus piernas",
+      "De la raíz de este bien y este mal"
+    ],
+    [
+      "Es muy tarde ya",
+      "Hoy no arreglamos la generación",
+      "Hagamos en su defecto el amor",
+      "Y que se encuentre dos hippies el sol",
+      "Practicando el cuerpo a tierra",
+      "Madre guerra",
+      "Si caen en peso tus prendas",
+      "Y no me matan tus piernas",
+      "Seguro te mato yo"
+    ]
+  ],
+  "videos": [
+    {
+      "id": "8DC_i2DRRYA",
+      "image": "../../assets/videos/8DC_i2DRRYA.jpg",
+      "caption": {
+        "en": "Festival Virtual Madremonte, 2023",
+        "es": "Festival Virtual Madremonte, 2023"
+      }
+    },
+    {
+      "id": "rr9n6BLPV_4",
+      "image": "../../assets/videos/rr9n6BLPV_4.jpg",
+      "caption": {
+        "en": "Songs of Social Distancing",
+        "es": "Songs of Social Distancing"
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+---
+/** A photograph with moving cloud, mist or sunlight. The photo itself is untouched. */
+import { Image } from 'astro:assets';
+import type { ComponentProps } from 'astro/types';
+import type { Scene } from '../lib/air';
+
+type ImageProps = ComponentProps<typeof Image>;
+interface Props {
+  src: ImageMetadata;
+  alt: string;
+  air: Scene;
+  widths: number[];
+  sizes: string;
+  /** opening: fills the first screen. full: edge to edge of the window. Otherwise the photo's own shape. */
+  shape?: 'opening' | 'full' | 'tall';
+  eager?: boolean;
+}
+const { src, alt, air, widths, sizes, shape, eager = false } = Astro.props;
+const loading: ImageProps['loading'] = eager ? 'eager' : 'lazy';
+---
+<div class:list={['photo', shape]}>
+  <Image src={src} alt={alt} widths={widths} sizes={sizes} loading={loading} fetchpriority={eager ? 'high' : 'auto'} />
+  <canvas data-air={air} aria-hidden="true"></canvas>
+</div>
+
+<script>
+  import { startAir } from '../lib/air';
+
+  document.querySelectorAll<HTMLElement>('.photo').forEach((el) => {
+    startAir(el.querySelector('img')!, el.querySelector('canvas')!);
+  });
+</script>

@@ -1,0 +1,70 @@
+{
+  "title": "Laissez Les Bon Temps Rouler",
+  "language": "es",
+  "lyrics": [
+    [
+      "Viajamos recién domados,",
+      "Manoseando un comodín;",
+      "Dos cabos sueltos atados",
+      "Y una historia que escribir",
+      "De lo profundo de un porvenir",
+      "Que se levanta de ti y de mí."
+    ],
+    [
+      "Van subiendo los peajes",
+      "De camino a New Orleans,",
+      "Entre disfraces y trajes",
+      "Hemos llegado hasta aquí:",
+      "Estas pisadas son para ti,",
+      "Esas pisadas son para mí."
+    ],
+    [
+      "Allá tomaré tu mano",
+      "Y me entregaré feliz",
+      "Al voodoo y a los pantanos",
+      "Y al milagro de sentir;",
+      "Lo que queramos quiero de ti,",
+      "Lo que queramos… toma de mí."
+    ],
+    [
+      "Llegamos como prestados",
+      "A la luz de New Orleans,",
+      "Lentamente revelando",
+      "Potenciales sin vestir.",
+      "Cuando te ame me vas a oír,",
+      "Cuando me ames te voy a oír."
+    ],
+    [
+      "Las trompetas y los pianos,",
+      "Los balcones y la suite,",
+      "Nos espían apostando",
+      "Y la casa gana al fin.",
+      "Las esquinas hacen cola",
+      "Y la gente viene a oír",
+      "Ese canto que sonroja",
+      "A los pies de la ventana de la suite."
+    ],
+    [
+      "Laissez les bons temps rouler",
+      "Let the good times roll."
+    ]
+  ],
+  "videos": [
+    {
+      "id": "ySHLszJT1n4",
+      "image": "../../assets/videos/ySHLszJT1n4.jpg",
+      "caption": {
+        "en": "Studio session",
+        "es": "Sesión en el estudio"
+      }
+    },
+    {
+      "id": "p8jDzhYCyyU",
+      "image": "../../assets/videos/p8jDzhYCyyU.jpg",
+      "caption": {
+        "en": "Solo and acoustic",
+        "es": "Acústico a solas"
+      }
+    }
+  ]
+}

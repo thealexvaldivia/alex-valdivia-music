@@ -1,0 +1,164 @@
+{
+  "title": "En Solitario",
+  "year": 2022,
+  "type": "album",
+  "apple": "https://music.apple.com/us/album/en-solitario/1620971485",
+  "cover": "../../assets/covers/en-solitario.jpg",
+  "note": {
+    "en": "Old songs, newly recorded at home during lockdown.",
+    "es": "Canciones de antes, regrabadas en casa durante el confinamiento."
+  },
+  "spotify": "https://open.spotify.com/album/1Hup72bhg1cHYoJupyZfoC",
+  "amazonMusic": "https://music.amazon.com/albums/B09YTJK7BY",
+  "tidal": "https://listen.tidal.com/album/226275996",
+  "pandora": "https://www.pandora.com/AL:14721351",
+  "date": "2022-04-20",
+  "related": [
+    "sandalias-del-olimpo",
+    "la-equis",
+    "el-senor-de-la-armonia"
+  ],
+  "tracks": [
+    {
+      "title": "Sancti Spiritus",
+      "length": "5:45",
+      "song": "sancti-spiritus",
+      "links": {
+        "spotify": "https://open.spotify.com/track/71GqiBk3Fr3WhRFXMDsUwZ",
+        "apple": "https://music.apple.com/us/album/sancti-spiritus/1620971485?i=1620971486",
+        "amazonMusic": "https://music.amazon.com/albums/B09YTJK7BY?trackAsin=B09YT9K8T1",
+        "tidal": "https://listen.tidal.com/track/226275997",
+        "pandora": "https://www.pandora.com/TR:64974530"
+      }
+    },
+    {
+      "title": "Tampa",
+      "length": "4:44",
+      "song": "tampa",
+      "links": {
+        "spotify": "https://open.spotify.com/track/2xtZABQRqjdxFkMTj9TCXS",
+        "apple": "https://music.apple.com/us/album/tampa/1620971485?i=1620971487",
+        "amazonMusic": "https://music.amazon.com/albums/B09YTJK7BY?trackAsin=B09YTFF3H2",
+        "tidal": "https://listen.tidal.com/track/226275998",
+        "pandora": "https://www.pandora.com/TR:64974531"
+      }
+    },
+    {
+      "title": "Atlanta",
+      "length": "5:19",
+      "song": "atlanta",
+      "links": {
+        "spotify": "https://open.spotify.com/track/0YX4Pc2dvVg9L6xRjM4igK",
+        "apple": "https://music.apple.com/us/album/atlanta/1620971485?i=1620971488",
+        "amazonMusic": "https://music.amazon.com/albums/B09YTJK7BY?trackAsin=B09YT9B294",
+        "tidal": "https://listen.tidal.com/track/226276000",
+        "pandora": "https://www.pandora.com/TR:64974532"
+      }
+    },
+    {
+      "title": "Miami",
+      "length": "4:36",
+      "song": "miami",
+      "links": {
+        "spotify": "https://open.spotify.com/track/2rwEHKaZdC8m0lopwnTY20",
+        "apple": "https://music.apple.com/us/album/miami/1620971485?i=1620971489",
+        "amazonMusic": "https://music.amazon.com/albums/B09YTJK7BY?trackAsin=B09YSV2BYB",
+        "tidal": "https://listen.tidal.com/track/226276001",
+        "pandora": "https://www.pandora.com/TR:64974533"
+      }
+    },
+    {
+      "title": "Gatos Del Yayabo",
+      "length": "4:39",
+      "song": "gatos-del-yayabo",
+      "links": {
+        "spotify": "https://open.spotify.com/track/1uXy3bULU3lG7kNd9M4H0A",
+        "apple": "https://music.apple.com/us/album/gatos-del-yayabo/1620971485?i=1620971490",
+        "amazonMusic": "https://music.amazon.com/albums/B09YTJK7BY?trackAsin=B09YT4P4BS",
+        "tidal": "https://listen.tidal.com/track/226276002",
+        "pandora": "https://www.pandora.com/TR:64974534"
+      }
+    },
+    {
+      "title": "La Búsqueda",
+      "length": "3:56",
+      "song": "la-busqueda",
+      "links": {
+        "spotify": "https://open.spotify.com/track/5UlWKU8Yf51GJvPywqZv7P",
+        "apple": "https://music.apple.com/us/album/la-b%C3%BAsqueda/1620971485?i=1620971491",
+        "amazonMusic": "https://music.amazon.com/albums/B09YTJK7BY?trackAsin=B09YTND4ZL",
+        "tidal": "https://listen.tidal.com/track/226276003",
+        "pandora": "https://www.pandora.com/TR:64974535"
+      }
+    },
+    {
+      "title": "Villanos",
+      "length": "5:03",
+      "song": "villanos",
+      "links": {
+        "spotify": "https://open.spotify.com/track/4yAReEtH7zHS4CJCZAl3b6",
+        "apple": "https://music.apple.com/us/album/villanos/1620971485?i=1620971492",
+        "amazonMusic": "https://music.amazon.com/albums/B09YTJK7BY?trackAsin=B09YTCD6TQ",
+        "tidal": "https://listen.tidal.com/track/226276004",
+        "pandora": "https://www.pandora.com/TR:64974536"
+      }
+    },
+    {
+      "title": "Reglas De Abordo",
+      "length": "4:27",
+      "song": "reglas-de-abordo",
+      "links": {
+        "spotify": "https://open.spotify.com/track/2AC3Bu7let2f8P0RKo75o5",
+        "apple": "https://music.apple.com/us/album/reglas-de-abordo/1620971485?i=1620971493",
+        "amazonMusic": "https://music.amazon.com/albums/B09YTJK7BY?trackAsin=B09YT7WGQM",
+        "tidal": "https://listen.tidal.com/track/226276005",
+        "pandora": "https://www.pandora.com/TR:64974537"
+      }
+    },
+    {
+      "title": "Laissez Les Bon Temps Rouler",
+      "length": "4:23",
+      "song": "laissez-les-bon-temps-rouler",
+      "links": {
+        "spotify": "https://open.spotify.com/track/68VplTc3Y521pxkNT4ALhF",
+        "apple": "https://music.apple.com/us/album/laissez-les-bon-temps-rouler/1620971485?i=1620971494",
+        "amazonMusic": "https://music.amazon.com/albums/B09YTJK7BY?trackAsin=B09YT3D7QR",
+        "tidal": "https://listen.tidal.com/track/226276006",
+        "pandora": "https://www.pandora.com/TR:64974538"
+      }
+    },
+    {
+      "title": "Para Que Maya Se Acuerde",
+      "length": "3:41",
+      "song": "para-que-maya-se-acuerde",
+      "links": {
+        "spotify": "https://open.spotify.com/track/6dNURQT6Z0IJAmntCC6sx1",
+        "apple": "https://music.apple.com/us/album/para-que-maya-se-acuerde/1620971485?i=1620971495",
+        "amazonMusic": "https://music.amazon.com/albums/B09YTJK7BY?trackAsin=B09YSP34DH",
+        "tidal": "https://listen.tidal.com/track/226276007",
+        "pandora": "https://www.pandora.com/TR:64974539"
+      }
+    },
+    {
+      "title": "El Mapa",
+      "length": "5:22",
+      "song": "el-mapa",
+      "links": {
+        "spotify": "https://open.spotify.com/track/2Z9KSqG0IcJH1QBdnGOJy1",
+        "apple": "https://music.apple.com/us/album/el-mapa/1620971485?i=1620971646",
+        "amazonMusic": "https://music.amazon.com/albums/B09YTJK7BY?trackAsin=B09YSW9YJH",
+        "tidal": "https://listen.tidal.com/track/226276008",
+        "pandora": "https://www.pandora.com/TR:64974540"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Songwriting, vocals, all instruments, arrangements, production",
+        "es": "Composición, voz, todos los instrumentos, arreglos, producción"
+      }
+    }
+  ]
+}

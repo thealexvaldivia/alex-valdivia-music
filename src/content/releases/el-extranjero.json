@@ -1,0 +1,171 @@
+{
+  "title": "El Extranjero",
+  "year": 2017,
+  "type": "album",
+  "apple": "https://music.apple.com/us/album/el-extranjero/1265492258",
+  "cover": "../../assets/covers/el-extranjero.jpg",
+  "amazonMusic": "https://music.amazon.com/albums/B074HVTXBJ",
+  "tidal": "https://listen.tidal.com/album/76868943",
+  "pandora": "https://www.pandora.com/AL:15510090",
+  "spotify": "https://open.spotify.com/album/7ukKi6q5UzsS4KPECBjZCL",
+  "date": "2017-07-27",
+  "note": {
+    "en": "Twelve songs about being the foreigner: saying goodbye, crossing the border, coming home.",
+    "es": "Doce canciones sobre ser el extranjero: despedirse, cruzar la frontera, llegar a casa."
+  },
+  "tracks": [
+    {
+      "title": "El Extranjero, Pt. 1",
+      "length": "5:15",
+      "song": "el-extranjero-pt-1",
+      "links": {
+        "spotify": "https://open.spotify.com/track/3SigS5yz5E7bKRXweIGQ5C",
+        "apple": "https://music.apple.com/us/album/el-extranjero-pt-1/1265492258?i=1265492259",
+        "amazonMusic": "https://music.amazon.com/albums/B074HVTXBJ?trackAsin=B074HTL9N4",
+        "tidal": "https://listen.tidal.com/track/76868944",
+        "pandora": "https://www.pandora.com/TR:68760453"
+      }
+    },
+    {
+      "title": "Se Está Muy Mal Aquí",
+      "length": "4:23",
+      "song": "se-esta-muy-mal-aqui",
+      "links": {
+        "spotify": "https://open.spotify.com/track/1ffNbeShx6efESqXlRpw7h",
+        "apple": "https://music.apple.com/us/album/se-est%C3%A1-muy-mal-aqu%C3%AD/1265492258?i=1265492260",
+        "amazonMusic": "https://music.amazon.com/albums/B074HVTXBJ?trackAsin=B074HPY3YF",
+        "tidal": "https://listen.tidal.com/track/76868945",
+        "pandora": "https://www.pandora.com/TR:68760454"
+      }
+    },
+    {
+      "title": "Despedida",
+      "length": "4:20",
+      "song": "despedida",
+      "links": {
+        "spotify": "https://open.spotify.com/track/4aHJdUrBegqlSy5O5VIVVR",
+        "apple": "https://music.apple.com/us/album/despedida/1265492258?i=1265492621",
+        "amazonMusic": "https://music.amazon.com/albums/B074HVTXBJ?trackAsin=B074HZFDGW",
+        "tidal": "https://listen.tidal.com/track/76868946",
+        "pandora": "https://www.pandora.com/TR:68760455"
+      }
+    },
+    {
+      "title": "Voy",
+      "length": "4:05",
+      "song": "voy",
+      "links": {
+        "spotify": "https://open.spotify.com/track/5tKknZ9hQdButm5hTjqPHj",
+        "apple": "https://music.apple.com/us/album/voy/1265492258?i=1265492622",
+        "amazonMusic": "https://music.amazon.com/albums/B074HVTXBJ?trackAsin=B074HRYSXR",
+        "tidal": "https://listen.tidal.com/track/76868947",
+        "pandora": "https://www.pandora.com/TR:68760456"
+      }
+    },
+    {
+      "title": "Cruzando La Frontera",
+      "length": "4:15",
+      "song": "cruzando-la-frontera",
+      "links": {
+        "spotify": "https://open.spotify.com/track/3ohuJ9p7ZWRKMPHwTgExNE",
+        "apple": "https://music.apple.com/us/album/cruzando-la-frontera/1265492258?i=1265492623",
+        "amazonMusic": "https://music.amazon.com/albums/B074HVTXBJ?trackAsin=B074HVT98S",
+        "tidal": "https://listen.tidal.com/track/76868948",
+        "pandora": "https://www.pandora.com/TR:68760457"
+      }
+    },
+    {
+      "title": "Asomarse",
+      "length": "1:36",
+      "song": "asomarse",
+      "links": {
+        "spotify": "https://open.spotify.com/track/2QVCWCOQ2gFLO3kzwGBMHM",
+        "apple": "https://music.apple.com/us/album/asomarse/1265492258?i=1265492624",
+        "amazonMusic": "https://music.amazon.com/albums/B074HVTXBJ?trackAsin=B074HWT1G6",
+        "tidal": "https://listen.tidal.com/track/76868949",
+        "pandora": "https://www.pandora.com/TR:68760458"
+      }
+    },
+    {
+      "title": "Status",
+      "length": "3:40",
+      "song": "status",
+      "links": {
+        "spotify": "https://open.spotify.com/track/47h8Lgn8wy4Ov8PTRwlA1N",
+        "apple": "https://music.apple.com/us/album/status/1265492258?i=1265492625",
+        "amazonMusic": "https://music.amazon.com/albums/B074HVTXBJ?trackAsin=B074HTYN7X",
+        "tidal": "https://listen.tidal.com/track/76868950",
+        "pandora": "https://www.pandora.com/TR:68760459"
+      }
+    },
+    {
+      "title": "Palabra",
+      "length": "4:24",
+      "song": "palabra",
+      "links": {
+        "spotify": "https://open.spotify.com/track/1RVPV0J3Ju9DBksudBlhxX",
+        "apple": "https://music.apple.com/us/album/palabra/1265492258?i=1265492626",
+        "amazonMusic": "https://music.amazon.com/albums/B074HVTXBJ?trackAsin=B074HXJK4S",
+        "tidal": "https://listen.tidal.com/track/76868951",
+        "pandora": "https://www.pandora.com/TR:68760460"
+      }
+    },
+    {
+      "title": "Llegar a Casa",
+      "length": "4:10",
+      "song": "llegar-a-casa",
+      "links": {
+        "spotify": "https://open.spotify.com/track/5eS1BYacH7wQ9bZzIqKC9f",
+        "apple": "https://music.apple.com/us/album/llegar-a-casa/1265492258?i=1265492627",
+        "amazonMusic": "https://music.amazon.com/albums/B074HVTXBJ?trackAsin=B074HWM4YV",
+        "tidal": "https://listen.tidal.com/track/76868952",
+        "pandora": "https://www.pandora.com/TR:68760461"
+      }
+    },
+    {
+      "title": "Visita",
+      "length": "5:52",
+      "song": "visita",
+      "links": {
+        "spotify": "https://open.spotify.com/track/6fIhs8fTKRIgX209Yb9FrO",
+        "apple": "https://music.apple.com/us/album/visita/1265492258?i=1265492628",
+        "amazonMusic": "https://music.amazon.com/albums/B074HVTXBJ?trackAsin=B074HWW7K5",
+        "tidal": "https://listen.tidal.com/track/76868953",
+        "pandora": "https://www.pandora.com/TR:68760462"
+      }
+    },
+    {
+      "title": "El Extranjero, Pt. 2",
+      "length": "5:13",
+      "song": "el-extranjero-pt-2",
+      "links": {
+        "spotify": "https://open.spotify.com/track/2cbuVxSFpQOOcdHuX0R7A7",
+        "apple": "https://music.apple.com/us/album/el-extranjero-pt-2/1265492258?i=1265492629",
+        "amazonMusic": "https://music.amazon.com/albums/B074HVTXBJ?trackAsin=B074HX8T2C",
+        "tidal": "https://listen.tidal.com/track/76868954",
+        "pandora": "https://www.pandora.com/TR:68760463"
+      }
+    },
+    {
+      "title": "De Aquí",
+      "length": "2:31",
+      "song": "de-aqui",
+      "links": {
+        "spotify": "https://open.spotify.com/track/0EoWUNY1lGRtnCeemt5If8",
+        "apple": "https://music.apple.com/us/album/de-aqu%C3%AD/1265492258?i=1265492630",
+        "amazonMusic": "https://music.amazon.com/albums/B074HVTXBJ?trackAsin=B074HY1XLV",
+        "tidal": "https://listen.tidal.com/track/76868955",
+        "pandora": "https://www.pandora.com/TR:68760464"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Songwriting, vocals, all instruments, arrangements, production",
+        "es": "Composición, voz, todos los instrumentos, arreglos, producción"
+      }
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "title": "El Señor de la Armonía",
+  "year": 2019,
+  "type": "album",
+  "apple": "https://music.apple.com/us/album/el-se%C3%B1or-de-la-armon%C3%ADa/1480260110",
+  "cover": "../../assets/covers/el-senor-de-la-armonia.jpg",
+  "spotify": "https://open.spotify.com/album/6LXr9B1vvoIVwECwh5epcd",
+  "amazonMusic": "https://music.amazon.com/albums/B07Y2CNTKP",
+  "tidal": "https://listen.tidal.com/album/118084828",
+  "deezer": "https://www.deezer.com/album/111513982",
+  "pandora": "https://www.pandora.com/AL:15843163",
+  "date": "2019-09-13",
+  "note": {
+    "en": "Ten songs in Spanish, made with Benny Maldonado.",
+    "es": "Diez canciones en español, hechas con Benny Maldonado."
+  },
+  "related": [
+    "cosquillas"
+  ],
+  "tracks": [
+    {
+      "title": "El Señor de la Armonía",
+      "length": "4:42",
+      "song": "el-senor-de-la-armonia",
+      "links": {
+        "spotify": "https://open.spotify.com/track/5ezM7MCjdTeceDhvd9X4xu",
+        "apple": "https://music.apple.com/us/album/el-se%C3%B1or-de-la-armon%C3%ADa-feat-benny-maldonado/1480260110?i=1480260111",
+        "amazonMusic": "https://music.amazon.com/albums/B07Y2CNTKP?trackAsin=B07Y2DJQXK",
+        "tidal": "https://listen.tidal.com/track/118084829",
+        "deezer": "https://www.deezer.com/track/757124862",
+        "pandora": "https://www.pandora.com/TR:69996627"
+      }
+    },
+    {
+      "title": "Laissez Les Bon Temps Rouler",
+      "length": "4:18",
+      "song": "laissez-les-bon-temps-rouler",
+      "links": {
+        "spotify": "https://open.spotify.com/track/4HC6hNsYq5m2mBh7geA1aT",
+        "apple": "https://music.apple.com/us/album/laissez-les-bon-temps-rouler-feat-benny-maldonado/1480260110?i=1480260112",
+        "amazonMusic": "https://music.amazon.com/albums/B07Y2CNTKP?trackAsin=B07Y2DQSNN",
+        "tidal": "https://listen.tidal.com/track/118084830",
+        "deezer": "https://www.deezer.com/track/757124872",
+        "pandora": "https://www.pandora.com/TR:69996628"
+      }
+    },
+    {
+      "title": "No Me Atrevo",
+      "feat": "Judit Maldonado",
+      "length": "4:26",
+      "song": "no-me-atrevo",
+      "links": {
+        "spotify": "https://open.spotify.com/track/69p1FyxuZYzubWZR4FnJR1",
+        "apple": "https://music.apple.com/us/album/no-me-atrevo-feat-benny-maldonado-judit-maldonado/1480260110?i=1480260113",
+        "amazonMusic": "https://music.amazon.com/albums/B07Y2CNTKP?trackAsin=B07Y2C15VW",
+        "tidal": "https://listen.tidal.com/track/118084831",
+        "deezer": "https://www.deezer.com/track/757124882",
+        "pandora": "https://www.pandora.com/TR:69996629"
+      }
+    },
+    {
+      "title": "Naipes Marcados",
+      "length": "5:05",
+      "song": "naipes-marcados",
+      "links": {
+        "spotify": "https://open.spotify.com/track/2Htn9nPngmUFjn0T98Em85",
+        "apple": "https://music.apple.com/us/album/naipes-marcados-feat-benny-maldonado/1480260110?i=1480260114",
+        "amazonMusic": "https://music.amazon.com/albums/B07Y2CNTKP?trackAsin=B07Y2BY5TV",
+        "tidal": "https://listen.tidal.com/track/118084832",
+        "deezer": "https://www.deezer.com/track/757124892",
+        "pandora": "https://www.pandora.com/TR:69996630"
+      }
+    },
+    {
+      "title": "Cosquillas",
+      "feat": "Francisco Murillo & Judit Maldonado",
+      "length": "4:05",
+      "song": "cosquillas",
+      "links": {
+        "spotify": "https://open.spotify.com/track/4IDv0an7cDUaFbfRSyu6y5",
+        "apple": "https://music.apple.com/us/album/cosquillas-feat-francisco-murillo-benny-maldonado-judit/1480260110?i=1480260115",
+        "tidal": "https://listen.tidal.com/track/118084833",
+        "deezer": "https://www.deezer.com/track/757124902",
+        "pandora": "https://www.pandora.com/TR:69996631"
+      }
+    },
+    {
+      "title": "Villanos",
+      "length": "4:31",
+      "song": "villanos",
+      "links": {
+        "spotify": "https://open.spotify.com/track/0xps3aIxDgK4nVa7tK83wB",
+        "apple": "https://music.apple.com/us/album/villanos-feat-benny-maldonado/1480260110?i=1480260326",
+        "amazonMusic": "https://music.amazon.com/albums/B07Y2CNTKP?trackAsin=B07Y2D23MT",
+        "tidal": "https://listen.tidal.com/track/118084834",
+        "deezer": "https://www.deezer.com/track/757124912",
+        "pandora": "https://www.pandora.com/TR:69996632"
+      }
+    },
+    {
+      "title": "El Demonio de Santa Cruz",
+      "length": "3:56",
+      "song": "el-demonio-de-santa-cruz",
+      "links": {
+        "spotify": "https://open.spotify.com/track/1kfPUSFy0vgI2oIldZHpUv",
+        "apple": "https://music.apple.com/us/album/el-demonio-de-santa-cruz-feat-benny-maldonado/1480260110?i=1480260327",
+        "amazonMusic": "https://music.amazon.com/albums/B07Y2CNTKP?trackAsin=B07Y2B9VZR",
+        "tidal": "https://listen.tidal.com/track/118084835",
+        "deezer": "https://www.deezer.com/track/757124922",
+        "pandora": "https://www.pandora.com/TR:69996634"
+      }
+    },
+    {
+      "title": "El Fin del Mundo",
+      "length": "4:08",
+      "song": "el-fin-del-mundo",
+      "links": {
+        "spotify": "https://open.spotify.com/track/6avd6vAY9VZJeKncgL8wyN",
+        "apple": "https://music.apple.com/us/album/el-fin-del-mundo-feat-benny-maldonado/1480260110?i=1480260328",
+        "amazonMusic": "https://music.amazon.com/albums/B07Y2CNTKP?trackAsin=B07Y2CRKCT",
+        "tidal": "https://listen.tidal.com/track/118084836",
+        "deezer": "https://www.deezer.com/track/757124932",
+        "pandora": "https://www.pandora.com/TR:69996635"
+      }
+    },
+    {
+      "title": "Sigue Habiendo Amor",
+      "length": "4:41",
+      "song": "sigue-habiendo-amor",
+      "links": {
+        "spotify": "https://open.spotify.com/track/79YK4D899knLBnzL40kcmC",
+        "apple": "https://music.apple.com/us/album/sigue-habiendo-amor-feat-benny-maldonado/1480260110?i=1480260329",
+        "amazonMusic": "https://music.amazon.com/albums/B07Y2CNTKP?trackAsin=B07Y2DMJFM",
+        "tidal": "https://listen.tidal.com/track/118084837",
+        "deezer": "https://www.deezer.com/track/757124942",
+        "pandora": "https://www.pandora.com/TR:69996636"
+      }
+    },
+    {
+      "title": "Para Que Maya Se Acuerde",
+      "feat": "Judit Maldonado",
+      "length": "3:32",
+      "song": "para-que-maya-se-acuerde",
+      "links": {
+        "spotify": "https://open.spotify.com/track/4TgqXl2rPrP7NicSUZXw2M",
+        "apple": "https://music.apple.com/us/album/para-que-maya-se-acuerde-feat-benny-maldonado-judit/1480260110?i=1480260330",
+        "amazonMusic": "https://music.amazon.com/albums/B07Y2CNTKP?trackAsin=B07Y2D976R",
+        "tidal": "https://listen.tidal.com/track/118084838",
+        "deezer": "https://www.deezer.com/track/757124952",
+        "pandora": "https://www.pandora.com/TR:69996637"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Songwriting, vocals, guitars, arrangements, production",
+        "es": "Composición, voz, guitarras, arreglos, producción"
+      }
+    },
+    {
+      "name": "Benny Maldonado",
+      "role": {
+        "en": "Drums and percussion",
+        "es": "Batería y percusión"
+      }
+    },
+    {
+      "name": "Judit Maldonado",
+      "role": {
+        "en": "Vocals",
+        "es": "Voz"
+      },
+      "songs": [
+        "no-me-atrevo",
+        "cosquillas",
+        "para-que-maya-se-acuerde"
+      ]
+    },
+    {
+      "name": "Francisco Murillo",
+      "role": {
+        "en": "Vocals",
+        "es": "Voz"
+      },
+      "songs": [
+        "cosquillas"
+      ]
+    }
+  ]
+}

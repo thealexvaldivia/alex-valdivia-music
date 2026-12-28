@@ -1,0 +1,161 @@
+{
+  "title": "En Pie de Paz",
+  "year": 2008,
+  "type": "project",
+  "apple": "https://music.apple.com/us/album/en-pie-de-paz/302666289",
+  "credit": "Los Hijos de Ismael",
+  "cover": "../../assets/covers/en-pie-de-paz.jpg",
+  "amazonMusic": "https://music.amazon.com/albums/B001PZ07CA",
+  "deezer": "https://www.deezer.com/album/831153",
+  "pandora": "https://www.pandora.com/AL:15116464",
+  "date": "2008-12-16",
+  "note": {
+    "en": "Twelve songs in Spanish by Los Hijos de Ismael.",
+    "es": "Doce canciones de Los Hijos de Ismael."
+  },
+  "related": [
+    "ismael"
+  ],
+  "tracks": [
+    {
+      "title": "Vida",
+      "length": "3:41",
+      "song": "vida",
+      "links": {
+        "apple": "https://music.apple.com/us/album/vida/302666289?i=302666295",
+        "deezer": "https://www.deezer.com/track/9061667",
+        "pandora": "https://www.pandora.com/TR:67252553"
+      }
+    },
+    {
+      "title": "El Tiempo Sobre Ti",
+      "length": "4:08",
+      "song": "el-tiempo-sobre-ti",
+      "links": {
+        "apple": "https://music.apple.com/us/album/el-tiempo-sobre-ti/302666289?i=302666302",
+        "amazonMusic": "https://music.amazon.com/albums/B001PZ07CA?trackAsin=B001PYYGDM",
+        "deezer": "https://www.deezer.com/track/9061668",
+        "pandora": "https://www.pandora.com/TR:67252555"
+      }
+    },
+    {
+      "title": "Desde El Umbral",
+      "length": "4:09",
+      "song": "desde-el-umbral",
+      "links": {
+        "apple": "https://music.apple.com/us/album/desde-el-umbral/302666289?i=302666308",
+        "amazonMusic": "https://music.amazon.com/albums/B001PZ07CA?trackAsin=B001PZ07KC",
+        "deezer": "https://www.deezer.com/track/9061669",
+        "pandora": "https://www.pandora.com/TR:67252557"
+      }
+    },
+    {
+      "title": "El Viejo Pintor",
+      "length": "3:45",
+      "song": "el-viejo-pintor",
+      "links": {
+        "apple": "https://music.apple.com/us/album/el-viejo-pintor/302666289?i=302666315",
+        "amazonMusic": "https://music.amazon.com/albums/B001PZ07CA?trackAsin=B001PZ40RS",
+        "deezer": "https://www.deezer.com/track/9061670",
+        "pandora": "https://www.pandora.com/TR:67252559"
+      }
+    },
+    {
+      "title": "En Pie De Paz",
+      "length": "4:54",
+      "song": "en-pie-de-paz",
+      "links": {
+        "apple": "https://music.apple.com/us/album/en-pie-de-paz/302666289?i=302666330",
+        "amazonMusic": "https://music.amazon.com/albums/B001PZ07CA?trackAsin=B001PZ23XG",
+        "deezer": "https://www.deezer.com/track/9061671",
+        "pandora": "https://www.pandora.com/TR:67252561"
+      }
+    },
+    {
+      "title": "La Coartada",
+      "length": "4:27",
+      "song": "la-coartada",
+      "links": {
+        "apple": "https://music.apple.com/us/album/la-coartada/302666289?i=302666333",
+        "deezer": "https://www.deezer.com/track/9061672",
+        "pandora": "https://www.pandora.com/TR:67252563"
+      }
+    },
+    {
+      "title": "Canción Para El Aguacero",
+      "length": "2:59",
+      "song": "cancion-para-el-aguacero",
+      "links": {
+        "apple": "https://music.apple.com/us/album/canci%C3%B3n-para-el-aguacero/302666289?i=302666335",
+        "deezer": "https://www.deezer.com/track/9061673",
+        "pandora": "https://www.pandora.com/TR:67252565"
+      }
+    },
+    {
+      "title": "Llueve",
+      "length": "3:27",
+      "song": "llueve",
+      "links": {
+        "apple": "https://music.apple.com/us/album/llueve/302666289?i=302666337",
+        "deezer": "https://www.deezer.com/track/9061674",
+        "pandora": "https://www.pandora.com/TR:67252567"
+      }
+    },
+    {
+      "title": "Nocturno",
+      "length": "4:49",
+      "song": "nocturno",
+      "links": {
+        "apple": "https://music.apple.com/us/album/nocturno/302666289?i=302666342",
+        "deezer": "https://www.deezer.com/track/9061675",
+        "pandora": "https://www.pandora.com/TR:67252569"
+      }
+    },
+    {
+      "title": "Sígueme",
+      "length": "4:45",
+      "song": "sigueme",
+      "links": {
+        "apple": "https://music.apple.com/us/album/s%C3%ADgueme/302666289?i=302666344",
+        "deezer": "https://www.deezer.com/track/9061676",
+        "pandora": "https://www.pandora.com/TR:67252570"
+      }
+    },
+    {
+      "title": "Un Bastón",
+      "length": "3:50",
+      "song": "un-baston",
+      "links": {
+        "apple": "https://music.apple.com/us/album/un-bast%C3%B3n/302666289?i=302666346",
+        "deezer": "https://www.deezer.com/track/9061677",
+        "pandora": "https://www.pandora.com/TR:67252571"
+      }
+    },
+    {
+      "title": "Sobremesa",
+      "length": "4:43",
+      "song": "sobremesa",
+      "links": {
+        "apple": "https://music.apple.com/us/album/sobremesa/302666289?i=302666396",
+        "deezer": "https://www.deezer.com/track/9061678",
+        "pandora": "https://www.pandora.com/TR:67252572"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Lyrics, vocals, guitars, keyboards, production, mixing",
+        "es": "Letras, voz, guitarras, teclados, producción, mezcla"
+      }
+    },
+    {
+      "name": "Gabriel Valdivia",
+      "role": {
+        "en": "Bass, drums, production, mixing",
+        "es": "Bajo, batería, producción, mezcla"
+      }
+    }
+  ]
+}

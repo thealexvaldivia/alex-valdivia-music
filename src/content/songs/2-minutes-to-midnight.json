@@ -1,0 +1,46 @@
+{
+  "title": "2 Minutes to Midnight",
+  "language": "en",
+  "lyrics": [
+    [
+      "Two minutes to midnight",
+      "I set my alarms",
+      "I stand in the corner",
+      "I’m wearing the signs",
+      "Don’t worry, my darling,",
+      "I’m buying tonight",
+      "And then, when it’s over,",
+      "Forget all the fights"
+    ],
+    [
+      "The cities are calling",
+      "The future is bright",
+      "The warnings are over",
+      "They’re burning my eyes",
+      "In one hundred seconds",
+      "Give or take a life",
+      "Surrender your worries",
+      "The end, it is nigh"
+    ],
+    [
+      "Take me in the morning",
+      "Take me when it’s dark",
+      "Take me when you want to",
+      "Won’t put up a fight",
+      "If the earth does open",
+      "Its arms to the skies",
+      "Don’t cry for the morning",
+      "I loved you tonight"
+    ]
+  ],
+  "videos": [
+    {
+      "id": "0v3RFWfYtqc",
+      "image": "../../assets/videos/0v3RFWfYtqc.jpg",
+      "caption": {
+        "en": "Songs of Social Distancing",
+        "es": "Songs of Social Distancing"
+      }
+    }
+  ]
+}

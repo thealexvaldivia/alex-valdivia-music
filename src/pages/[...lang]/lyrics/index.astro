@@ -1,0 +1,43 @@
+---
+import { Image } from 'astro:assets';
+import { getCollection } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import { copy, href, langPaths, type Lang } from '../../../lib/i18n';
+import { getRecordings, time } from '../../../lib/recordings';
+
+export const getStaticPaths = langPaths;
+const { lang } = Astro.props as { lang: Lang };
+const t = copy[lang];
+const recordings = await getRecordings();
+const written = new Set((await getCollection('songs', (s) => s.data.lyrics.length > 0)).map((s) => s.id));
+
+/** Each song is listed once, under the first of its recordings. */
+const groups = (await getCollection('releases'))
+  .sort((a, b) => time(b) - time(a))
+  .map((release) => ({
+    release,
+    tracks: release.data.tracks.filter(
+      ({ song }) => written.has(song.id) && recordings.get(song.id)![0].release.id === release.id,
+    ),
+  }))
+  .filter(({ tracks }) => tracks.length > 0);
+---
+<Base lang={lang} path="/lyrics" title={t.lyrics} description={t.lyricsText}>
+  <section class="section wrap stack">
+    <h1>{t.lyrics}</h1>
+    <p>{t.lyricsText}</p>
+  </section>
+  {groups.map(({ release, tracks }) => (
+    <section class="section wrap songbook">
+      <a class="row pictured" href={href(lang, `/music/${release.id}`)}>
+        <Image src={release.data.cover!} alt="" width={72} height={72} densities={[1, 2, 3]} loading="lazy" />
+        <span><h2 class="label">{release.data.title}</h2><small>{release.data.year}</small></span>
+      </a>
+      <ul class="rows">
+        {tracks.map((track) => (
+          <li><a class="row" href={href(lang, `/lyrics/${track.song.id}`)}><span class="label">{track.title}</span></a></li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</Base>

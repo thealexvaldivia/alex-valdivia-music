@@ -1,0 +1,132 @@
+{
+  "title": "La Petite Mort",
+  "year": 2018,
+  "type": "album",
+  "apple": "https://music.apple.com/us/album/la-petite-mort/1351486232",
+  "cover": "../../assets/covers/la-petite-mort.jpg",
+  "spotify": "https://open.spotify.com/album/7GVXod8PYkH0nvwNFvAtP9",
+  "amazonMusic": "https://music.amazon.com/albums/B079YZH5F2",
+  "tidal": "https://listen.tidal.com/album/85001418",
+  "pandora": "https://www.pandora.com/AL:15593568",
+  "bandcamp": "https://alexvaldivia.bandcamp.com/album/la-petite-mort",
+  "date": "2018-02-20",
+  "note": {
+    "en": "A piece in six parts, set between two songs called “La Pregunta.”",
+    "es": "Una obra en seis partes, entre dos canciones llamadas «La Pregunta»."
+  },
+  "tracks": [
+    {
+      "title": "La Pregunta I",
+      "length": "5:51",
+      "song": "la-pregunta-i",
+      "links": {
+        "spotify": "https://open.spotify.com/track/21ggQmkB35C55dKgqyUxfI",
+        "apple": "https://music.apple.com/us/album/la-pregunta-i/1351486232?i=1351486233",
+        "amazonMusic": "https://music.amazon.com/albums/B079YZH5F2?trackAsin=B079YZQJD1",
+        "tidal": "https://listen.tidal.com/track/85001419",
+        "pandora": "https://www.pandora.com/TR:69089818",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/la-pregunta-i"
+      }
+    },
+    {
+      "title": "La Petite Mort I",
+      "length": "5:46",
+      "song": "la-petite-mort-i",
+      "links": {
+        "spotify": "https://open.spotify.com/track/7aIP6L2Sv1XJagCs4AGkwj",
+        "apple": "https://music.apple.com/us/album/la-petite-mort-i/1351486232?i=1351486234",
+        "amazonMusic": "https://music.amazon.com/albums/B079YZH5F2?trackAsin=B079YXS3TS",
+        "tidal": "https://listen.tidal.com/track/85001420",
+        "pandora": "https://www.pandora.com/TR:69089819",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/la-petite-mort-i"
+      }
+    },
+    {
+      "title": "La Petite Mort II",
+      "length": "3:08",
+      "song": "la-petite-mort-ii",
+      "links": {
+        "spotify": "https://open.spotify.com/track/1J1DHrraP0K9bGzncS247A",
+        "apple": "https://music.apple.com/us/album/la-petite-mort-ii/1351486232?i=1351486235",
+        "amazonMusic": "https://music.amazon.com/albums/B079YZH5F2?trackAsin=B079YYV9MD",
+        "tidal": "https://listen.tidal.com/track/85001421",
+        "pandora": "https://www.pandora.com/TR:69089820",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/la-petite-mort-ii"
+      }
+    },
+    {
+      "title": "La Petite Mort III",
+      "length": "3:22",
+      "song": "la-petite-mort-iii",
+      "links": {
+        "spotify": "https://open.spotify.com/track/1bH0rOmw6jKG2Pp06M6blQ",
+        "apple": "https://music.apple.com/us/album/la-petite-mort-iii/1351486232?i=1351486236",
+        "amazonMusic": "https://music.amazon.com/albums/B079YZH5F2?trackAsin=B079YZ8RM9",
+        "tidal": "https://listen.tidal.com/track/85001422",
+        "pandora": "https://www.pandora.com/TR:69089821",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/la-petite-mort-iii"
+      }
+    },
+    {
+      "title": "La Petite Mort IV",
+      "length": "1:47",
+      "song": "la-petite-mort-iv",
+      "links": {
+        "spotify": "https://open.spotify.com/track/4QWYkd7tJwqHdmeGkELIfP",
+        "apple": "https://music.apple.com/us/album/la-petite-mort-iv/1351486232?i=1351486237",
+        "amazonMusic": "https://music.amazon.com/albums/B079YZH5F2?trackAsin=B079YZ324T",
+        "tidal": "https://listen.tidal.com/track/85001423",
+        "pandora": "https://www.pandora.com/TR:69089822",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/la-petite-mort-iv"
+      }
+    },
+    {
+      "title": "La Petite Mort V",
+      "length": "2:32",
+      "song": "la-petite-mort-v",
+      "links": {
+        "spotify": "https://open.spotify.com/track/5fZNdwXNB19JCaQMI6CAi7",
+        "apple": "https://music.apple.com/us/album/la-petite-mort-v/1351486232?i=1351486238",
+        "amazonMusic": "https://music.amazon.com/albums/B079YZH5F2?trackAsin=B079YZ6TNW",
+        "tidal": "https://listen.tidal.com/track/85001424",
+        "pandora": "https://www.pandora.com/TR:69089823",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/la-petite-mort-v"
+      }
+    },
+    {
+      "title": "La Petite Mort VI",
+      "length": "4:35",
+      "song": "la-petite-mort-vi",
+      "links": {
+        "spotify": "https://open.spotify.com/track/2pvOSHyh9gfmTmKButi40Y",
+        "apple": "https://music.apple.com/us/album/la-petite-mort-vi/1351486232?i=1351486239",
+        "amazonMusic": "https://music.amazon.com/albums/B079YZH5F2?trackAsin=B079YZP7XW",
+        "tidal": "https://listen.tidal.com/track/85001425",
+        "pandora": "https://www.pandora.com/TR:69089824",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/la-petite-mort-vi"
+      }
+    },
+    {
+      "title": "La Pregunta II",
+      "length": "6:11",
+      "song": "la-pregunta-ii",
+      "links": {
+        "spotify": "https://open.spotify.com/track/7zE2CbRUkKlB3k3AkMzwXp",
+        "apple": "https://music.apple.com/us/album/la-pregunta-ii/1351486232?i=1351486240",
+        "amazonMusic": "https://music.amazon.com/albums/B079YZH5F2?trackAsin=B079YZNJLP",
+        "tidal": "https://listen.tidal.com/track/85001426",
+        "pandora": "https://www.pandora.com/TR:69089825",
+        "bandcamp": "https://alexvaldivia.bandcamp.com/track/la-pregunta-ii"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alex Valdivia",
+      "role": {
+        "en": "Songwriting, vocals, all instruments, arrangements, production",
+        "es": "Composición, voz, todos los instrumentos, arreglos, producción"
+      }
+    }
+  ]
+}
