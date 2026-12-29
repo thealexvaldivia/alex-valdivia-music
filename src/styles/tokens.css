@@ -39,6 +39,8 @@
   --page: 1560px;
   /* Height of the header on every page but the homepage */
   --header: 66px;
+  /* The part of it that stays on screen while scrolling */
+  --bar: 66px;
 }
 
 /* The Spanish menu has longer words, so its type is a little smaller on phones */

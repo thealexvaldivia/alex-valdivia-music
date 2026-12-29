@@ -95,7 +95,7 @@ const social = [
     <a class="skip" href="#main">{t.skip}</a>
     <header class:list={['site-header', { home }]}>
       {home ? (
-        <h1 class="wordmark">Alex Valdivia</h1>
+        <h1><a class="wordmark" href="#">Alex Valdivia</a></h1>
       ) : (
         <a class="wordmark" href={href(lang)}>Alex Valdivia</a>
       )}
@@ -124,5 +124,15 @@ const social = [
         <ul>{social.map(([label, to]) => <li><a class="label" href={to}>{label}</a></li>)}</ul>
       </div>
     </footer>
+    {home && (
+      <script>
+        /* The large header belongs to the opening photo. Once half of that photo has scrolled away, the slim bar takes over. */
+        const header = document.querySelector('.site-header')!;
+        new IntersectionObserver(([opening]) => {
+          header.classList.toggle('home', opening.isIntersecting);
+          header.classList.toggle('bar', !opening.isIntersecting);
+        }, { rootMargin: '-50% 0px 0px' }).observe(document.querySelector('.photo.opening')!);
+      </script>
+    )}
   </body>
 </html>

@@ -1,5 +1,5 @@
 *, *::before, *::after { box-sizing: border-box; min-width: 0; }
-html { scroll-behavior: smooth; scroll-padding-top: 96px; -webkit-text-size-adjust: 100%; background: var(--black); }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--bar) + var(--space-3)); -webkit-text-size-adjust: 100%; background: var(--black); }
 body { margin: 0; color: var(--bone); font: 400 var(--text)/1.6 var(--sans); overflow-x: clip; }
 img { display: block; max-width: 100%; height: auto; }
 h1, h2, h3, p, ul, ol, dl, dd, figure, blockquote { margin: 0; padding: 0; }
