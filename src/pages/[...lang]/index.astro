@@ -32,9 +32,9 @@ const half = '(min-width: 720px) 46vw, 92vw';
 const image = await shareImage(rock, 'Alex Valdivia');
 ---
 <Base lang={lang} path="/" image={image} data={await homeData(lang, image.src)}>
-  <Photo src={rock} alt="" air="cover" shape="opening" widths={[720, 1080, 1400]} sizes="(max-aspect-ratio: 1) 100vh, 100vw" eager />
+  <Photo src={rock} alt="" air="cover" shape="opening" widths={[720, 1080, 1400]} sizes="(max-aspect-ratio: 1) 100vh, 100vw" eager more={{ to: 'album', label: t.scrollDown }} />
 
-  <section class="section wrap split" aria-labelledby="album-title">
+  <section class="section wrap split" id="album" aria-labelledby="album-title">
     <a href={albumPage} tabindex="-1" aria-hidden="true"><Cover release={album} lang={lang} sizes={half} /></a>
     <div class="stack">
       <div>
@@ -72,8 +72,8 @@ const image = await shareImage(rock, 'Alex Valdivia');
 
   <section class="section" id="duo" aria-labelledby="duo-title">
     <h2 id="duo-title" class="over">Alex + Maya</h2>
-    <Photo src={duo} alt={t.altDuo} air="portrait" shape="full" focus="40%" widths={[720, 1080, 1600, 2200]} sizes="(max-aspect-ratio: 5/4) 134vh, 100vw" />
-    <div class="wrap stack">
+    <Photo src={duo} alt={t.altDuo} air="portrait" shape="full" focus="40%" widths={[720, 1080, 1600, 2200]} sizes="(max-aspect-ratio: 5/4) 134vh, 100vw" more={{ to: 'duo-more', label: t.scrollDown }} />
+    <div class="wrap stack" id="duo-more">
       <p class="lede">{t.duoText}</p>
       <p class="actions">
         <Button href={links.duoVideo}>{t.watch}</Button>
@@ -113,8 +113,8 @@ const image = await shareImage(rock, 'Alex Valdivia');
 
   <section class="section" id="live" aria-labelledby="live-title">
     <h2 id="live-title" class="over">{t.live}</h2>
-    <Photo src={duoLive} alt={t.altDuoLive} air="live" shape="full" focus="56%" widths={[720, 1080, 1600, 2200]} sizes="(max-aspect-ratio: 5/4) 134vh, 100vw" />
-    <div class="wrap stack">
+    <Photo src={duoLive} alt={t.altDuoLive} air="live" shape="full" focus="56%" widths={[720, 1080, 1600, 2200]} sizes="(max-aspect-ratio: 5/4) 134vh, 100vw" more={{ to: 'live-more', label: t.scrollDown }} />
+    <div class="wrap stack" id="live-more">
       <Shows lang={lang} />
       <ul class="rows">
         <li><a class="row" href={links.releaseShow}><span><span class="label">{t.show}</span><small>{t.showPlace}</small></span></a></li>

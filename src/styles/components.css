@@ -105,10 +105,16 @@ a.row:hover :is(small, .side) { color: inherit; }
 .section > .photo.full { margin-bottom: var(--space-4); }
 /* A section title set across the top of its photo, like the name on the opening one */
 :has(> .over) { position: relative; }
-.over { position: absolute; z-index: 1; inset: 52px 0 auto; max-width: var(--page); margin-inline: auto; padding-inline: var(--gutter); font-size: min(var(--wordmark-large), 13vh); line-height: 1; letter-spacing: 0.06em; text-indent: -0.03em; white-space: nowrap; color: var(--black); }
-@media (max-height: 480px) { .over { top: 20px; } }
+.over { position: absolute; z-index: 1; inset: 20px 0 auto; font-size: min(var(--wordmark-large), 8vh); line-height: 1; letter-spacing: 0.06em; text-indent: 0.06em; text-align: center; white-space: nowrap; color: var(--black); }
+/* The chevron that says there is more below. The opening photo runs behind a phone browser's bars, so its chevron sits higher. */
+.more { position: absolute; left: 50%; bottom: 12px; display: grid; place-items: center; width: 64px; height: 52px; margin-left: -32px; color: var(--bone); filter: drop-shadow(0 0 2px var(--black)) drop-shadow(0 0 10px var(--black)); }
+.opening .more { bottom: calc(100vh - 100svh + 12px); }
+.more svg { width: 48px; fill: none; stroke: currentColor; stroke-width: 3; overflow: visible; animation: nudge 2.4s ease-in-out infinite; }
+@keyframes nudge { 50% { transform: translateY(8px); } }
 /* A menu link lands with the photo at the very top of the screen */
 .section:has(> .photo.full) { scroll-margin-top: calc(-1 * 96px); }
+/* On a page with the header above it, photo and header fill the screen together */
+.under-header .photo.full { height: max(100svh - var(--header), 380px); }
 /* 100vh is the screen without the phone browser's bars, so the photo also reaches behind them */
 .photo.opening { height: max(100vh, 380px); }
 .photo:is(.tall, .opening, .full) img { height: 100%; object-fit: cover; object-position: var(--focus, 50%) 22%; }
@@ -138,6 +144,7 @@ a.row:hover :is(small, .side) { color: inherit; }
 
 @media (max-width: 899px) {
   /* The menu bar scrolls away here, so links to a section need no room for it */
+  :root { --header: 118px; }
   html { scroll-padding-top: var(--space-3); }
   .section:has(> .photo.full) { scroll-margin-top: calc(-1 * var(--space-3)); }
   .site-header { position: static; flex-wrap: wrap; }
