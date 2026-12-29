@@ -98,8 +98,6 @@ a.row:hover :is(small, .side) { color: inherit; }
 .photo { position: relative; overflow: hidden; }
 .photo img { width: 100%; }
 .photo canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
-/* Every photo is black and white, to match the opening one. The files keep their color. */
-.photo :is(img, canvas) { filter: grayscale(1); }
 .photo.tall { aspect-ratio: 4 / 5; }
 /* From edge to edge of the window, and never taller than it */
 /* Fills the part of the screen that the browser's bars leave free, so nobody is cropped out on phones */
