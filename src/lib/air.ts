@@ -14,8 +14,8 @@ import solo from '../assets/masks/solo.webp?inline';
 /** `tint` and `strength` match the mist or the sun to the light in each photograph. */
 const SCENES = {
   cover: { mask: cover, tint: [0, 0, 0], strength: 0 },
-  portrait: { mask: portrait, tint: [1, 0.8, 0.52], strength: 0.62 },
-  live: { mask: live, tint: [1, 0.84, 0.6], strength: 0.46 },
+  portrait: { mask: portrait, tint: [1, 0.74, 0.3], strength: 0.62 },
+  live: { mask: live, tint: [1, 0.76, 0.3], strength: 0.5 },
   solo: { mask: solo, tint: [0.62, 0.7, 0.7], strength: 0.42 },
 };
 export type Scene = keyof typeof SCENES;
@@ -122,8 +122,8 @@ void main() {
   float fade = 1.0 - smoothstep(0.35, 1.75, far);
   float glare = exp(-far * far * 3.4) * (0.80 + 0.20 * sin(t * 0.52));
   float light = ((ray + side) * fade + glare) * strength * mix(0.55, 1.0, texture2D(mask, q).r);
-  /* Light adds to the photograph; the little alpha keeps bright areas from burning out. */
-  gl_FragColor = vec4(grained(vec4(tint * light, 1.0)).rgb * step(0.002, light), light * 0.30);
+  /* Light adds to the photograph; the alpha takes some of its own light away, so the sun stays golden on white too. */
+  gl_FragColor = vec4(grained(vec4(tint * light, 1.0)).rgb * step(0.002, light), min(light * 0.62, 1.0));
 }`;
 
 const paintings: Record<Scene, string> = { cover: CLOUDS, portrait: SUN, live: SUN, solo: MIST };
